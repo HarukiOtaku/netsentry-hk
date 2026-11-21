@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-11-22",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-11-22",
+      "title": "每日科技與資安摘要 — 2026-11-22（星期日）",
+      "date_published": "2026-11-22T05:30:00+08:00",
+      "summary": "CISA 四個漏洞入 KEV，11 月 23 日為修補死線。 / MONAI Label 零日 CVSS 9.8，暫無可安裝修補。 / AEON 信貸財務系統遭未授權查閱。"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-11-21",
       "url": "https://netsentry-hk.vercel.app/digests/2026-11-21",
       "title": "每日科技與資安摘要 — 2026-11-21（星期六）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-10-24（星期六）",
       "date_published": "2026-10-24T05:30:00+08:00",
       "summary": "CISA 把 Arista VeloCloud Orchestrator SQL 注入列入 KEV。 / Storm-0940 用 ARTEX 代理對逾 2,250 個 Microsoft 365 租戶嘗試登入。 / NVIDIA 發布 Nemotron 3.5 Bolt E4B 4GB 本地代理模型。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-10-23",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-10-23",
-      "title": "每日科技與資安摘要 — 2026-10-23（星期五）",
-      "date_published": "2026-10-23T05:30:00+08:00",
-      "summary": "HKCERT 確認 PHP2Shell 正被廣泛利用，評極高度風險。 / GitLab 修補 CVSS 10.0 未認證遠端執行，影響自 7.0 起。 / LiteLLM 1.107.0 於 PyPI 及 Docker 遭植入竊密程式。"
     }
   ]
 }
