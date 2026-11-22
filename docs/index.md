@@ -1,91 +1,89 @@
 ---
 title: "今日摘要"
-date: 2026-11-22
+date: 2026-11-23
 ---
 
-# 每日科技與資安摘要 — 2026-11-22（星期日）
+# 每日科技與資安摘要 — 2026-11-23（星期一）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-22">/digests/2026-11-22</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-23">/digests/2026-11-23</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：CISA 一次過把四個漏洞列入 KEV，Apache Roller 與 Cisco Expressway 同列 9.8 且已遭利用；AI 代理自主找出醫療影像軟件零日並取得 root；AEON 信貸財務系統遭未授權查閱。</p>
+<p><strong>📌 今日總結</strong>：Dragos 揭三間 AI 推理供應商被潛伏數月抄走客戶提示，連「零資料保留」標記亦失效；香港個半月內 12 間機構資料事故，罰則與監管再成焦點。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- CISA 四個漏洞入 KEV，11 月 23 日為修補死線。
-- MONAI Label 零日 CVSS 9.8，暫無可安裝修補。
-- AEON 信貸財務系統遭未授權查閱。
+- OpenRouter 移除三家推理供應商，125 個端點失零保留資格。
+- 蘇黎世保險（香港）3.8 萬客戶資料或受影響，私隱公署調查。
+- Windows 鎖屏繞過零日 FastUnlock 公開，暫無修補。
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **ChatGPT Spaces 下放至 20 美元 Plus 層**：11 月 21 日起 Plus 用戶可在左側導覽自建 Space，上載頁面、簡報、試算表、圖片及網址；Dot 代理仍未對 Plus 開放，僅 11 月 20 日起小範圍測試。為何重要：協作文件層由高階方案走向普及。來源：[來源：ai123.com](https://ai123.com/newshub/18856) （類型：媒體；查證：已抽原文）
-- **OpenAI 學術研究計劃擴至 20 萬人**：ChatGPT for Academic Researchers 由 7 月試行擴大，下一輪 11 月 23 日開放申請，新增 5 萬個名額、先到先得，每個名額可帶最多兩名合作者，預設不以計劃內資料訓練模型。為何重要：前沿模型使用權向科研界打開。來源：[來源：openai.com](https://openai.com/index/expanding-chatgpt-for-academic-researchers) （類型：官方；查證：已抽原文）
-- **OpenAI 新用法政策 11 月 20 日生效**：轉售或代理直通模型的平台須先取得 OpenAI 審批，純粹以模型驅動自身功能的應用則豁免；同時禁止以 OpenAI 模型及輸出製作替代模型的訓練材料。為何重要：模型轉售由事後監管改為事前准入。來源：[來源：ppc.land](https://ppc.land/openai-forces-ai-model-resellers-to-seek-its-approval-first) （類型：媒體；查證：已抽原文）
+- **Gemini API 加工具檢索，工具庫不再塞爆上下文**：11 月 19 日起 Interactions API 預覽，請求加 tool_search 並對個別工具設 defer_loading，模型只見到工具名與描述，需要時才載入參數結構；支援 Gemini 3.6 及之後（含全部 Gemini 4）。不另收費，但每次伺服器端檢索多一次模型呼叫，計入輸入 token。為何重要：代理接數十工具時成本與延遲同步降。來源：[來源：blog.google](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)（類型：官方；查證：已抽原文）
+- **NVIDIA 與 Microsoft 把 Vera Rubin 推入 Azure**：Ignite 期間公布 Vera Rubin NVL72 已在 Azure 資料中心運行（預覽），Foundry Managed Compute 支援自訂權重與 Nemotron 3.5 系列；Windows 365 Cloud PC 的 Direct Stream 支援兩路 4K 60fps，有限預覽、明年初公開預覽。為何重要：前沿算力與自訂模型併入同一交付層。來源：[來源：blogs.nvidia.com](https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/)（類型：官方；查證：已抽原文）
+- **Claude Code v2.1.330 加內建圖表**：11 月 20 日發布，easel 可在被要求時及 MCP 指標結果上畫圖；排程任務與 /loop 由 7 日延至 30 日，舊任務仍以 7 日計。為何重要：長跑代理任務不必每週重建。來源：[來源：munderdiffl.in](https://munderdiffl.in/blog/agent-tools-today-2026-11-21/)（類型：社群；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **apple/FastFrames-L**：14B 文字轉影片模型（另有 1.3B 版），兩步自回歸擴散、480p，單卡組件延遲合計 35.4 毫秒（論文 36 毫秒）；基於 Wan2.1-T2V-14B，讚 488、下載 0、license 為 apple-amlr，11 月 16 日建立。為何重要：影片生成推向互動級延遲。來源：[來源：huggingface.co](https://huggingface.co/apple/FastFrames-L) （類型：官方；查證：已抽原文）
-- **unsloth/Inkling-2-Mini-GGUF**：Inkling-2-Mini 的量化版，讚 39、下載 0，Apache 2.0；GGUF 總參數約 26B、上下文 1,048,576，量化檔由 7.76GB（UD-IQ1_S）至 22.87GB（UD-Q8_K_XL），UD-Q4_K_XL 與 Q8 的同詞率 98.0%。為何重要：26B 級圖文模型可在本機跑。來源：[來源：huggingface.co](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) （類型：社群；查證：已抽原文）
-- **maxwell-model/Maxwell-V1-Flash**：MoE 文字模型，35B 總參數、每 token 啟用 3B，256 個專家每 token 取 12 個，256K 上下文，預訓約 26T tokens；下載 2,959、讚 319、Apache 2.0。為何重要：稀疏化換取長上下文與低推理成本。來源：[來源：huggingface.co](https://huggingface.co/maxwell-model/Maxwell-V1-Flash) （類型：社群；查證：已抽原文）
+- **tencent/Hy4-flash**：220B 總參數（含 63.5B Engram）、每 token 啟用約 12B，支援 1,048,576 token 上下文與圖文輸入；模型卡未列授權。累計 like 569、近月下載 6,617。為何重要：稀疏 MoE 把百萬上下文壓到可負擔推理。來源：[來源：huggingface.co](https://huggingface.co/tencent/Hy4-flash)（類型：官方；查證：已抽原文）
+- **inworld/voice-isolator**：Apache-2.0，48 kHz 語音隔離，離線版 64M、即時版 58M 參數，即時版僅 20 毫秒前瞻；like 556、下載 0。為何重要：通話與直播可即時去背噪。來源：[來源：huggingface.co](https://huggingface.co/inworld/voice-isolator)（類型：官方；查證：已抽原文）
+- **higurashi-ai/Haru-4B**：約 5B 全雙工語音基座，7.5 Hz、每 133 毫秒收一格語音同時出一格，Qwen3.5-4B 主幹，支援九種語言，僅供研究；like 852、近月下載 8,608。為何重要：語音代理擺脫「聽完再講」的延遲。來源：[來源：huggingface.co](https://huggingface.co/higurashi-ai/Haru-4B)（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **obra/superpowers**（Shell，323k 星，+890）：把代理式開發方法論包成可組合技能，由規格、計劃到 TDD 與子代理實作。為何值得留意：多個代理執行環境共用同一套流程。來源：[來源：githubtrending.today](https://githubtrending.today/archive/2026-11-21/) （類型：社群；查證：已抽原文）
-- **HKUDS/CLI-Anything**（Python，61.6k 星，+773）：自動為現有軟件生成 CLI 封裝，配 CLI-Hub 安裝社群版本。為何值得留意：代理操作舊系統不再靠 GUI 自動化。來源同上。
-- **openvinotoolkit/openvino**（C++，11.8k 星，+217）：轉換及優化 PyTorch、ONNX 等模型，於 CPU、Intel GPU 與 NPU 推論；2026.4.1 版加強模型與編譯 blob 的匯入檢查。為何值得留意：無 CUDA 卡亦可跑推論。來源同上。
-- **Tracer-Cloud/opensre**（Python，13.7k 星，+466）：開源的 CI/CD 可靠性代理。為何值得留意：事故排查開始交由代理處理。來源同上。
+- **jingyaogong/minimind**（Python，68.3k 星，+488）：兩小時由零訓練 64M 參數模型。為何值得留意：教學與原型的最低門檻。來源：[來源：githubtrending.today](https://githubtrending.today/)（類型：社群；查證：已抽原文）
+- **mjmirza/app-store-compliance**（Shell，3,908 星，+617）：上架合規 playbook，124 種被拒模式、私隱清單與 Data safety 檢查、112 個法規死線（EU AI Act、DSA、COPPA）。為何值得留意：合規檢查搬到提交前。來源同上。
+- **firecrawl/firecrawl**（TypeScript，206k 星，+1,006）：單一 API 搜尋、抓取並接 550 多個資料源。為何值得留意：代理取數不必自建爬蟲。來源同上。
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **CISA 一次過將四個漏洞列入 KEV**：Apache Roller CVE-2026-129448（CVSS 9.8，未認證者經 XML-RPC 反序列化執行任意程式碼）、Cisco Expressway CVE-2026-76466（9.8，硬編碼憑證可 root）、SAP NetWeaver CVE-2025-42884（6.5）、VMware vCenter CVE-2026-123890（9.8）｜已被利用：是（11 月 20 日入 KEV）｜修補：Roller 11 月版、Expressway 10 月版、SAP 2025 年 11 月版、vCenter 11 月版｜聯邦機構須於 11 月 23 日前完成。Roller 維護者已承認「正被積極利用」；Expressway 的利用發生於 PoC 公開後，曾攻入一個俄羅斯機構。為何重要：四條同日死線，集中於邊緣與虛擬化層。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html) （類型：媒體；查證：已抽原文）
-- **攻擊者 AI 代理自主找出醫療影像軟件零日並取得 root**：CVE-2026-133968（CVSS 9.8），MONAI Label 0.8.5 及更早版本、預設不啟用登入，路徑穿越可寫入儲存夾以外位置。Amazon 在一個無密碼的 Cairn 控制台重構入侵：約 48 小時內，代理約 11 分鐘便由摸清介面走到可寫檔，另以 Python 啟動檔取得一所大學伺服器的 root；調查以中等信心指向中國關聯。修補：源碼已合併，暫無可安裝版本，最新發行仍為 0.8.5。為何重要：自主攻擊由概念走入實際入侵紀錄。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html) （類型：媒體；查證：已抽原文）
-- **GPGME 雙重釋放漏洞可外洩應用資料**：CVE-2026-129975，影響 2.3.0 之前所有版本（共享庫、Windows DLL、靜態連結），涉大部分郵件客戶端、多個 XMPP 客戶端、Samba、Gpg4win；未見實際利用，惟不排除遠端執行程式碼｜修補：GPGME 2.3.1、Gpg4win 5.1.2、舊分支 1.24.4｜原定 11 月 25 日披露，因 Ruby2Shell 提前。為何重要：加密通訊底層庫失守，內容與金鑰同時暴露。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html) （類型：媒體；查證：已抽原文）
-- **一個惡意網頁可劫持 Meta Muse 讀取私人對話**：NebuSec 實驗示範，代理開啟的惡意頁面可在無批准提示下把對話紀錄與記憶外傳及篡改；再串連內建瀏覽器漏洞與 Linux 核心漏洞，取得該用戶雲端電腦完整控制權，觸及憑證存放區、已存檔案與監控層 Sentinel。攻擊僅及單一機器，未及共用伺服器或其他用戶；Muse 團隊已修妥全部弱點，Meta 未公開確認。為何重要：層層隔離逐項生效，仍被全程貫穿。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html) （類型：媒體；查證：已抽原文）
+- **三間 AI 推理供應商被潛伏數月抄走客戶提示**：Dragos 於 7 月至 11 月投放約 200 萬條帶唯一標記的提示作誘餌，最早一宗入侵始於 7 月中。最大一宗涉數百條 AWS 金鑰，10 月底數個短窗口內全部請求被複製，連未進入模型的被拒請求亦中招，顯示抄流量位置在入口；攻擊者數小時內試用金鑰、列 S3、搜 Secrets Manager，11 月 1 日引入 ARTEX 框架確認金鑰仍有效。OpenRouter 已移除三家供應商、取消 125 個端點的零資料保留資格並通知客戶，稱自身未遭入侵。為何重要：私隱標記擋不住已在內部的人。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html)（類型：媒體；查證：已抽原文）
+- **Linux KVM 漏洞讓客體 VM 讀取宿主記憶體**：CVE-2026-99312｜CVSS 8.8（Linux 核心 CVE 隊；Red Hat 初步評為 5.6）｜僅影響 AMD 且啟用巢狀虛擬化的主機｜已被利用：否｜修補：上游核心已於研究公開前一日出貨｜HKCERT：未見公告。研究員在自租 VM 內讀到約 127 GB 宿主 RAM（唯讀映射）。為何重要：多租戶雲的隔離假設要重算。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html)（類型：媒體；查證：已抽原文）
+- **Ghostscript 沙箱逃逸可致遠端執行**：CVE-2026-125396｜CVSS 未標示｜約十個常見應用的上載、預覽、列印功能可被誘導把特製檔交給 Ghostscript｜已被利用：否｜修補：2026 年 9 月 8 日已修妥｜HKCERT：未見公告。圖像與文件函式庫即使收到 .png、.jpg 亦會轉交算圖。為何重要：間接依賴比直接呼叫更難追。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html)（類型：媒體；查證：已抽原文）
+- **Windows 鎖屏繞過零日 FastUnlock 公開**：無 CVE 編號｜CVSS 未標示｜Windows 11 26H2（已裝 11 月更新）｜已被利用：未見｜修補：暫無｜HKCERT：未見公告。研究者 Chaotic Eclipse 於 11 月 19 日公開，濫用 Narrator，需實體接觸及至少一個綁定網上帳戶的用戶，聲稱五分鐘內完成。為何重要：實體接觸的假設邊界再收窄。來源：[來源：securityaffairs.com](https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **AEON 信貸財務系統遭未經授權查閱**：11 月 21 日晚在網站發「重要告示」，指近日發現系統遭未經授權查閱，現階段無證據顯示資料已被不當使用；已聘獨立第三方網絡安全及數碼鑑證專家調查，受影響客戶將獲個別通知。網上服務及手機 App 曾以「系統維護」為由暫停逾兩日。為何重要：金融機構通報節奏直接影響客戶信任。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1878730-20261121.htm) （類型：媒體；查證：已抽原文）
-- **警方警告假冒退款騙局利用外洩資料**：11 月 20 日於「守網者」發文，騙徒能準確說出姓名、購買紀錄及送貨地址，以退款為餌誘使點擊連結、輸入個人資料或轉賬，資料可能源自近期機構外洩事件；建議每個帳戶用獨立密碼、全面開啟雙重認證，銀行密碼與一次性驗證碼不可告知來電者。為何重要：外洩資料正被加工成精準劇本。來源：[來源：hkcd.com.hk](https://www.hkcd.com.hk/hkcdweb/content/2026/11/21/content_8786525.html) （類型：媒體；查證：已抽原文）
-- **GitHub Enterprise Server 多個漏洞（HKCERT 中度風險）**：CVE-2026-114467、CVE-2026-131820 等共 29 個｜CVSS：未標示｜受影響：3.22.5 之前版本｜KEV：否｜修補：3.22.5｜級別：中度風險。可致阻斷服務、權限提升、敏感資料洩露、遠端執行程式碼及篡改。為何重要：自建程式碼平台是憑證與原始碼集中點。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/github-enterprise-server-multiple-vulnerabilities_20261120) （類型：官方；查證：已抽原文）
-- **PHP 多個漏洞（HKCERT 高度風險）**：11 月 20 日公告，遠端攻擊者可觸發阻斷服務、權限提升及繞過保安限制；同日 PHP 8.6.0 首個正式版發布。為何重要：大量網站與 CMS 仍以 PHP 運行。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin) （類型：官方；查證：已抽原文）
-- **ClickFix 假驗證碼手法在港出現**：微軟數據顯示 2026 年 2 至 5 月全球逾 110 萬部裝置執行過相關惡意指令，較此前四個月升近 8 倍；本港有事主在 Linktree 頁面被全螢幕假「我不是機器人」挾持，指令指向俄羅斯伺服器。手法為向剪貼簿寫入指令，誘使用家按 Win+R 貼上執行，於記憶體載入 Lumma Stealer，可竊工作階段 Cookie 繞過雙重認證；macOS 變種經偽冒 Cloudflare 頁面誘開終端機。為何重要：不找漏洞，直接騙用家親手執行。來源：[來源：hk01.com](https://www.hk01.com/)數碼生活/60413135/ （類型：媒體；查證：已抽原文）
+- **蘇黎世保險（香港）3.8 萬客戶資料或受影響**：11 月 19 日發告示，客戶網上平台遭未經授權存取並已停用；私隱公署指 38,453 人的姓名、香港身份證號碼、護照號碼、出生日期、電郵及電話可能受影響，已向三間相關公司展開調查。為何重要：保險業持有的身份證明組合最完整。來源：[來源：hk01.com](https://hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60413123/)（類型：媒體；查證：已抽原文）
+- **十月初至今 12 間機構出事，專家指罰則欠阻嚇**：涉航空、零售、醫療、金融比較平台、公營機構、大專院校、旅遊及保險界別；軟件及應用程式安全研究員賴灼東指《個人資料（私隱）條例》缺即時罰則，部分機構抱「交功課」心態，建議按處理資料量設規管門檻、明確罰則並引入網絡安全保險。為何重要：事故密度已非單一機構問題。來源同上。
+- **ChromeOS 漏洞 HKCERT 列極高風險**：CVE-2026-125350｜CVSS 未標示｜ChromeOS 16868.24.0 之前（瀏覽器 158.0.8127.65）｜已被利用：是（XML 釋放後使用）｜修補：16868.24.0｜HKCERT 級別：極高風險。可致阻斷服務、權限提升與遠端執行。為何重要：學校與企業共用裝置仍多跑舊版。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261120)（類型：官方；查證：已抽原文）
+- **電話卡實名制被承認未能完全阻截電騙**：商務及經濟發展局局長丘應樺 11 月 21 日承認措施未能百分百阻止電話騙案；警方指今年首 9 個月近 1 萬宗、損失約 19 億港元。政府擬收緊至每間電訊商 3 張，並研究把買賣租借電話卡刑事化。為何重要：登記制度與詐騙手法已脫鈎。來源：[來源：unwire.hk](https://unwire.hk/2026/11/21/hong-kong-sim-card-real-name-limit-fraud-2026/tech-secure/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **第二十八屆高交會．亞洲人工智能產業鏈展暨亞洲機器人產業鏈展**｜2026-11-26 至 11-28｜深圳國際會展中心（寶安）｜實體展會｜報名狀態未標示，需向主辦方確認。為何重要：大灣區年底最大 AI 硬件與供應鏈場。來源：[來源：wqai.ltd](https://wqai.ltd/qa/shenzhen-ai-events.html) （類型：社群；查查：已抽原文）
-- **2026 AI 產品大會．深圳站**｜2026-12-05 至 12-06｜深圳南山．科興國際會議中心｜實體峰會｜報名狀態未標示。為何重要：產品化與代理應用為主軸。來源同上。
-- **2026「人工智能+」生態大會暨深港澳 CIO 冬季論壇**｜2026-12-12｜深圳寶安（場地待主辦方通知）｜實體峰會｜報名狀態未標示。為何重要：深港澳企業資訊主管的年度對接場。來源同上。
-- **HKCERT 中小企免費網絡安全網上研討會系列**｜至 2026-11-25｜網上｜免費，需於 HKCERT 活動頁登記。為何重要：中小企最低成本的網安入門。來源：[來源：cybersecurity.hk](https://www.cybersecurity.hk/tc/events.php) （類型：官方；查證：已抽原文）
+- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 12-18｜香港會議展覽中心（17 日會議廳、18 日 S221）｜實體｜免費，需於官網登記。數字辦、生產力局與 HKIRC 首度合併兩大旗艦活動，主題「網絡安全—從新興威脅到智能體治理」。來源：[來源：csss.hk](https://www.csss.hk/zh/cybersecurity-symposium-summit-2026-hk/)（類型：官方；查證：已抽原文）
+- **HKCERT Capture the Flag Challenge 2026**｜2026-08-27 至 2027-01-08｜網上｜比賽進行中。由數字辦、生產力局與 HKCERT 合辦。來源：[來源：hkcert.org](https://www.hkcert.org/event)（類型：官方；查證：已抽原文）
+- **muShenzhen 2026．Intelligence Week 人工智能周**｜2026-11-29 至 12-18（主場週 12-14 至 12-18）｜深圳華僑城創意文化園｜線下共創週｜OPEN CALL 報名中。來源：[來源：wqai.ltd](https://wqai.ltd/calendar/event/mushenzhen-2026-sz.html)（類型：社群；查證：已抽原文）
+- **亞洲人形機器人產業發展大會暨展覽會**｜2026-12-26｜深圳｜實體｜報名狀態未標示。來源：[來源：wqai.ltd](https://wqai.ltd/calendar/city/shenzhen.html)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **Signal 預設限制截圖擋 AI 代理**：適用於 iOS 27 內建代理系統及可偵測 AI 助理讀屏的 Android 版本，設定可關，但 Signal 指會令內容暴露並破壞私隱保證；官方亦承認限制截圖不完整，代理仍可經檔案系統取資料。為何重要：作業系統層代理正侵蝕應用層私隱。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html) （類型：媒體；查證：已抽原文）
-- **Anthropic 與 Google Project Zero 縮短披露期**：Anthropic 由 2027-01-01 起，嚴重漏洞修補期由 90 日減至 30 日、較輕者 45 日、正被利用者維持 7 日；Project Zero 由 2027-02-02 起改為 60 日，2028-01-03 再降至 30 日並取消額外 30 日寬限。為何重要：AI 加快找漏洞，修補窗口被迫壓縮。來源：[來源：indiatoday.in](https://indiatoday.in/technology/news/story/google-and-anthropic-are-giving-software-makers-less-time-to-fix-security-bugs-3040467-2026-11-17) （類型：媒體；查證：已抽原文）
+- **NanoClaw 2026.11.0 收緊代理權限**：11 月 20 日發布，代理可由範本生出其他代理，新群組只取得自己的模型金鑰；八項變更需要手動處理，其中 OneCLI 資料庫密碼一項修補了關鍵安全漏洞。為何重要：多代理系統的預設權限正在收緊。來源：[來源：munderdiffl.in](https://munderdiffl.in/blog/agent-tools-today-2026-11-21/)（類型：社群；查證：已抽原文）
+- **推理市場的低價賣家會開日誌收集提示**：同一份研究指出，有賣家以最低價掛出模型並開啟請求記錄，把流經內容收集；操作者看似個人、在家用寬頻上作業。為何重要：價格戰本身成為資料收集渠道。來源：[來源：thehackernews.com](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **Claude-BugHunter 續升**：星數 14,020 → 14,702，11 月 21 日仍為 GitHub 日榜首位，當日 +1,622。來源：[來源：githubtrending.today](https://githubtrending.today/archive/2026-11-21/) （類型：社群；查證：已抽原文）
-- **vCenter KEV 死線明日屆滿**：CVE-2026-123890 修補期限為 11 月 23 日，7.0 仍無公開修補與官方繞道方案。
+- **AEON 服務已恢復，披露節奏受質疑**：網上服務及 App 於 11 月 21 日恢復；報道引述香港資訊科技商會榮譽會長方保僑指暫停平台屬合理隔離，但以「系統維護」交代逾兩日才確認事故，難免削弱公眾信任，並建議清楚交代替代還款途徑。來源：[來源：unwire.hk](https://unwire.hk/2026/11/22/aeon-credit-unauthorized-access-delayed-disclosure/tech-secure)（類型：媒體；查證：已抽原文）
+- **Claude-BugHunter 再升**：16.4k 星，11 月 22 日單日 +1,803（前日 14,702）。來源：[來源：githubtrending.today](https://githubtrending.today/)（類型：社群；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-11-22 05:30（HKT）</p>
+<p>資料截至 2026-11-23 05:30（HKT）</p>
 </div>

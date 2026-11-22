@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sat, 21 Nov 2026 21:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-11-23（星期一）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-11-23</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-23</guid>
+      <pubDate>Sun, 22 Nov 2026 21:30:00 GMT</pubDate>
+      <description>OpenRouter 移除三家推理供應商，125 個端點失零保留資格。 / 蘇黎世保險（香港）3.8 萬客戶資料或受影響，私隱公署調查。 / Windows 鎖屏繞過零日 FastUnlock 公開，暫無修補。</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-11-22（星期日）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-11-22</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-25</guid>
       <pubDate>Sat, 24 Oct 2026 21:30:00 GMT</pubDate>
       <description>CISA把Collabora內建CODE指令注入列入KEV。 / GitLab修補CVSS 10.0未認證遠端執行漏洞。 / Moonshot發布Kimi K3.1 Pro，權重預定11月4日公開。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-10-24（星期六）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-10-24</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-24</guid>
-      <pubDate>Fri, 23 Oct 2026 21:30:00 GMT</pubDate>
-      <description>CISA 把 Arista VeloCloud Orchestrator SQL 注入列入 KEV。 / Storm-0940 用 ARTEX 代理對逾 2,250 個 Microsoft 365 租戶嘗試登入。 / NVIDIA 發布 Nemotron 3.5 Bolt E4B 4GB 本地代理模型。</description>
     </item>
   </channel>
 </rss>
