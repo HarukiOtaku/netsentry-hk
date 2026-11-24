@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-11-25",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-11-25",
+      "title": "每日科技與資安摘要 — 2026-11-25（星期三）",
+      "date_published": "2026-11-25T05:30:00+08:00",
+      "summary": "港怡醫院 App 病人資料外洩，醫健通接達暫停 / CISA 新增兩個 KEV：MONAI Label、MailAssure / Anthropic 推 Claude Ship，代理可批例行 PR"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-11-23",
       "url": "https://netsentry-hk.vercel.app/digests/2026-11-23",
       "title": "每日科技與資安摘要 — 2026-11-23（星期一）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-10-26（星期一）",
       "date_published": "2026-10-26T05:30:00+08:00",
       "summary": "CISA將Arista VeloCloud SQL注入列入KEV，聯邦限期10月26日。 / OpenAI宣布前沿模型訓練不再接駁即時互聯網。 / HKCERT就Fortinet及ISC BIND發出中度風險保安公告。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-10-25",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-10-25",
-      "title": "每日科技與資安摘要 — 2026-10-25（星期日）",
-      "date_published": "2026-10-25T05:30:00+08:00",
-      "summary": "CISA把Collabora內建CODE指令注入列入KEV。 / GitLab修補CVSS 10.0未認證遠端執行漏洞。 / Moonshot發布Kimi K3.1 Pro，權重預定11月4日公開。"
     }
   ]
 }
