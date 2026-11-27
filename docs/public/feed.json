@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-11-28",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-11-28",
+      "title": "每日科技與資安摘要 — 2026-11-28（星期六）",
+      "date_published": "2026-11-28T05:30:00+08:00",
+      "summary": "康文署 SmartPLAY 洩約 9 萬舊帳戶資料 / 八達通 7,500 客戶姓名相片受影響 / CISA 將 GeoServer 兩漏洞列入 KEV"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-11-27",
       "url": "https://netsentry-hk.vercel.app/digests/2026-11-27",
       "title": "每日科技與資安摘要 — 2026-11-27（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-10-29（星期四）",
       "date_published": "2026-10-29T05:30:00+08:00",
       "summary": "CISA新增Linux核心及VMware ESX已知利用漏洞，聯邦限期10月31日及11月11日。 / Google發布Gemini 4 Carbon，先向Fairwind網絡防衛者開放。 / HKCERT把Brotli列極高度風險，並就FortiBleed 2.0發警報。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-10-28",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-10-28",
-      "title": "每日科技與資安摘要 — 2026-10-28（星期三）",
-      "date_published": "2026-10-28T05:30:00+08:00",
-      "summary": "CISA新增Adobe Commerce及Brotli兩項已知利用漏洞，聯邦限期11月10日。 / DeepMind發布Genie 4，原生音訊即時世界模擬進入研究預覽。 / HKCERT把Microsoft Edge列極高度風險，須更新至156.0.4314.42或更新。"
     }
   ]
 }

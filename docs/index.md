@@ -1,92 +1,91 @@
 ---
 title: "今日摘要"
-date: 2026-11-27
+date: 2026-11-28
 ---
 
-# 每日科技與資安摘要 — 2026-11-27（星期五）
+# 每日科技與資安摘要 — 2026-11-28（星期六）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-27">/digests/2026-11-27</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-28">/digests/2026-11-28</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：城市售票網被黑客進入，約 130 萬用戶姓名、電話、電郵外洩；Drupal 新漏洞 CVE-2026-136716 已在野利用，HKCERT 列高度風險；Anthropic 把 Messages API 改寫成 Rust，每請求 CPU 減約七成。</p>
+<p><strong>📌 今日總結</strong>：康文署 SmartPLAY 與八達通同日披露被入侵，分別涉約 9 萬及 7,500 名用戶；警方近兩個月處理 30 宗網安事故，11 宗屬 API 漏洞；美軍 Cloud One 雲平台被攻入控制層，WP Rocket 外掛漏洞已在野利用。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- 城市售票網遭入侵，涉約 130 萬用戶資料
-- Drupal 新漏洞 CVE-2026-136716 已在野利用
-- Anthropic Messages API 轉 Rust，CPU 減七成
+- 康文署 SmartPLAY 洩約 9 萬舊帳戶資料
+- 八達通 7,500 客戶姓名相片受影響
+- CISA 將 GeoServer 兩漏洞列入 KEV
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Anthropic 把 Messages API 由 Python 改寫成 Rust**：11 月 25 日工程文章稱，Rust 版每請求少用約 70% CPU、逾 80% 記憶體，首字延遲中位數減約 20%，全程無停機；Claude 約一週寫出核心請求路徑初版，API 流量由 2024 年初至 2026 年秋增長約 1,800 倍。先前只把解析部分改寫成 Rust，僅省 8% 至 10% CPU，因每個 token 來回跨越語言三次而放棄。為何重要：驗證而非寫碼成為遷移瓶頸。來源：[來源：anthropic.com](https://www.anthropic.com/research/migrating-api-to-rust)（類型：官方；查證：已抽原文）
-- **OpenAI 合併 ChatGPT 的 Chat 與 Work 用量**：11 月 25 日起向小部分 Pro 用戶推出，兩者共用單一用量額度；Instant 模型對話仍無限且不計入，官方稱少數最重度用戶可能更早觸頂，12 月擴大推行。為何重要：同一訂閱的推理額度變相收緊。來源：[來源：techcrunch.com](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)（類型：媒體；查證：已抽原文）
-- **HKCERT 促更新 Microsoft Edge**：11 月 26 日公告 Edge 多個漏洞，級別中度風險，可致阻斷服務、偽冒、繞過保安限制、敏感資料外洩及遠端執行程式碼，修補為更新至廠商最新版本。為何重要：瀏覽器仍是最常被針對的入口。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261126)（類型：官方；查證：已抽原文）
+- **騰訊混元發布 Hy3D 3.6**：11 月 27 日推出，重點優化高模及 PBR 材質貼圖生成，已上線騰訊雲 Token Hub 提供 API，並接入 Miora、LAP、WorkRally；公司稱數百名內部 3D 美術盲測顯示幾何與紋理質素優於同類。為何重要：3D 資產生產流程被模型化。來源：[來源：hk.investing.com](https://hk.investing.com/news/stock-market-news/article-1779180)（類型：媒體；查證：已抽原文）
+- **Visa 擴展 Agentic Ready 至亞太第二階段**：11 月 27 日公布，初期逾 50 個合作夥伴，測試如何識別可信 AI 代理、代幣化憑證及支付處理；首階段 2026 年 4 月推出，區內 10 個市場逾 100 間發卡機構參與。為何重要：代理付款先要解決授權。來源：[來源：visa.com.hk](https://www.visa.com.hk/zh_HK/about-visa/newsroom/press-releases/nr-hk-261127-1.html)（類型：官方；查證：已抽原文）
+- **小鵬在港設機器人與 AGI 研究中心**：11 月 27 日宣布落戶香港科學園，聚焦機械人與通用人工智能研究，並計劃建立香港、深圳、廣州團隊協作機制；同日稱 IRON 人形機械人 76 個自由度、3 枚自研圖靈晶片（2,250 TOPS），2027 年 1 月進入硬件量產。為何重要：具身智能研發移近香港。來源：[來源：tw.tokenpost.com](https://tw.tokenpost.com/news/blockchain/77671)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **Qwen/Qwen3.8-27B**：28B 圖文輸入，月下載 6.05M、like 21.9k。為何重要：中型開源模型仍以數百萬下載領先。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **tencent/Hy4-flash**：220B 圖文輸入，月下載 10.5k、like 748，約 14 小時前更新。為何重要：騰訊以 220B 級模型加入開源競爭。來源同上
-- **thinkingmachines/Inkling-2-Small**：594B 圖文輸入，月下載 78.3k、like 1.53k。為何重要：Inkling 系列向更大尺寸延伸。來源同上
-- **SulphurAI/Sulphur-3**：參數量未標示，月下載 190k、like 1.21k，6 天前更新。為何重要：社群微調模型熱度不減。來源同上
-（上述模型頁面列表未標示 license。）
+- **thinkingmachines/Inkling-2-Mini**：26.4B 總參數、3.4B 活躍（迴圈後等效 5.4B），1M context，Apache 2.0；Hugging Face trending 第一，156k 下載、6.45k likes。為何重要：20GB 檢查點可跑 32GB Apple Silicon。來源：[來源：huggingface.co](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（類型：官方；查證：已抽原文）
+- **unsloth/Inkling-2-Mini-GGUF**：26B 量化版，3.3M 下載、1.6k likes，下載量遠高於原版。為何重要：本地推理需求集中到量化檔。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **prism-ml/Ternary-Bonsai-2.5-27B-GGUF**：27B 三元量化，383k 下載、625 likes，3 天前更新；列表未標 license。為何重要：低精度量化續成熱門賽道。來源同上
+- **baidu/ERNIE-5.5-Flash-Preview**：300B，2.61k 下載、391 likes；列表未標 license。為何重要：內地大模型以預覽版持續試水。來源同上
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **superdesigndev/treg**（Python，9,537 星，單日 +557）：自稱「代理工具的 OpenRouter」，集中接入各類 agent tool。為何值得留意：工具來源一旦集中即成供應鏈節點。來源：[來源：github.com](https://github.com/trending/python?since=daily)（類型：社群；查證：已抽原文）
-- **phone-harness/phone-harness**（Python，5,910 星，+105）：讓代理直接操控手機。為何值得留意：手機權限與資料暴露面大增。來源同上
-- **google-research/paper-orchestra**（Python，6,503 星，+112）：多代理自動撰寫研究論文的框架。為何值得留意：研究工作流程被代理化。來源同上
+- **elementalsouls/Claude-BugHunter**（Python，25,931 星，單日 +1,615）：打包 85 個 skill、681 個已披露報告模式，供漏洞獵人與外部紅隊使用。為何值得留意：攻擊知識被打包成代理技能。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
+- **HKUDS/CLI-Anything**（Python，66,922 星，+668）：把各類軟件包成 CLI 供代理呼叫。為何值得留意：代理可觸及的系統面擴大。來源同上
+- **firecrawl/firecrawl**（TypeScript，211,605 星，+833）：一個 API 接入 550 多個資料來源。為何值得留意：爬取層集中成單點風險。來源同上
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **N-able 修補 SSRF，CISA 列入 KEV**：11 月 16 日關閉 Mail Assure／SpamExperts 入口與 API，18 日確認遭攻擊（web 伺服器上憑證或曾被存取），21 日復原；調查中發現 LDAP 同步連線檢查不限制目的地，具權限的 API 用戶可令伺服器連向任意內網主機與埠。N-able 稱利用範圍限於單一自營伺服器。CVE-2026-134624｜CVSS 9.3（v4.0）｜Mail Assure／SpamExperts 早於 20261121.1943｜已被利用：是（KEV 11/26，同日另加 CVE-2026-133968）｜修補：20261121.1943｜HKCERT 級別：未見公告。為何重要：電郵過濾商成跳板。來源：[來源：securityweek.com](https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/)（類型：媒體；查證：已抽原文）
-- **1Password 客戶資料被竊，起點是員工 GitHub 帳戶**：11 月 19 日開始調查；攻擊者以該帳戶讀取私有 repo，並在後端服務植入惡意碼下載客戶紀錄，外洩姓名、電郵、帳戶與用戶 ID、公開金鑰、邀請與復原 token；密碼庫及加密金鑰未受影響，驗證碼由 6 位數字改為 10 位英數。為何重要：開發帳戶權限等同一把萬用鑰匙。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/)（類型：媒體；查證：已抽原文）
-- **京王電鐵逾 1,100 萬人資料或外洩**：9 月 26 日勒索攻擊，涉集團數十間子公司，10.63M 客戶、約 36 萬求職者、7.7 萬在職及前員工與家屬受影響；包括 160 萬外國旅客護照相片、約 1,000 人護照號碼、2 萬多張聯名信用卡、4.6 萬人身份文件；報道指集團為 Qilin。為何重要：交通與酒店資料庫一次過見底。來源：[來源：japantimes.co.jp](https://www.japantimes.co.jp/news/2026/11/25/japan/keio-personal-data-leakage/)（類型：媒體；查證：已抽原文）
-- **Flight Centre 第三方住宿系統被入侵**：11 月 26 日向澳交所通報，涉 Flight Centre、Travel Associates、Cruiseabout 及部分獨立代理；姓名與基本行程外洩，極少數含護照資料、電郵、電話、出生日期，罕見情況含健康或行動資訊；信用卡資料未受影響，已聘 Mandiant。為何重要：外判系統再成共同弱點。來源：[來源：abc.net.au](https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534)（類型：媒體；查證：已抽原文）
-- **漢堡王母公司遭勒索聲稱，未提供樣本**：組織 Inception 稱自 Restaurant Brands International 竊取約 80 萬個檔案，涉 12.6 萬名顧客客服紀錄、21.6 萬個事故資料夾、員工 OneDrive 與 Slack 訊息，並給予 48 小時回覆期限；未提供任何資料樣本，公司未確認。為何重要：未經證實的聲稱同樣可被用作釣魚誘餌。來源：[來源：cybernews.com](https://cybernews.com/security/burger-king-owner-ransomware-claims/)（類型：媒體；查證：已抽原文）
+- **美空軍 Cloud One 被攻入控制層**：路透 11 月 27 日報道，入侵於近一個月升級系統時發現，並導致平台運作受擾；消息指攻擊者利用軟件漏洞進入控制層，理論上可查軍機狀態及零件流動，惟未確認身分、範圍及有否取走資料；空軍稱不評論特定系統安全狀況。為何重要：雲端控制層等於總開關。來源：[來源：theguardian.com](https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing)（類型：媒體；查證：已抽原文）
+- **CISA 新增三個在野利用漏洞**：11 月 27 日列入 KEV，涉 GeoServer 兩個漏洞及 Drupal Core。CVE-2026-120705 為未認證 XML 注入（CVSS 8.6），CVE-2026-129243 為授權錯誤（8.8），可串連成未認證遠端執行程式碼。CVE-2026-120705、CVE-2026-129243｜CVSS 8.6／8.8（廠方評分）｜GeoServer 早於 2.27.7、2.28.0 至 2.28.5、3.0.0 至 3.0.1；GeoTools 早於 33.7、34.0 至 34.5、35.0 至 35.1｜已被利用：是｜修補：3.0.2、2.28.6、2.27.7｜GovCERT 級別：高威脅。為何重要：地圖伺服器常被忽略。來源：[來源：govcert.gov.hk](https://www.govcert.gov.hk/en/alerts_detail.php?id=2220)（類型：官方；查證：已抽原文）
+- **WP Rocket 未認證 RCE 已在野利用**：Patchstack 11 月 27 日稱首見利用為 11 月 25 日 15:27 UTC，其後急升；影響啟用 CSS 背景 LazyLoad 或本機字體功能的網站。CVE-2026-125812｜CVSS 9.8（Patchstack）｜早於 3.24.2｜已被利用：是（未入 KEV）｜修補：3.24.2｜HKCERT 級別：未見公告。為何重要：外掛是 WordPress 最弱一環。來源：[來源：patchstack.com](https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/)（類型：社群；查證：已抽原文）
+- **日本文部科學省採購系統被入侵**：10 月 1 日發現，11 月 25 日披露；約 16.4 萬筆公司及代表人紀錄、近 1,700 個電郵或外洩；已切斷內外通訊，通報個資保護委員會。為何重要：偵測與披露相隔近兩個月。來源：[來源：therecord.media](https://therecord.media/japan-education-ministry-cyberattack)（類型：媒體；查證：已抽原文）
+- **pCloud Pass 確認遭攻擊**：11 月 27 日承認，小量用戶電郵外洩並出現登入嘗試，部分已開雙重驗證的用戶亦收到新裝置通知；公司稱密碼及筆記未受影響，但未交代有否取走加密保險庫。為何重要：保險庫外流可離線破解。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **城市售票網被黑客進入，約 130 萬用戶受影響**：康文署 11 月 25 日公布，24 日接獲外判承辦商通報；外洩用戶名稱／姓名、電話、電郵，系統無登記身份證明文件，信用卡資料已遮蔽；已報警並通報保安局、數字政策辦公室及私隱公署，正陸續通知受影響者。系統由承辦商自資開發及擁有。為何重要：公營票務外判即風險集中點。來源：[來源：info.gov.hk](https://www.info.gov.hk/gia/general/202611/25/P2026112500564.htm)（類型：官方；查證：已抽原文）
-- **Drupal 保安限制繞過漏洞**：11 月 26 日公告。CVE-2026-136716｜CVSS 未標示｜受影響：早於 10.6.23、11.0.0 至 11.3.22、11.4.0 至 11.4.13｜已被利用：是｜修補：10.6.23、11.3.23、11.4.14｜HKCERT 級別：高度風險。可致權限提升、繞過保安限制及資料篡改；Drupal 11.2.x 及 10.5.x 以下已停止支援。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/drupal-security-restriction-bypass-vulnerability_20261126)（類型：官方；查證：已抽原文）
-- **近兩月至少 13 間機構向私隱公署通報**：11 月 26 日報道整理，另有蘇黎世保險約 3.8 萬客戶（11 月 17 日）、香港藝術節協會數千人（11 月 23 日，含信用卡號但不含 CVV）、港怡醫院（11 月 18 日，消息指約 49 萬人，院方未確認）、MoneySmart 約 30.5 萬項紀錄、崇光約 82 萬會員。報道引 HKCERT《香港網絡安全展望 2026》指問題源於外判與舊系統，並指現行條例無強制通報及直接罰款。為何重要：通報量反映制度誘因不足。來源：[來源：hkepc.com](https://www.hkepc.com/27359/)（類型：媒體；查證：已抽原文）
-- **GitLab 多個漏洞**：11 月 26 日公告｜HKCERT 級別：中度風險｜受影響：CE／EE 早於 19.6.2、19.5.9、19.4.11｜已被利用：未列｜修補：更新至上述版本。可致權限提升、資料外洩、阻斷服務、資料篡改及繞過保安限制。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/gitlab-multiple-vulnerabilities_20261126)（類型：官方；查證：已抽原文）
+- **康文署 SmartPLAY 被黑客非法進入**：11 月 26 日接外判承辦商通報，涉約 9 萬個 Leisure Link 帳戶的出生日期、電話、地址、性別及電郵，其中約 1,500 人有姓名；不涉身份證明及付款資料。已取消「重新啟動 Leisure Link 帳戶」、暫停「忘記用戶編號或密碼」功能，並將移除舊資料；已報警並通報保安局、數字政策辦公室及私隱公署。為何重要：舊系統資料成遺留缺口。來源：[來源：info.gov.hk](https://www.info.gov.hk/gia/general/202611/27/P2026112700634.htm)（類型：官方；查證：已抽原文）
+- **八達通系統遭網絡攻擊**：11 月 27 日早上偵測，涉約 7,500 名客戶姓名及相片，部分涉自動增值資料（銀行編號及金額），不涉信用卡或銀行戶口；另約 22,000 名商戶聯絡資料受影響，未發現客戶財務損失。為何重要：姓名加相片足以冒認身分。來源：[來源：octopus.com.hk](https://www.octopus.com.hk/tc/corporate/media/press-releases/2026/20261127.html)（類型：官方；查證：已抽原文）
+- **警方兩個月處理 30 宗網安事故**：10 月 1 日至 11 月 24 日，14 宗勒索軟件、11 宗 API 漏洞、5 宗其他，最大一宗涉約 100 萬名客戶；私隱署今年至 11 月 25 日接獲 330 宗通報（按年升 48%），黑客入侵 156 宗佔 47%。為何重要：API 金鑰寫入原始碼是共同死因。來源：[來源：hk01.com](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415714)（類型：媒體；查證：已抽原文）
+- **保柏香港客戶資料被未經授權查閱**：客戶通知指香港身份證號碼、出生日期、保單或會員號碼曾被查閱；已暫停受影響功能、重設手機應用程式密碼，並通報警方、私隱公署及保監局；未披露人數及事發日期。為何重要：身份證號碼難以更改。來源：[來源：unwire.hk](https://unwire.hk/2026/11/27/bupa-hong-kong-unauthorised-customer-data-access/tech-secure)（類型：媒體；查證：已抽原文）
+- **MongoDB 多個漏洞**：11 月 27 日公告｜HKCERT 級別：中度風險｜影響阻斷服務、遠端執行程式碼、資料洩露、繞過保安限制、篡改及權限提升｜公告列 48 個 CVE，受影響版本及修補依 MongoDB 保安公告｜已被利用：未列。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/mongodb-multiple-vulnerabilities_20261127)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 2026-12-18｜香港會議展覽中心（12 月 17 日會議廳、12 月 18 日 S221）｜實體｜免費，網上登記已開放。數字辦、生產力局與 HKIRC 首度合併兩大旗艦活動，主題「網絡安全—從新興威脅到智能體治理」。來源：[來源：csss.hk](https://www.csss.hk/zh/cybersecurity-symposium-summit-2026-hk/)（類型：官方；查證：已抽原文）
-- **聯校人工智能與網絡安全大賽 2026**｜賽前線上訓練 2026-11-28；比賽暨頒獎 2026-12-19 13:00–17:30｜香港（頁面未列場地）｜實體｜報名開放，每校最多 2 隊、每隊最多 2 名中四至中六學生及 1 名負責老師。來源：[來源：hkiit.edu.hk](https://hkiit.edu.hk/zh-hant/node/375)（類型：官方；查證：已抽原文）
-- **香港網安奪旗賽 2026**｜2026-08-27 至 2027-01-08，決賽 2027-01-07 10:00–17:00｜香港會議展覽中心（暫定）｜預賽線上、決賽實體｜報名已於 2026-11-04 12:00 截止，決賽由各組預賽前 10 隊（國際組前 5 隊）晉級。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hkcert-capture-the-flag-challenge-2026)（類型：官方；查證：已抽原文）
-- **「狩網運動2026」**｜2026-09-07 至 2027-02-28｜香港，線上及機構參與｜報名狀態：資訊安全網未列明，須向主辦（警方網罪科／Cyberbay）查詢。來源：[來源：infosec.gov.hk](https://www.infosec.gov.hk/tc/news-events/search-by-news-events?year=2026)（類型：官方；查證：已抽原文）
+- **2027 WAIC HONG KONG 全球啟新盛會**｜2026-12-10 至 2026-12-11｜香港科學園｜實體｜售票中，兩日套票人民幣 5,800（約港幣 7,250）。首日談算力與 Agentic AI，次日談產業落地。來源：[來源：it-square.hk](https://it-square.hk/article/2026/11/20261127waichkguide)（類型：媒體；查證：已抽原文）
+- **2026 人工智能合作與治理國際論壇**｜2026-12-02 至 2026-12-03｜香港科技大學｜實體｜報名開放。清華大學、香港科技大學與新加坡國立大學合辦，主題為「共創可信、安全、普惠的人工智能未來」。來源：[來源：news.qq.com](https://news.qq.com/rain/a/20261112A0EJVA00)（類型：媒體；查證：已抽原文）
+- **2026 XAIR 大會（AI 躍遷，具身明智）**｜2026-12-10 至 2026-12-12｜深圳前海國際會議中心｜實體｜日曆頁標「待舉行」，報名狀態以官方報名頁為準。來源：[來源：wqai.ltd](https://wqai.ltd/qa/ai-events-2026-12.html)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **Anthropic 開始派發 15 億美元版權和解金**：11 月 26 日已有作者表示收到款項，全額折合約每本書 3,000 美元，部分款項明年初補發。為何重要：集體訴訟進入實際賠付階段。來源：[來源：theverge.com](https://www.theverge.com/ai-artificial-intelligence/1043087/anthropic-has-started-paying-out-its-copyright-settlement-to-authors)（類型：媒體；查證：已抽原文）
-- **Anthropic IPO 交割細節曝光**：11 月 25 日提交 8-K；公開發行 11.27 億股、每股 83 美元，集資約 935 億美元；AMD、Broadcom、Google、Micron、Microsoft、Nvidia 與 TSMC Partners 另以同價認購約 3.13 億股無投票權 Class N，涉 260 億美元；創辦人公司以 7 美元持 1 股 Class F，握 50.1% 投票權。為何重要：巨額資金與創辦人控制權並行。來源：[來源：thedeskresearch.com](https://www.thedeskresearch.com/publications/anthropics-filing-confirms-its-ipo-closing-and-sets-9784cf3b)（類型：媒體；查證：已抽原文）
+- **立法會擬加緊急議程討論資料外洩**：有議員初步統計過去兩個月 17 間機構、312 萬人次資料外洩，已去信保安事務委員會要求下周二加插緊急議程；另有議員要求檢視《私隱條例》，研究強制通報及規管外判承辦商。為何重要：制度層面壓力升溫。來源：[來源：hk.on.cc](https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128033019421-1128_00822_001.html)（類型：媒體；查證：已抽原文）
+- **HKCERT 首十個月處理逾 1.4 萬宗事故**：按年增 7%，釣魚最嚴重，電子商貿及零售約佔一成；顧問指騙徒近期直接提供轉數快號碼收款，行騙對象延伸至事主親友。為何重要：事故總量未見回落。來源同上
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **Drupal 屬兩個不同漏洞**：昨日報的 CVE-2026-132165（11 月 19 日修補）與今日 HKCERT 的 CVE-2026-136716 並非同一問題，後者修補版為 10.6.23、11.3.23、11.4.14，同樣已在野利用。
-- **香港網絡安全與未來應變研討會 2027 報名已開放**：截止 2027-01-05 中午 12 時，地點與時間不變。
+- **Drupal CVE-2026-136716 已列入 CISA KEV**：昨日 HKCERT 列高度風險並指在野利用，11 月 27 日 CISA 正式納入 KEV，與昨日判斷一致。
+- **城市售票網事件升級處理**：康文署指過去數天 URBTIX 及 SmartPLAY 接連被黑客非法進入，將請警方檢視是否涉及嚴重不法行為。
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-11-27 05:30（HKT）</p>
+<p>資料截至 2026-11-28 05:30（HKT）</p>
 </div>
