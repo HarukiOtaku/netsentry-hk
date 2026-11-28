@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-11-29（星期日）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-11-29</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-29</guid>
+      <pubDate>Sat, 28 Nov 2026 21:30:00 GMT</pubDate>
+      <description>建造業議會 App 或洩 50 萬工人資料 / 數字辦向各決策局發緊急保安警示 / College Board 確認遭 AI 工具入侵</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-11-28（星期六）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-11-28</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-30</guid>
       <pubDate>Thu, 29 Oct 2026 21:30:00 GMT</pubDate>
       <description>CISA把GitLab遠端執行程式碼漏洞列入KEV，聯邦限期11月1日。 / 思科ASA／FTD SSL VPN洞正被利用，HKCERT評高度風險。 / OpenAI更新公開Model Spec：以五項價值重組指引：忠於人類意圖、減害、誠實透明、人類能動性、關懷；並調整部分行為預設、刪減大量文風細則。為何重要：代理行為規範改以價值層表述。來源：[來源：openai.com](https://openai.com/index/updated-model-spec/)（官方；查證：已抽原文）</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-10-29（星期四）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-10-29</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-29</guid>
-      <pubDate>Wed, 28 Oct 2026 21:30:00 GMT</pubDate>
-      <description>CISA新增Linux核心及VMware ESX已知利用漏洞，聯邦限期10月31日及11月11日。 / Google發布Gemini 4 Carbon，先向Fairwind網絡防衛者開放。 / HKCERT把Brotli列極高度風險，並就FortiBleed 2.0發警報。</description>
     </item>
   </channel>
 </rss>
