@@ -1,90 +1,93 @@
 ---
 title: "今日摘要"
-date: 2026-11-29
+date: 2026-11-30
 ---
 
-# 每日科技與資安摘要 — 2026-11-29（星期日）
+# 每日科技與資安摘要 — 2026-11-30（星期一）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-29">/digests/2026-11-29</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-11-30">/digests/2026-11-30</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：建造業議會 App 被未經授權存取，或涉約 50 萬名註冊工人資料，成近期最大宗；數字辦向各部門發緊急保安警示，孫東指 AI 令漏洞更快被發現；美國 College Board 確認遭 AI 工具輔助入侵。</p>
+<p><strong>📌 今日總結</strong>：香港單日再有兩間保險公司公布資料外洩，富衛涉約 4,300 人、保誠客戶平台遭未授權查閱；日本 KARTE 營銷平台事故擴至 New Balance 374 萬筆紀錄，AWS re:Invent 今日開幕。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- 建造業議會 App 或洩 50 萬工人資料
-- 數字辦向各決策局發緊急保安警示
-- College Board 確認遭 AI 工具入侵
+- 富衛香港 4,300 人外洩，涉代理身份證號碼
+- 保誠客戶平台遭未授權查閱，已通報
+- KARTE 事故擴至 New Balance 日本
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **中國電信開源 Xing4.1-Preview**：287B 稀疏 MoE，結合 MLA 與 DSA 注意力、原生 100 萬 token 上下文；全程以 8,192 張昇騰 910C 及 MindSpore 訓練，權重已上架 Hugging Face，並提供天翼 MaaS API。為何重要：國產算力訓練路線完整公開。來源：[來源：huggingface.co](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)（類型：官方；查證：已抽原文）
-- **Sber 的 GigaChat4-708B-A41B 上榜**：710B 文字生成模型，一日內升至 Hugging Face 熱門榜第 16 位，30 日下載 644 次、145 likes。為何重要：俄語系模型加入開源競賽。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **AWS re:Invent 2026 今日開幕**：11 月 30 日至 12 月 4 日於拉斯維加斯舉行，逾 2,200 場 session、5 場 keynote，預計逾 6 萬人出席，開發者 keynote 於開幕日晚上舉行。為何重要：代理式 AI 與雲端安全年度發布集中於此。來源：[來源：aboutamazon.com](https://www.aboutamazon.com/news/aws/what-is-aws-reinvent)（類型：官方；查證：已抽原文）
+- **百度 ERNIE-5.5-Flash-Preview 上架**：Hugging Face 顯示為 300B 文字生成模型，4.71k 下載、466 likes，授權未於列表頁標示。為何重要：國產旗艦以預覽版先行釋出。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **Gemini 4 Carbon 促銷價今日到期**：官方公告的每百萬 token $2 輸入、$10 輸出推廣價於 11 月 30 日結束，之後為 $4 及 $20。為何重要：代理營運成本須重新估算。來源：[來源：blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **thinkingmachines/Inkling-2-Mini**：26B 圖文輸入模型，連續 8 日上榜，177k 下載、6.59k likes。為何重要：小體積多模態仍最受關注。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **unsloth/Inkling-2-Mini-GGUF**：3.62M 下載、1.68k likes，量化版下載量約為原版 20 倍。為何重要：本地推理集中於量化檔。來源同上
-- **prism-ml/Ternary-Bonsai-2.5-27B-GGUF**：27B 三元量化，474k 下載、727 likes。為何重要：低精度量化續成熱門。來源同上
-- **Lightricks/LTX-2.5**：圖生視頻模型，3.09M 下載、13.8k likes，累計 26 日上榜。為何重要：影片生成需求未見降溫。來源同上
-（授權：上述列表頁未標示，需逐一核對模型卡）
+- **deepseek-ai/DeepSeek-V4.1-Flash-1017**：763B、554k 下載、6.92k likes。為何重要：旗艦規模模型仍提供權重下載。來源同上
+- **nvidia/Nemotron-Labs-Image-30B-A3B**：33B 文字生成圖像，2.33k 下載、439 likes。為何重要：晶片廠以自家模型切入生成圖像。來源同上
+- **KRAFTON/Raon-1-mini（遊戲相關）**：29B 文字生成，2.24k 下載、255 likes。為何重要：遊戲公司開始發布自研基礎模型。來源同上
+- **SulphurAI/Sulphur-3**：888k 下載、1.52k likes，本週新上榜。為何重要：非主流團隊以量取勝。來源同上（授權：列表頁未標示）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **mjmirza/app-store-compliance**（Shell，8,524 星，單日 +907）：整理 128 個 App Store 與 Google Play 被拒模式，並追蹤 117 個合規期限（EU AI Act、DSA、COPPA）。為何值得留意：合規知識被打包成代理技能。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
-- **Tracer-Cloud/opensre**（Python，16,388 星，+270）：開源的 CI/CD 可靠性代理。為何值得留意：發佈流程自動化擴大攻擊面。來源同上
-- **jingyaogong/minimind**（Python，72,536 星，+391）：聲稱兩小時由零訓練 64M 參數模型。為何值得留意：本地訓練門檻再降。來源同上
-- **cursor/plugins**（TypeScript，20,163 星，+214）：Cursor 外掛規格與官方外掛。為何值得留意：代理權限邊界由外掛定義。來源同上
+- **elementalsouls/Claude-BugHunter**：技能包含 85 個技能、16 個 slash command、681 個已披露報告模式，覆蓋 24 類漏洞。為何值得留意：紅隊流程被打包成代理技能。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
+- **HKUDS/CLI-Anything**（Python，68,109 星，單日 +617）：把各類軟件包成代理可用的 CLI。為何值得留意：代理的工具權限邊界由 CLI 界定。來源同上
+- **firecrawl/firecrawl**（TypeScript，212,892 星，+657）：供代理抓取與檢索 550+ 數據源。為何值得留意：檢索層成主要攻擊面。來源同上
+- **mvanhorn/last30days-skill**（Python，77,394 星，+556）：跨 Reddit、X、YouTube 做主題研究。為何值得留意：公開情報蒐集門檻再降。來源同上
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **College Board 確認資料外洩**：11 月 28 日確認，攻擊者以 AI 工具在專業帳戶註冊頁找到漏洞，進入建立新帳戶及提交 CSS Profile 的系統，可重設部分用戶密碼並取得姓名、電郵；已暫停新註冊及 CSS Profile 服務，考試分數與試題庫未被存取；同一時間另一間存檔財務資料的第三方供應商亦遭入侵。為何重要：AI 已用於實戰找漏洞。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)（類型：媒體；查證：已抽原文）
-- **Cacti 零日公開 PoC，暫無修補**：11 月 26 日公開的「4HTTP2SHELL」只需四個 HTTP 請求即可在啟用 guest 帳戶的伺服器執行命令，研究員未先通報廠方。CVE：未分配｜CVSS：未評分｜受影響：Cacti 1.2.31（更早版本未確認）｜已被利用：暫無報告｜修補：無，建議停用 guest 帳戶並限制網頁介面存取。為何重要：監控平台握有 SNMP 憑證。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)（類型：媒體；查證：已抽原文）
-- **GitLab 多漏洞，RCE 已有 PoC**：GovCERT 11 月 27 日發高威脅警報，涉多個 CVE。CVE-2026-105437｜CVSS：未公布｜受影響：CE 及 EE 早於 19.6.2、19.5.9、19.4.11｜已被利用：未列 KEV，已有 PoC｜修補：19.6.2、19.5.9、19.4.11｜級別：GovCERT 高威脅（HKCERT 已列公告）。為何重要：版本控制系統一封即全線停擺。來源：[來源：govcert.gov.hk](https://www.govcert.gov.hk/en/alerts_detail.php?id=2217)（類型：官方；查證：已抽原文）
-- **Q-Dir 與 DesktopOK 官方渠道被入侵**：AhnLab 證實官方網站下載檔及自動更新均被替換，附 Python 遙控木馬，並以開發者有效數碼簽章簽署；涉 Q-Dir 12.83.0.0、12.84.0.0、12.85.0.0 及 DesktopOK 12.82.0.0、12.85.0.0；木馬內含 1,206 個防毒及 EDR 程序清單。為何重要：簽章有效不等於安全。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)（類型：媒體；查證：已抽原文）
-- **NVIDIA 被列勒索軟件洩密站**：Gentlemen 於洩密站列出 NVIDIA 並設倒數至 11 月 28 日，但未提供被竊檔案樣本；NVIDIA 稱未見系統或網絡被入侵，正調查可能受影響的第三方夥伴；該組織聲稱累計逾 1,100 名受害者。為何重要：供應鏈成為勒索切入點。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/)（類型：媒體；查證：已抽原文）
+- **New Balance 日本 374 萬筆紀錄外洩**：11 月 29 日公布，源於營銷分析平台 KARTE（PLAID）被入侵，涉客戶編號、性別、出生日期、購買產品名稱及 120,000 個雜湊電郵，不含姓名、電話、信用卡及密碼；PLAID 指連線數據涉 570 間企業、分析數據涉 487 間、整合憑證涉 754 間。為何重要：一個營銷平台可拖累數百間企業。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)（類型：媒體；查證：已抽原文）
+- **SAP 確認 GitHub 環境遭入侵**：德媒引述內部備忘錄指事件代號「Project Granite」，攻擊者竊取員工認證 token，複製並修改 GitHub 上的原始碼，疑有 AI 工具協助；SAP 稱未發現客戶業務數據被存取。為何重要：源碼託管帳戶成供應鏈入口。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)（類型：媒體；查證：已抽原文）
+- **pCloud Pass 確認被攻擊**：11 月 27 日承認部分用戶電郵外洩及有人嘗試登入，稱密碼庫內容未被破解，但未交代加密密碼庫有否被取走；同月 mSecure 及 1Password 亦分別出事，後者為員工 GitHub 帳戶被盜後遭推送惡意代碼。為何重要：密碼管理器成集中目標。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)（類型：媒體；查證：已抽原文）
+- **CISA 一次過加入 10 個 KEV**：11 月 25 日新增，包括 5 個 Mitel MiCollab 漏洞（CVE-2026-133275 任意檔案上傳、CVE-2026-133311 弱認證、CVE-2026-133323 命令注入等）、HPE Juniper Session Smart 的 CVE-2026-103406 及 Xen Orchestra 的 CVE-2026-133469。CVE：上述多個｜CVSS：公告未列｜已在野利用：是｜修補：依廠商公告。為何重要：通訊與虛擬化平台同時被點名。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **PAN-OS 遭 PHP2Shell 與 Fragnesia 串連攻擊**：Palo Alto 11 月 25 日確認，被針對者均把管理介面暴露於互聯網，已為 10.2、11.1、11.2、12.1、12.2 提供修補。為何重要：管理介面外露等同開門。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **建造業議會 App 或洩約 50 萬工人資料**：11 月 27 日偵測到 CIC APP 伺服器可疑活動，未經授權人士存取姓名、出生日期、性別、電話及身份證明文件號碼，不涉財務資料；已暫停 App、委聘第三方鑑證、報警並通報私隱公署及數字辦，工地拍卡系統維持正常。為何重要：身份證號碼無法更改。來源：[來源：cic.hk](https://www.cic.hk/content/dam/cic-data/cic/press-release/media/2026/20261128CICAPPPressStatementcFinal.pdf)（類型：官方；查證：已抽原文）
-- **數字辦向各部門發緊急保安警示**：11 月 28 日表示已指示各部門優先檢查涉個人及敏感資料的重要系統，要求部門與承辦商切實履行網絡安全責任、強化事故通報機制；並向各決策局及部門發出緊急警示，要求全面檢視所有面向互聯網的系統。為何重要：外判不等於免責。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1879606-20261128.htm)（類型：媒體；查證：已抽原文；另見 [來源：hk01.com](https://www.hk01.com/)社會新聞/60415908）
-- **孫東：AI 令漏洞更快被發現**：11 月 28 日稱近日網絡攻擊非常嚴重，AI 可迅速找出系統問題及漏洞再展開攻擊，屬很大挑戰，政府與業界須共同研究應對；並預告年底公布「香港新型工業化中長期發展方案」。為何重要：政策重心由發展轉向風險並重。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1879599-20261128.htm)（類型：媒體；查證：已抽原文）
+- **富衛香港 4,300 人資料外洩**：11 月 29 日公布 11 月 24 日偵測到網上平台有未經授權活動；私隱專員公署指涉約 1,600 名客戶及約 2,700 名保險代理，客戶或涉姓名、出生日期及銀行戶口號碼，代理涉姓名、香港身份證號碼及地址，公署已展開循規審查。為何重要：身份證號碼外洩無法補救。來源：[來源：hk01.com](https://www.hk01.com/)社會新聞/60416249（類型：媒體；查證：已抽原文）
+- **保誠客戶服務平台遭未授權查閱**：11 月 29 日公布 11 月 26 日發現事件，可能涉身份證、保單號碼及部分聯絡資料，不涉完整信用卡資料，已通報警方及私隱專員公署，myPrudential 服務如常。為何重要：保單號碼足以支撐精準詐騙。來源：[來源：news.tvb.com](https://news.tvb.com/sc/1209036)（類型：媒體；查證：已抽原文）
+- **警方兩個月處理 30 宗事故，11 宗涉 API 漏洞**：10 月 1 日至 11 月 24 日共 30 宗，14 宗勒索軟件、16 宗黑客入侵；部分機構把 API 密鑰留在 App 或網頁原始碼，密鑰外洩後可越權存取客戶資料。為何重要：密鑰管理比防火牆更關鍵。來源：[來源：unwire.hk](https://unwire.hk/2026/11/28/hong-kong-police-cyber-incidents-ai-scams/tech-secure/)（類型：媒體；查證：已抽原文）
+- **私隱公署今年接獲 330 宗外洩通報**：截至 11 月 25 日，156 宗涉黑客入侵（佔 47%），較去年同期 75 宗增逾一倍，113 宗在 10 月或之後接獲。為何重要：通報量反映實際攻擊密度。來源同上
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 2026-12-18｜香港會議展覽中心（17 日 1 樓會議廳、18 日 S221）｜實體｜報名即將開放。數字辦、生產力局與 HKIRC 首度合併兩大旗艦活動，主題為「從新興威脅到智能體治理」。來源：[來源：csss.hk](https://csss.hk)（類型：官方；查證：已抽原文）
-- **教師持續專業發展研討會（13）：AI 輔助教與學**｜2026-12-03｜線上 Zoom｜免費｜報名至 2026-12-03 15:00。內容涉本地部署 LLM、RAG 及教學 Guardrails 下的私隱與資訊安全。來源：[來源：info.edcity.hk](https://info.edcity.hk/zh/event/12335)（類型：官方；查證：已抽原文）
-- **2026 物聯網產業大會暨第 23 屆慧聰品牌盛會**｜2026-12-15｜深圳龍華希爾頓逸林酒店｜實體｜報名連結已開放。主題「智聯萬物•韌性生長」，設 AI 大模型落地、端側 AI 芯片及供應鏈韌性議題。來源：[來源：cnmobile.prnasia.com](https://cnmobile.prnasia.com/story/557204-1.shtml)（類型：官方新聞稿；查證：已抽原文）
+- **AI 與人型機械人全接觸 2026**｜2026-11-30 至 2026-12-05｜香港 九龍達之路 78 號生產力大樓｜實體｜今日開始，部分訓練營需登記。涵蓋大灣區國際人工智能與機器人高峰會、企業賦能訓練營及具身智能訓練場導賞。來源：[來源：campaigns.hkpc.org](https://campaigns.hkpc.org/zh-hk/ai-with-hkpc)（類型：官方；查證：已抽原文）
+- **人工智能教育應用展 2026**｜2026-12-15 至 2026-12-16｜生產力大樓 1 樓及 LG1｜實體｜需預先登記。逾 50 間參展單位、40 場以上講座及工作坊，含數據保安及網絡安全建議。來源：[來源：campaigns.hkpc.org](https://campaigns.hkpc.org/zh-hk/aiineducation2026)（類型：官方；查證：已抽原文）
+- **數碼港人工智能互動體驗**｜2026-12-17（16:00、17:00 兩場）｜數碼港 3 期 C 區 302 室｜實體｜需網上報名。廣東話進行，含 AI 生成圖片辨識與防騙。來源：[來源：cyberport.hk](https://www.cyberport.hk/zh-hk/ai_for_all_programme/)（類型：官方；查證：已抽原文）
+- **GAIC 全球人工智能大會·AI 教育論壇（深圳站）**｜2026-12-22｜深圳南山 深圳灣 ECO 國際會議中心｜實體｜活動行售票中。議程涵蓋 AI 教育政策、課程革新與安全合規。來源：[來源：huodongxing.com](https://huodongxing.com/event/6881238463100)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **河套香港園區數據流跨境流動下月啟動**：孫東指會先選試點單位，園區西面跨河橋預計明年中投入運作，年底前另有 5 幢大樓陸續落成，兩幢產業化大樓出租率已達 100%。為何重要：跨境數據安排進入執行階段。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1879599-20261128.htm)（類型：媒體；查證：已抽原文）
-- **熱門榜被同一模型衍生版佔據**：Inkling-2-Mini 系列至少 5 個變體（GGUF、Uncensored、GSQ-RCO、Strata、abliterated）同時在榜，原版 177k 下載，量化版合計逾 500 萬。為何重要：社群以量化與微調分流需求。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **KARTE 停運至最快 2027 年 1 月中**：PLAID 指需重建系統結構，目標 1 月中旬分階段重開並委第三方驗證；又確認契約終止後應刪除的數據因管理缺失而殘留。為何重要：停運成本可與外洩本身相當。來源：[來源：plaid.co.jp](https://plaid.co.jp/news/20261120/)（類型：官方；查證：已抽原文）
+- **德國 BSI 警告代理式 AI 攻擊工具**：聯邦資訊安全局點名 ARTEX、CAIRN、PentAGI 等可自主執行任務的工具，呼籲機構以事故應變為重心。為何重要：自動化攻擊已進入監管視野。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **SmartPLAY 進入調查階段**：數字辦 11 月 26 日接獲康文署通報後，已與康文署及外判承辦商召開緊急會議，要求深入調查、提交報告並全面檢查系統，同時加強監控可疑活動。
-- **Drupal CVE-2026-136716 修補期限逼近**：CISA 設定 2026-11-30 為期限，並要求按 BOD 26-04 進行取證檢視。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+- **Drupal CVE-2026-136716 今日為 CISA 期限**：Drupal 確認「正在被利用」，未修補者應升級至 10.6.23、11.3.23 或 11.4.14，或於網頁伺服器封鎖安裝程式路徑。CVE：CVE-2026-136716｜CVSS：未公布｜已在野利用：是｜HKCERT 級別：高度風險。
+- **Cacti 修補已合併但未發新版**：11 月 28 日 PR #9013 併入 1.2.31 維護分支，阻止訪客帳戶儲存設定；仍無 CVE、無新發行版，官方修補預期在 1.2.32。
+- **SmartPLAY 受影響人數約 9 萬**：私隱專員公署 11 月 27 日接獲康文署通報，初步估計涉約 9 萬人，資料或包括姓名、性別、出生日期、地址、電郵及電話。
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-11-29 05:30（HKT）</p>
+<p>資料截至 2026-11-30 05:30（HKT）</p>
 </div>

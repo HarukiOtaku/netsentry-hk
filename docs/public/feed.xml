@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:45:11 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-11-30（星期一）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-11-30</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-30</guid>
+      <pubDate>Sun, 29 Nov 2026 21:30:00 GMT</pubDate>
+      <description>富衛香港 4,300 人外洩，涉代理身份證號碼 / 保誠客戶平台遭未授權查閱，已通報 / KARTE 事故擴至 New Balance 日本</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-11-29（星期日）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-11-29</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-31</guid>
       <pubDate>Fri, 30 Oct 2026 21:30:00 GMT</pubDate>
       <description>CISA把Ivanti Connect Secure兩項漏洞列入已知利用目錄。 / 國泰稱Amadeus系統遭未授權存取，約5.3萬宗預訂受影響。 / OpenAI與Google將尊重robots.txt內統一AI訓練偏好。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-10-30（星期五）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-10-30</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-30</guid>
-      <pubDate>Thu, 29 Oct 2026 21:30:00 GMT</pubDate>
-      <description>CISA把GitLab遠端執行程式碼漏洞列入KEV，聯邦限期11月1日。 / 思科ASA／FTD SSL VPN洞正被利用，HKCERT評高度風險。 / OpenAI更新公開Model Spec：以五項價值重組指引：忠於人類意圖、減害、誠實透明、人類能動性、關懷；並調整部分行為預設、刪減大量文風細則。為何重要：代理行為規範改以價值層表述。來源：[來源：openai.com](https://openai.com/index/updated-model-spec/)（官方；查證：已抽原文）</description>
     </item>
   </channel>
 </rss>
