@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-01（星期二）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-01</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-01</guid>
+      <pubDate>Mon, 30 Nov 2026 21:30:00 GMT</pubDate>
+      <description>卓健醫療 30 萬人資料疑外洩，醫健通連接暫停 / 港府 18 項措施，12 月起 AI 保安掃描 / CISA 新增 Rejetto HFS、TYPO3 已利用漏洞</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-11-30（星期一）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-11-30</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-01</guid>
       <pubDate>Sat, 31 Oct 2026 21:30:00 GMT</pubDate>
       <description>考評局：約1.69萬名國際試申請人資料外洩，文憑試系統未受影響。 / 私隱署裁定醫管局對承辦商監管不足，聯合醫院外洩56,243人資料違例。 / GitLab遠端執行與思科SSL VPN阻斷服務漏洞仍列已知利用目錄。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-10-31（星期六）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-10-31</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-10-31</guid>
-      <pubDate>Fri, 30 Oct 2026 21:30:00 GMT</pubDate>
-      <description>CISA把Ivanti Connect Secure兩項漏洞列入已知利用目錄。 / 國泰稱Amadeus系統遭未授權存取，約5.3萬宗預訂受影響。 / OpenAI與Google將尊重robots.txt內統一AI訓練偏好。</description>
     </item>
   </channel>
 </rss>
