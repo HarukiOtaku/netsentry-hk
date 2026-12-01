@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:45:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:45:11 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-02（星期三）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-02</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-02</guid>
+      <pubDate>Tue, 01 Dec 2026 21:30:00 GMT</pubDate>
+      <description>樹仁大學兩系統遭入侵，717 人資料外洩 / 港安醫院司徒拔道 1,244 人資料存披露風險 / DeepMind 開源 CellGemma，單 GPU 可跑篩選</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-01（星期二）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-01</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-02</guid>
       <pubDate>Sun, 01 Nov 2026 21:30:00 GMT</pubDate>
       <description>FBI把幣安逾60億美元失竊歸於北韓TraderTraitor。 / 國泰：Amadeus外洩約5.3萬宗預訂，未見財務資料遭存取。 / 香港金融科技周x創業節今日起一連五日舉行。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-01（星期日）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-01</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-01</guid>
-      <pubDate>Sat, 31 Oct 2026 21:30:00 GMT</pubDate>
-      <description>考評局：約1.69萬名國際試申請人資料外洩，文憑試系統未受影響。 / 私隱署裁定醫管局對承辦商監管不足，聯合醫院外洩56,243人資料違例。 / GitLab遠端執行與思科SSL VPN阻斷服務漏洞仍列已知利用目錄。</description>
     </item>
   </channel>
 </rss>

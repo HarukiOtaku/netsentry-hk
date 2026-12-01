@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-02",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-02",
+      "title": "每日科技與資安摘要 — 2026-12-02（星期三）",
+      "date_published": "2026-12-02T05:30:00+08:00",
+      "summary": "樹仁大學兩系統遭入侵，717 人資料外洩 / 港安醫院司徒拔道 1,244 人資料存披露風險 / DeepMind 開源 CellGemma，單 GPU 可跑篩選"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-01",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-01",
       "title": "每日科技與資安摘要 — 2026-12-01（星期二）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-02（星期一）",
       "date_published": "2026-11-02T05:30:00+08:00",
       "summary": "FBI把幣安逾60億美元失竊歸於北韓TraderTraitor。 / 國泰：Amadeus外洩約5.3萬宗預訂，未見財務資料遭存取。 / 香港金融科技周x創業節今日起一連五日舉行。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-01",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-01",
-      "title": "每日科技與資安摘要 — 2026-11-01（星期日）",
-      "date_published": "2026-11-01T05:30:00+08:00",
-      "summary": "考評局：約1.69萬名國際試申請人資料外洩，文憑試系統未受影響。 / 私隱署裁定醫管局對承辦商監管不足，聯合醫院外洩56,243人資料違例。 / GitLab遠端執行與思科SSL VPN阻斷服務漏洞仍列已知利用目錄。"
     }
   ]
 }
