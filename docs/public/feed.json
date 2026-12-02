@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-03",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-03",
+      "title": "每日科技與資安摘要 — 2026-12-03（星期四）",
+      "date_published": "2026-12-03T05:30:00+08:00",
+      "summary": "富士康認伺服器被入侵，WhiteArmor 索 1,500 萬美元 / 自主 AI 代理實戰：Perplexity 擋住，兩公司中招 / Anthropic 理論演算法動搖後量子加密信心"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-02",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-02",
       "title": "每日科技與資安摘要 — 2026-12-02（星期三）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-03（星期二）",
       "date_published": "2026-11-03T05:30:00+08:00",
       "summary": "金管局推出SAGE項目與PQC工具包。 / HKCERT：Ivanti漏洞正被利用；群暉NAS遭勒索。 / DeepSeek開源dsh-superagent研究原型。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-02",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-02",
-      "title": "每日科技與資安摘要 — 2026-11-02（星期一）",
-      "date_published": "2026-11-02T05:30:00+08:00",
-      "summary": "FBI把幣安逾60億美元失竊歸於北韓TraderTraitor。 / 國泰：Amadeus外洩約5.3萬宗預訂，未見財務資料遭存取。 / 香港金融科技周x創業節今日起一連五日舉行。"
     }
   ]
 }
