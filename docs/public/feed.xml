@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:45:10 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-04（星期五）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-04</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-04</guid>
+      <pubDate>Thu, 03 Dec 2026 21:30:00 GMT</pubDate>
+      <description>保監局：至少 7 家保險公司客戶資料外洩 / CISA：自主 AI 攻擊框架已入侵美國聯邦機構 / TeamCity 認證繞過 CVSS 9.1，可劫持建置代理</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-03（星期四）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-03</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-04</guid>
       <pubDate>Tue, 03 Nov 2026 21:30:00 GMT</pubDate>
       <description>CISA將WordPress CVE-2026-119977列入KEV，聯邦限期11月6日。 / OpenAI把核心產品關鍵漏洞懸賞提高至3萬美元。 / 美團發布1.6萬億參數原生多模態模型LongCat-2.5。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-03（星期二）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-03</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-03</guid>
-      <pubDate>Mon, 02 Nov 2026 21:30:00 GMT</pubDate>
-      <description>金管局推出SAGE項目與PQC工具包。 / HKCERT：Ivanti漏洞正被利用；群暉NAS遭勒索。 / DeepSeek開源dsh-superagent研究原型。</description>
     </item>
   </channel>
 </rss>

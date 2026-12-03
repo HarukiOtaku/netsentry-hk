@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-04",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-04",
+      "title": "每日科技與資安摘要 — 2026-12-04（星期五）",
+      "date_published": "2026-12-04T05:30:00+08:00",
+      "summary": "保監局：至少 7 家保險公司客戶資料外洩 / CISA：自主 AI 攻擊框架已入侵美國聯邦機構 / TeamCity 認證繞過 CVSS 9.1，可劫持建置代理"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-03",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-03",
       "title": "每日科技與資安摘要 — 2026-12-03（星期四）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-04（星期三）",
       "date_published": "2026-11-04T05:30:00+08:00",
       "summary": "CISA將WordPress CVE-2026-119977列入KEV，聯邦限期11月6日。 / OpenAI把核心產品關鍵漏洞懸賞提高至3萬美元。 / 美團發布1.6萬億參數原生多模態模型LongCat-2.5。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-03",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-03",
-      "title": "每日科技與資安摘要 — 2026-11-03（星期二）",
-      "date_published": "2026-11-03T05:30:00+08:00",
-      "summary": "金管局推出SAGE項目與PQC工具包。 / HKCERT：Ivanti漏洞正被利用；群暉NAS遭勒索。 / DeepSeek開源dsh-superagent研究原型。"
     }
   ]
 }

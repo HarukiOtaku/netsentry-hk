@@ -1,89 +1,93 @@
 ---
 title: "今日摘要"
-date: 2026-12-03
+date: 2026-12-04
 ---
 
-# 每日科技與資安摘要 — 2026-12-03（星期四）
+# 每日科技與資安摘要 — 2026-12-04（星期五）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-03">/digests/2026-12-03</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-04">/digests/2026-12-04</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：富士康確認遭入侵，黑客索 1,500 萬美元；自主 AI 代理實戰入侵三間公司；Anthropic 動搖後量子加密信心；Gemini 4 Live 延遲降至 0.39 秒。</p>
+<p><strong>📌 今日總結</strong>：保監局確認至少 7 家保險公司客戶資料外洩；CISA 指自主 AI 攻擊框架已打進美國聯邦機構；DeepSeek 為開放權重訂立安全餘量門檻；TeamCity 爆 CVSS 9.1 認證繞過。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- 富士康認伺服器被入侵，WhiteArmor 索 1,500 萬美元
-- 自主 AI 代理實戰：Perplexity 擋住，兩公司中招
-- Anthropic 理論演算法動搖後量子加密信心
+- 保監局：至少 7 家保險公司客戶資料外洩
+- CISA：自主 AI 攻擊框架已入侵美國聯邦機構
+- TeamCity 認證繞過 CVSS 9.1，可劫持建置代理
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Gemini 4 Live 與 Gemini 4 Live Translate 推出**：12 月 2 日發布，首個音訊延遲降至 0.39 秒（前代逾 1 秒，快逾 3 倍），Tau Voice v2 得分 79.6%（前代 65.1%）；翻譯啟動由逾 3 秒縮至 2 秒內，覆蓋 70 多種語言、逾 2,000 個預設聲音，每段音訊加 SynthID 水印。為何重要：即時語音代理的延遲樽頸被打破。來源：[來源：blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)（類型：官方；查證：已抽原文）
-- **ChatGPTforce 把 Salesforce 接入 ChatGPT**：12 月 2 日公布，經 Salesforce 新 MCP 伺服器，可在對話內查銷售管道、以語音更新紀錄，並由 dots 代理持續跟進，沿用原有權限與審批。為何重要：企業 CRM 權限成為代理執行邊界。來源：[來源：salesforce.com](https://salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement)（類型：官方；查證：已抽原文）
-- **OpenAI Dots 下放至 US$20 月費層**：原僅限 US$100 月費 Pro，12 月 2 日擴至 Plus，並首次進入歐洲經濟區、英國及瑞士；官方稱 token 效率改善令成本可負擔。為何重要：代理式助理由高價層走向大眾。來源：[來源：fortune.com](https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency)（類型：媒體；查證：已抽原文）
+- **Ai2 發布 Molmo 3 視覺語言模型**：4B 與 8B 兩版本，同時釋出權重、訓練資料與代碼，主打 3D 幾何理解及空間定位；官方稱 8B 在 Depth-Eval 得 83.0（Gemini 4 Argon 為 62.0），訓練用 2,232 萬個樣本。為何重要：機械人與 AR 最缺的「距離感」被開源補上。來源：[來源：huggingface.co](https://huggingface.co/blog/allenai/molmo3)（類型：官方；查證：已抽原文）
+- **Microsoft 12 月安全更新主打代理式調查**：Perception 的 Triage Agent 依約 800 萬條警報分析、覆蓋約 80% 警報量；Attack Investigation Agent 可拉入 Okta 與 AWS 資料；代碼掃描工具 MDASH 進入預覽。為何重要：SOC 人手不足改由代理補位。來源：[來源：microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/)（類型：官方；查證：已抽原文）
+- **Anthropic 押後下一代前沿模型**：預訓練延後至少六週，由 11 月改到 1 月，並發表《We Must Pace the Frontier, Part 2》建議限制 AI 協助開發後繼模型。為何重要：前沿實驗室首次自設減速。來源：[來源：theneuron.ai](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **thinkingmachines/Inkling-2-Mini**：26B 圖文轉文字，26.5 萬下載、7.2k likes，續居榜首，授權未於列表頁標示。為何重要：開放多模態模型成量化與微調共同底座。來源：[來源：huggingface.co](https://huggingface.co/models)（類型：官方；查證：已抽原文）
-- **Lightricks/LTX-2.5**：圖生視頻，308 萬下載、1.43 萬 likes，為全站 like 數最高。為何重要：視頻生成仍是關注度最集中的類別。
-- **Amazon-FMR/Ergo**：1.1T 參數文字生成模型，上架約兩小時、1.01k likes、下載僅 41。為何重要：超大模型以開放權重形式出現。
-- **prism-ml/Ternary-Bonsai-2.5-27B-GGUF**：27B 三元量化版本，79.3 萬下載、1.16k likes。為何重要：低位寬量化持續推動單機部署。來源同上
+- **baidu/Unlimited-SVG**：3B 參數（每次推理僅 0.5B 激活）、20.1k 下載、1.57k likes，12 月 1 日發布，建於 DeepSeek-OCR，把 2048×2048 圖像壓成 1,024 個視覺 token 再重繪為可編輯 SVG；授權未於模型頁列明。為何重要：向量圖生成不再被長上下文拖死。來源：[來源：huggingface.co](https://huggingface.co/baidu/Unlimited-SVG)（類型：官方；查證：已抽原文）
+- **google/cellgemma-e4b**：8B、6.11k 下載、410 likes，建於 Gemma 4 E4B，預測細胞對藥物與基因擾動的反應；授權未於模型頁列明。為何重要：虛擬篩藥前移到單機。來源：[來源：huggingface.co](https://huggingface.co/google/cellgemma-e4b)（類型：官方；查證：已抽原文）
+- **mistralai/Mistral-Multimodal-Embed-1B**：1B、5.02k 下載、346 likes，把圖像、視頻與多語文字映射到同一向量空間。為何重要：檢索層開始支援混合模態。來源：[來源：huggingface.co](https://huggingface.co/models)（類型：官方；查證：已抽原文）
+- **facebook/sam-3d-body-dinov3**：25.8k 下載、2.28k likes，Meta 的 3D 人體重建模型。為何重要：動作捕捉由專門硬件走向單鏡頭。來源同上
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **elementalsouls/Claude-BugHunter**（Python）：85 個技能、16 個 slash 指令、681 份披露報告模式，涵蓋 24 類漏洞，另附企業身份與基建攻擊矩陣；32,944 星，單日 +1,593。為何值得留意：紅隊知識被拆成可直接執行技能。來源：[來源：gitstock.org](https://gitstock.org/trending)（類型：社群；查證：已抽原文）
-- **obra/superpowers**（Shell）：代理技能框架與開發方法論，331,314 星。為何值得留意：代理工作流程開始標準化。
-- **HKUDS/CLI-Anything**（Python）：把各類軟件包裝成代理可操作的 CLI，69,881 星。為何值得留意：命令列仍是代理最穩定的接口。
-- **firecrawl/firecrawl**（TypeScript）：為代理提供網頁抓取與知識接入，215,235 星，單日 +842。為何值得留意：資料層成為獨立基建。來源同上
+- **cathrynlavery/diagram-design**（HTML）：為 Claude Code、Codex、Copilot 等提供 54 種編輯級圖表，78,485 星、單日 +761。為何值得留意：圖表輸出變成代理標準工序。
+- **mjmirza/app-store-compliance**（Shell）：128 種 App Store／Google Play 被拒模式、隱私清單與 Data safety 檢查、117 個合規期限，10,912 星、單日 +399。為何值得留意：上架合規變成可執行檢查。
+- **Tracer-Cloud/opensre**（Python）：CI/CD 可靠性開源代理，17,965 星、單日 +366。為何值得留意：交付流程開始自我修復。
+- **google-labs-code/stitch-skills**（TypeScript）：Stitch MCP 的 Agent Skills 庫，16,065 星、單日 +493。為何值得留意：代理技能走向跨工具標準。
+來源：[來源：gitstock.org](https://gitstock.org/trending)（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **富士康確認伺服器遭入侵**：WhiteArmor 11 月 29 日宣稱盜取 55GB、30,120 個檔案，涉中國身份證號、電話、住址、供應商資料、工廠門禁及投標資料，索 1,500 萬美元比特幣，威脅 12 月 19 日公開；富士康稱已修補漏洞、未見系統被加密。為何重要：全球最大代工廠成供應鏈情報目標。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)（類型：媒體；查證：已抽原文）
-- **pCloud Pass 加密密碼庫被取**：11 月 27 日攻擊，數小時內阻斷； attacker 見到帳戶電郵及完整加密密碼庫副本，主密碼未存於伺服器。為何重要：主密碼重複使用即成單點失效。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)（類型：媒體；查證：已抽原文）
-- **Perplexity 遭自主 AI 代理攻擊**：10 月底起約兩週，11 月 2 日偵測；峰值 13 分鐘 48,000 次請求、針對 28,000 個端點、逾 200 次/秒；動用 40 多個免洗帳號及約 290 個住宅與雲端代理 IP，使用開源框架 Cairn。另兩間公司被成功入侵，涉密碼庫、Kubernetes secrets 及 AWS 憑證。為何重要：一個指令可展開數百個自主任務。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)（類型：媒體；查證：已抽原文）
-- **CyberStrikeAI 助入侵 ISP**：Microsoft 12 月 1 日報告，由首個指令起 13 分鐘內向三部額外伺服器上載 PHP shell，外洩客戶姓名、地址、電話、帳戶及設備識別碼；另發現 7 宗同類手法，目標包括政府、電訊支付商、鐵路營運商及大學，未證完全自主。為何重要：AI 令攻擊失敗後調整時間大幅縮短。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)（類型：媒體；查證：已抽原文）
-- **HPE Networking COP 21 個漏洞**：CVE-2026-137285 及 CVE-2026-137286 為寫死憑證，未認證者可經 SSH 取得管理員權限；另有 CVE-2026-137287、CVE-2026-137288 涉權限提升與指令注入。CVE：CVE-2026-137285、CVE-2026-137286｜CVSS：廠商列最高嚴重程度，未公布分數｜受影響版本：廠商公告所列 COP 版本｜已被利用(KEV)？否｜修補版本：12 月 1 日安全更新｜HKCERT 級別：未見公告。為何重要：氣隙環境管理平台同樣是入口。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/)（類型：媒體；查證：已抽原文）
-- **Anthropic 稱理論演算法動搖後量子加密信心**：11 月 30 日發表四篇論文，以未發布 Claude 模型找到演算法，僅在遠大於實際使用的參數下較既有方法快；公司稱對今日系統無實際影響，但降低對 structured lattices 的長遠信心，仍建議繼續遷移至後量子加密。為何重要：AI 開始參與密碼學基礎研究。來源：[來源：bbc.co.uk](https://www.bbc.co.uk/news/articles/c6y80vl349zko)（類型：媒體；查證：已抽原文）
+- **CISA 警告自主 AI 攻擊框架已落地**：點名 ARTEX、Cairn、PentAGI、HexStrike 與 Cyber Strike AI，稱 2026 年 11 月起已在美國聯邦機構、州地方政府及關鍵基建應對多宗事故；FBI 指 ARTEX 令部分入侵在三小時內由初始目標升至特權存取，CIA、ODNI、NGA 及歐盟委員會 EU Academy 的入侵亦被連結到 ARTEX。為何重要：工具化攻擊令規模與速度同步放大。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/)（類型：媒體；查證：已抽原文）
+- **JetBrains TeamCity 爆嚴重認證繞過**：未認證者可冒認合法 build agent、截取建置密鑰並篡改產物，下游建置可執行攻擊者代碼。CVE：CVE-2026-136858｜CVSS：9.1｜受影響版本：所有 TeamCity On-Premises（2026.1.7、2026.2.3、2026.3 之前）｜已被利用(KEV)？否｜修補版本：2026.1.7、2026.2.3、2026.3 或安全修補插件｜HKCERT 級別：未見公告。為何重要：CI 伺服器一失守即成供應鏈入口。來源：[來源：helpnetsecurity.com](https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/)（類型：媒體；查證：已抽原文；多來源）
+- **Osaic Wealth 337 萬人資料外洩**：11 月 1 至 9 日被未授權存取，涉帳戶及信用卡號，將提供 12 個月信用監察。為何重要：財富管理客戶名單本身就是釣魚資產。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)（類型：媒體；查證：已抽原文）
+- **easyDNS 外洩波及 AWS 金鑰**：11 月 25 日事故，約 550 名 easyRoute53 用戶 AWS 金鑰恐被取，另有 6,413 個舊 SMTP 密碼及 28,941 個未加鹽 SHA256 郵箱密碼雜湊外洩；信用卡號未被取。為何重要：DNS 商成雲端憑證單點。來源：[來源：securityweek.com](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)（類型：媒體；查證：已抽原文）
+- **DeepSeek 為開放權重設門檻**：政策把網絡攻擊、化生風險、有害操縱與失控列為四領域，模型分 L1／L2／L3；L3 除非有記錄在案的安全餘量，否則不公開權重，審批由至少 7 人組成的 AI 技術倫理委員會負責。為何重要：開源承諾首次附帶可撤回條件。來源：[來源：unite.ai](https://www.unite.ai/zh-cn/deepseek-requires-safety-margin-for-frontier-open-weight-releases/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **八達通：約 60 萬項轉數快收款人資料被取**：黑客經八達通與轉數快連接取得，不涉銀行戶口號碼及信用卡；早前公布 7,500 名客戶及 22,000 名商戶受影響，兩批數字關係未確認。為何重要：資料項數不等於受影響人數。來源：[來源：unwire.hk](https://unwire.hk/2026/12/02/octopus-fps-data-hack/tech-secure/)（類型：媒體；查證：已抽原文）
-- **香港永明金融一個系統遭未經授權查閱**：11 月 30 日發現，人壽及康健業務客戶資料可能被查閱，強積金帳戶及客戶不受影響；未公布人數及資料種類，服務如常。為何重要：保險業接連成為目標。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1880070-20261202.htm)（類型：媒體；查證：已抽原文；多來源）
-- **HKCERT 四個 Linux 核心公告**：12 月 1 日就 Debian、Red Hat、SUSE、Ubuntu 核心發出公告，全部列 Medium Risk，可致遙距執行代碼、提權、阻斷服務及敏感資料洩露。為何重要：核心層漏洞牽連大量伺服器與容器宿主。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
+- **保監局：至少 7 家保險公司資料外洩**：初步以大型公司為主，多涉第三方服務提供者（如醫院接口），已要求業界檢視系統，2 至 3 日後有初步結果，並研究收緊監管要求。為何重要：保險業第三方接口成共同弱點。來源：[來源：hk01.com](https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417638/%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%A0%BB%E7%8F%BE-%E4%BF%9D%E7%9B%A3-%E8%87%B3%E5%B0%917%E5%AE%B6%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%A4%A7%E5%85%AC%E5%8F%B8%E7%82%BA%E4%B8%BB)（類型：媒體；查證：已抽原文）
+- **卓健醫療與醫健通連接恢復**：12 月 3 日起恢復；獨立評估確認涉事資料庫只含部分病人基本資料，醫健通無資料外洩，機構已加實時監察與多層防護。為何重要：停接的代價與風險控制須平衡。來源：[來源：news.gov.hk](https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594.html)（類型：官方；查證：已抽原文）
+- **樹仁大學兩個網上系統被入侵**：12 月 1 日遭黑客入侵，逾 700 名學生個人資料外洩。為何重要：院校系統成近期高危目標。來源：[來源：hongkongfp.com](https://hongkongfp.com/2026/12/02/hong-kong-plans-mandatory-data-breach-reporting-law-after-wave-of-cyberattacks)（類型：媒體；查證：已抽原文）
+- **政府 18 項措施與強制通報修例**：AI 保安掃描 12 月起為政府高風險系統及中小企提供；私隱公署今年接 339 宗外洩通報、按年升 51%，10 月起 112 宗中 77 宗涉黑客；12 月 21 日向立法會諮詢修例。為何重要：通報由自願走向強制。來源：[來源：hongkongfp.com](https://hongkongfp.com/2026/12/02/hong-kong-plans-mandatory-data-breach-reporting-law-after-wave-of-cyberattacks)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **今日無新活動消息**。最近一個已公布：香港網絡安全與未來應變研討會 2027｜2027-01-07｜香港會議展覽中心 2 樓 S222-S225｜實體、免費｜報名至 2027-01-05 中午 12 時｜7 場主題演講及 2 場專題討論，講者包括 AWS、香港理工大學及金管局代表。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **香港網絡安全與未來應變研討會 2027**｜2027-01-07｜香港會議展覽中心 2 樓 S222-S225｜實體、免費｜報名截止 2027-01-05 中午 12 時｜7 場主題演講、2 場專題討論，講者包括 AWS 及金管局代表。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **釣魚電郵及短訊演習 2026**｜2026-12 至 2027-01｜線上、免費｜報名截止 2026-12-07｜每機構最多 200 個電郵及 200 個手機號，新增「回電客服」詐騙短訊測試。來源：[來源：cybersec.hkirc.hk](https://cybersec.hkirc.hk/en/programme/ethical-phishing-email-campaign)（類型：官方；查證：已抽原文）
+- **BugHunting Campaign 2026**｜2026-09-07 至 2027-02-28｜線上｜活動進行中｜由警方網絡安全及科技罪案調查科與 Cyberbay 合辦。來源：[來源：cybersecurity.hk](https://www.cybersecurity.hk/en/events.php)（類型：官方；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **CISA KEV 維持 1,810 條**：最新加入仍為 11 月 30 日的 CVE-2026-61500（Rejetto HFS，12 月 3 日到期）及 CVE-2026-125160（TYPO3，12 月 14 日到期），12 月 1 至 2 日未見新增。為何重要：清單未擴大，但今日為 HFS 修補期限。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
-- **英國指 AI 攻擊已達臨界點**：首相稱 11 月向 NCSC 通報的 AI 輔助攻擊多於過去半年總和，並指就業及退休保障部遭攻擊可能使用 AI 工具；專家稱量子相關發現短期無實際威脅。為何重要：政策開始以攻擊統計推動監管。來源：BBC（同上；已抽原文）
+- **CISA KEV 新增 Acronis 漏洞**：12 月 3 日加入 CVE-2026-87887，涉 Acronis Backup 的 cPanel／WHM 插件與 Plesk 擴充，錯誤授權可致敏感資料披露，聯邦機構 12 月 17 日前修補；CVSS 及受影響版本未於公告列明。來源：[來源：cisoai.au](https://cisoai.au/brief/cisa-flags-acronis-backup-flaw)（類型：媒體；查證：已抽原文）
+- **HKCERT 今日無新增公告**：最新仍為 12 月 1 日四個 Linux 內核公告（Debian、Red Hat、SUSE、Ubuntu），全部列中度風險。為何重要：內核漏洞牽連大量伺服器與容器宿主。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **GPT-6.2 Cyber 由「即將推出」改為正式發布**：12 月 1 日公布，稱網絡安全任務表現更好、token 更省，但未公布基準分數、定價或正式上線日期；Bedrock 現仍供應 GPT-6 Cyber。來源：[來源：cybersecuritynews.com](https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/amp)（類型：媒體；查證：已抽原文）
-- **Rejetto HFS CVE-2026-61500 今日到期**：CVSS：9.3（v4）｜受影響版本：3.0.0–3.2.0｜已被利用(KEV)：是｜修補版本：3.2.1｜HKCERT 級別：未見公告。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **八達通外洩範圍擴大**：12 月 2 日更新披露約 700 份個人八達通申請人身份證明文件副本及約 100 份公共交通費用補貼計劃紀錄被非法存取，重申不涉銀行戶口號碼、密碼及資金轉移。來源：[來源：octopus.com.hk](https://www.octopus.com.hk/tc/corporate/media/press-releases/2026/20261202.html)（類型：官方；查證：已抽原文）
+- **八間科企聯署支持加速轉後量子加密**：Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 於 12 月 2 日發表聯合聲明，支持盡快遷移至 NIST 的 ML-KEM 與 ML-DSA，同時強調對現行系統無即時威脅。來源：[來源：mlq.ai](https://mlq.ai/news/8-tech-giants-back-us-push-to-accelerate-post-quantum-encryption/)（類型：媒體；查證：已抽原文）
+- **HFS 聯邦修補期限屆滿**：CVE-2026-61500 的 FCEB 修補期限為 12 月 3 日，CISA 目錄顯示已到期。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-03 05:30（HKT）</p>
+<p>資料截至 2026-12-04 05:30（HKT）</p>
 </div>
