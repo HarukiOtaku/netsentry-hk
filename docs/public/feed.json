@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-05",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-05",
+      "title": "每日科技與資安摘要 — 2026-12-05（星期六）",
+      "date_published": "2026-12-05T05:30:00+08:00",
+      "summary": "會計師公會遭入侵，11 萬會員資料被盜 / CISA 新增三個已被利用漏洞，含 Azure APIM / Linux 21 年漏洞可繞過 IPv6 防火牆"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-04",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-04",
       "title": "每日科技與資安摘要 — 2026-12-04（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-05（星期四）",
       "date_published": "2026-11-05T05:30:00+08:00",
       "summary": "騰訊發布Hy4，首次加入視覺理解與電腦操作。 / CISA將蘋果CVE-2024-27834列入KEV，聯邦限期11月18日。 / OpenAI宣布收購Pierre，強化Codex程式碼檢視工具。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-04",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-04",
-      "title": "每日科技與資安摘要 — 2026-11-04（星期三）",
-      "date_published": "2026-11-04T05:30:00+08:00",
-      "summary": "CISA將WordPress CVE-2026-119977列入KEV，聯邦限期11月6日。 / OpenAI把核心產品關鍵漏洞懸賞提高至3萬美元。 / 美團發布1.6萬億參數原生多模態模型LongCat-2.5。"
     }
   ]
 }
