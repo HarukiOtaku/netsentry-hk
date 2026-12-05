@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-06",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-06",
+      "title": "每日科技與資安摘要 — 2026-12-06（星期日）",
+      "date_published": "2026-12-06T05:30:00+08:00",
+      "summary": "OpenAI、Anthropic 確認 AI 發現加密弱點 / TeamCity 認證繞過漏洞披露翌日即被利用 / 都會大學外洩潛在影響升至 67 萬人"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-05",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-05",
       "title": "每日科技與資安摘要 — 2026-12-05（星期六）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-06（星期五）",
       "date_published": "2026-11-06T05:30:00+08:00",
       "summary": "OpenAI推出GPT-6 Cyber，ExploitGym相對升51%。 / Google將Gemini Omni 1.2 Flash全面開放，片長15秒、降價30%。 / WordPress升級視窗遠端執行漏洞，CISA聯邦限期為今日。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-05",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-05",
-      "title": "每日科技與資安摘要 — 2026-11-05（星期四）",
-      "date_published": "2026-11-05T05:30:00+08:00",
-      "summary": "騰訊發布Hy4，首次加入視覺理解與電腦操作。 / CISA將蘋果CVE-2024-27834列入KEV，聯邦限期11月18日。 / OpenAI宣布收購Pierre，強化Codex程式碼檢視工具。"
     }
   ]
 }
