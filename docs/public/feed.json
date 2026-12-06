@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-07",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-07",
+      "title": "每日科技與資安摘要 — 2026-12-07（星期一）",
+      "date_published": "2026-12-07T05:30:00+08:00",
+      "summary": "會計師公會 11 萬會員資料外洩 / CISA 三項已利用漏洞今日到期 / Antigravity 週活躍用戶達 500 萬"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-06",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-06",
       "title": "每日科技與資安摘要 — 2026-12-06（星期日）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-07（星期六）",
       "date_published": "2026-11-07T05:30:00+08:00",
       "summary": "CISA將SonicWall SSLVPN漏洞列入KEV，聯邦限期11月20日。 / OpenAI發表BioBasicsBench，Astra濕實驗平均得分66.7%。 / 微軟：代理式框架可由GitHub盜密，五分鐘內進入Key Vault。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-06",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-06",
-      "title": "每日科技與資安摘要 — 2026-11-06（星期五）",
-      "date_published": "2026-11-06T05:30:00+08:00",
-      "summary": "OpenAI推出GPT-6 Cyber，ExploitGym相對升51%。 / Google將Gemini Omni 1.2 Flash全面開放，片長15秒、降價30%。 / WordPress升級視窗遠端執行漏洞，CISA聯邦限期為今日。"
     }
   ]
 }

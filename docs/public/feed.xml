@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:45:10 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-07（星期一）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-07</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-07</guid>
+      <pubDate>Sun, 06 Dec 2026 21:30:00 GMT</pubDate>
+      <description>會計師公會 11 萬會員資料外洩 / CISA 三項已利用漏洞今日到期 / Antigravity 週活躍用戶達 500 萬</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-06（星期日）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-06</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-07</guid>
       <pubDate>Fri, 06 Nov 2026 21:30:00 GMT</pubDate>
       <description>CISA將SonicWall SSLVPN漏洞列入KEV，聯邦限期11月20日。 / OpenAI發表BioBasicsBench，Astra濕實驗平均得分66.7%。 / 微軟：代理式框架可由GitHub盜密，五分鐘內進入Key Vault。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-06（星期五）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-06</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-06</guid>
-      <pubDate>Thu, 05 Nov 2026 21:30:00 GMT</pubDate>
-      <description>OpenAI推出GPT-6 Cyber，ExploitGym相對升51%。 / Google將Gemini Omni 1.2 Flash全面開放，片長15秒、降價30%。 / WordPress升級視窗遠端執行漏洞，CISA聯邦限期為今日。</description>
     </item>
   </channel>
 </rss>

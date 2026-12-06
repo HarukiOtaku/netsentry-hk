@@ -1,83 +1,90 @@
 ---
 title: "今日摘要"
-date: 2026-12-06
+date: 2026-12-07
 ---
 
-# 每日科技與資安摘要 — 2026-12-06（星期日）
+# 每日科技與資安摘要 — 2026-12-07（星期一）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-06">/digests/2026-12-06</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-07">/digests/2026-12-07</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：OpenAI 與 Anthropic 確認未發布模型發現互聯網加密的數學弱點，並把自身遷移提前至 2027 上半年；TeamCity 與 vBulletin 高危漏洞數日內分別被實際利用及公開利用碼；本港再多兩宗資料外洩。</p>
+<p><strong>📌 今日總結</strong>：本港單日再添兩宗外洩，會計師公會 11 萬人、宏利 7.5 萬人中招，政府 AI 保安掃描今日開機；美國三項已被利用漏洞今日屆聯邦修補期限，WordPress 外掛攻擊亦擴大。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- OpenAI、Anthropic 確認 AI 發現加密弱點
-- TeamCity 認證繞過漏洞披露翌日即被利用
-- 都會大學外洩潛在影響升至 67 萬人
+- 會計師公會 11 萬會員資料外洩
+- CISA 三項已利用漏洞今日到期
+- Antigravity 週活躍用戶達 500 萬
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Google 開放 MedGemma 2**：12 月 3 日發布，建基 Gemma 4，提供 26B 混合專家版（每 token 約 3.8B 激活）與 4B E4B 版，上下文驗證至 128K，採 HAI-DEF 使用條款，支援文字、影像、影片（4B 另有音訊）。為何重要：醫療 AI 由問答走向可推理的臨床工具。來源：[來源：huggingface.co](https://huggingface.co/google/medgemma-2-26B-A4B-it)（類型：官方；查證：已抽原文）
-- **Nvidia 稱調校後 NIM profile 提升開放模型吞吐**：12 月 5 日消息，指針對開放權重模型預設參數調校可提高輸出吞吐，惟未公布具體倍數或受測型號。為何重要：推理層調校成為開放模型落地關鍵。來源：[來源：ventureatlas.org](https://www.ventureatlas.org/news/archive/2026-12)（類型：媒體；查證：已抽原文）
-- **加州政府機構可免席位費購 ChatGPT Enterprise**：12 月 5 日消息指，加州各機構可按既有採購渠道購入，不另收每席位費用。為何重要：公共部門採購模式開始繞過按人頭計價。來源：[來源：ventureatlas.org](https://www.ventureatlas.org/news/archive/2026-12)（類型：媒體；查證：已抽原文）
+- **Antigravity 破 500 萬週活躍用戶**：Google 12 月 5 日公布達到 500 萬週活躍用戶，同日為所有用戶重置 Gemini 配額；雲端代理新增 `/swarm` 平行代理編隊與互動終端，可在雲沙箱內直接執行指令、檢查檔案。為何重要：雲端代理功能開始追上本機版。來源：[來源：9to5google.com](https://9to5google.com/2026/12/05/google-antigravity-5-million-users/)（類型：媒體；查證：已抽原文）
+- **DeepMind 開放 Lean 4 論文形式化庫**：12 月 4 日建立的 formal-papers 以 Apache-2.0 發布，共用庫 PaperLib 建於 Mathlib 等之上，另按年代分設獨立倉庫（由 pre1500 至 2026）；官方明言內容由 AI 自動生成、預期有錯，用前須核對定義與公理依賴。為何重要：可機檢的證明成為 AI 數學的信任層。來源：[來源：github.com](https://github.com/google-deepmind/formal-papers)（類型：官方；查證：已抽原文）
+- **AWS 擴充 Continuum 保安服務**：re:Invent 期間把 Continuum 擴至軟件供應鏈（預覽）、威脅（限制預覽）與代理（限制預覽）；AWS Assurance 正式可用，覆蓋 600 多種資源類型及 15 個以上監管框架；WAF 新增 AI 保安規則組，阻擋畸形 MCP／A2A 訊息與提示注入。為何重要：雲商把代理保安變成標準產品。來源：[來源：aws.amazon.com](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **openbmb/MiniCPM5-15B-A2.5B**：15B 稀疏混合專家（2.5B 激活），主打裝置端代理；官方稱 iPhone 18 Pro Max 解碼 52 tok/s、約 3GB 記憶體下 30 tok/s，並稱在 2026 中國數學奧林匹克決賽取 123/126 金獎認證。Hugging Face 上月下載 6,248 次、686 likes。為何重要：代理模型開始以手機為第一目標。來源：[來源：huggingface.co](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)（類型：官方；查證：已抽原文）
-- **PaddlePaddle/PaddleOCR-VL-1.8**：沿用 0.9B 識別模型，換上 PP-DocLayoutV4 版面模型，OmniDocBench v1.6 得 97.44，單張 A100 每秒 4.34 頁，Apache-2.0；頁面顯示下載 17k、435 likes。為何重要：文件解析速度與長尾字元準確度同時提升。來源：[來源：huggingface.co](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8)（類型：官方；查證：已抽原文）
-- **Qwen/Qwen4-35B-A3B-FP8**：FP8 版本 57B，頁面顯示下載 36k、464 likes；社群 unsloth GGUF 版 56B、下載 7.42M、1.59k likes。為何重要：量化版本先行，本地部署門檻再降。來源：[來源：huggingface.co](https://huggingface.co/models)（類型：官方；查證：已抽原文）
+- **Qwen/Qwen4-35B-A3B**：35B 總參數、3B 激活，另設 20B n-gram 嵌入與 2B MTP，原生 1,048,576 token 上下文，Apache-2.0；頁面顯示 103k 下載、5,690 likes。為何重要：稀疏架構把百萬上下文帶到本地部署。來源：[來源：huggingface.co](https://huggingface.co/Qwen/Qwen4-35B-A3B)（類型：官方；查證：已抽原文）
+- **unsloth/Qwen4-35B-A3B-GGUF**：56B 量化版，11.2M 下載、2,040 likes，授權沿用 Apache-2.0。為何重要：量化版先行，消費級硬件入場門檻再降。來源：[來源：huggingface.co](https://huggingface.co/models)（類型：官方；查證：已抽原文）
+- **thinkingmachines/Inkling-2-Mini**：26.4B 總參數、3.4B 激活（循環層令每 token 有效激活約 5.4B），100 萬 token 上下文，Apache-2.0，約 20GB 檢查點，可於 32GB 以上 Apple Silicon 運行；350k 下載、4,010 likes。為何重要：小體積多模態模型主打本機代理。來源：[來源：huggingface.co](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **Niko1221/Strata**（C++）：一鍵在 Windows／Linux／Mac 跑大型模型，支援 Intel、AMD、Nvidia 及 Apple 硬件，51,897 星、單日 +787。為何值得留意：消費級硬件運行大模型趨向一鍵化。
-- **jundot/omlx**（Python）：為 Apple Silicon 而設的推理伺服器，具連續批次與 SSD 快取，可從 macOS 選單列管理，24,435 星、單日 +75。為何值得留意：Mac 本機推理開始有正式服務層。
-- **unslothai/unsloth**（Python）：本機訓練與運行 LLM 及擴散模型的 UI，支援 GGUF、MLX、Qwen4、DeepSeek-V4.1 等，81,153 星、單日 +175。為何值得留意：微調與推理工具整合成單一介面。
-- **cursor/plugins**（TypeScript）：Cursor 外掛規格與官方外掛，21,876 星、單日 +276。為何值得留意：編輯器外掛生態成為代理擴充入口。
+- **Infisical/infisical**（TypeScript，32,509 星、單日 +702）：開源密鑰、憑證、存取權與 AI 代理保安平台。為何值得留意：代理時代的憑證管理自成一個類別。
+- **ChromeDevTools/chrome-devtools-mcp**（TypeScript，61,301 星、單日 +405）：把 Chrome DevTools 接給編碼代理。為何值得留意：瀏覽器除錯能力可直接被代理調用。
+- **RinDig/icm-architect**（Python，7,151 星、單日 +2,810）：把流程、構想或問題設計成 ICM 工作區的代理技能。為何值得留意：單日增幅最大，「資料夾即架構」做法受注視。
+- **thesysdev/openui**（TypeScript，19,156 星、單日 +1,055）：生成式 UI 的開放標準。為何值得留意：代理輸出介面開始標準化。
 來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **OpenAI 與 Anthropic 承認 AI 找出加密弱點**：12 月 5 日聯合聲明稱，兩家研究員在測試未發布模型時「各自」發現保護互聯網的部分加密存在弱點，屬底層數學問題、一直存在，不影響 NIST 後量子標準，亦非即時公眾威脅；兩家已向美國政府報告，並把自身系統遷移由數年後提前至 2027 上半年，關鍵系統更早完成，同時收緊最強模型存取、不公開方法與發現時間線。為何重要：前沿模型開始直接撼動既有密碼學假設。來源：[來源：anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)（類型：官方；查證：已抽原文；多來源）
-- **JetBrains TeamCity 認證繞過被即日利用**：CVE-2026-136858 讓未認證者可經 HTTP(S) 冒充既有 build agent，截取建置內容與 secrets、篡改產物，並可令下游建置執行惡意碼。CVE：CVE-2026-136858｜CVSS：9.1｜受影響版本：所有 TeamCity On-Premises 版本（Cloud 已自動更新）｜已被利用(KEV)？WatchTowr 12 月 3 日在蜜罐網絡觀察到利用，未見列入 KEV｜修補版本：2026.1.7、2026.2.3、2026.3，另提供 2021.2 起免重啟修補外掛｜HKCERT 級別：未見公告。為何重要：CI/CD 一破，供應鏈全線受污染。來源：[來源：securityweek.com](https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure)（類型：媒體；查證：已抽原文）
-- **vBulletin 公開利用碼**：CVE-2026-137330（vBulletin2Shell）為 BBCode 附件設定的 PHP 物件注入，單一未認證請求即可執行系統命令，讀取設定檔與資料庫。CVE：CVE-2026-137330｜CVSS：9.8（3.1）／9.3（4.0）｜受影響版本：6.2.2 PL1 之前、以及未修補的 6.2.3、6.2.4｜已被利用(KEV)？未列入，暫無確認攻擊｜修補版本：6.2.2／6.2.3／6.2.4 之 Patch Level 1｜HKCERT 級別：未見公告。為何重要：自架論壇管理員須即時修補。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)（類型：媒體；查證：已抽原文）
-- **Azure SAP 控制平面 CVSS 10.0 漏洞**：CVE-2026-133300 屬不當授權（CWE-863），未認證者可經網絡在 Azure Center for SAP Solutions 執行碼；微軟 12 月 3 日公布時已於平台端修妥，客戶無需安裝，亦未見利用、未入 KEV。CVE：CVE-2026-133300｜CVSS：10.0｜受影響版本：平台代管服務（無客戶端版本）｜已被利用(KEV)？否｜修補版本：微軟伺服器端緩解｜HKCERT 級別：未見公告。為何重要：雲端修不到的部分，只能靠事後查證。來源：[來源：zerohunt.ai](https://zerohunt.ai/blog/azure-center-sap-solutions-cve-2026-133300-mitigated)（類型：媒體；查證：已抽原文）
+- **PingIDM 與 Azure APIM 三漏洞已遭利用**：CISA 12 月 4 日把 CVE-2026-80325、CVE-2026-80326（PingIDM，CVSS 9.3）及 CVE-2026-139934（Azure API Management，CVSS 9.8）列入 KEV，聯邦機構須於 12 月 7 日前修補；APIM 僅 Classic 層受影響，v2 及 Consumption 不受影響，平台端已緩解，但事發前外洩的 secrets 須輪換。CVE：CVE-2026-80325、CVE-2026-80326、CVE-2026-139934｜CVSS：9.3／9.3／9.8｜受影響版本：PingIDM 8.1.x、8.0.x、7.5.x 等；APIM Classic｜已被利用(KEV)？是｜修補版本：廠商公告版本；APIM 平台端緩解｜HKCERT 級別：未見公告。為何重要：身份系統與 API 網關一破，憑證全線外洩。來源：[來源：cisa.gov](https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文；多來源）
+- **WP Rocket 嚴重漏洞遭大規模掃射**：CVE-2026-125812（CVSS 9.8）容許未認證者寫入並執行 PHP，影響 3.24.2 之前版本，僅在啟用 CSS 背景圖 LazyLoad 或本機字體時中招；首個利用嘗試見於 11 月 25 日，11 月 26 日單日已攔截數萬次，此外掛稱有 550 萬個 WordPress 網站使用。CVE：CVE-2026-125812｜CVSS：9.8｜受影響版本：< 3.24.2｜已被利用(KEV)？未列入，已確認實際攻擊｜修補版本：3.24.2（11 月 19 日）｜HKCERT 級別：未見公告。為何重要：快取外掛一破即可接管網站。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)（類型：媒體；查證：已抽原文）
+- **Veeam 與 OpenEMR 共 10 個漏洞被利用**：加拿大網絡安全中心警告 Veeam Service Provider Console 的 CVE-2026-58072（CVSS 9.0，任意檔案寫入導致遠端執行碼）與 CVE-2026-58073（CVSS 9.5，冒充受管代理取得憑證）已遭利用，8 月版本 9.3.0.35057 已修；VulnCheck 另指 OpenEMR 8 個漏洞被利用，11 月 9 日起錄得逾 1,000 次針對蜜罐的攻擊、來自 12 個 IP。CVE：CVE-2026-58072、CVE-2026-58073｜CVSS：9.0／9.5｜受影響版本：Veeam SPC < 9.3.0.35057；OpenEMR < 8.5.0｜已被利用(KEV)？否，已確認實際攻擊｜修補版本：9.3.0.35057；OpenEMR 8.5.0（10 月 26 日）｜HKCERT 級別：未見公告。為何重要：備份與醫療系統同時成為靶心。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)（類型：媒體；查證：已抽原文）
+- **Woolworths 1,400 萬會員紀錄外洩**：澳洲超市集團 12 月 4 日通報顧客資料庫遭未經授權存取，涉約 1,400 萬名澳洲會員及顧客紀錄；12 月 6 日更新確認外洩姓名、地址、出生日期、電郵、電話及 Everyday Rewards 卡號，不含信用卡、銀行資料、密碼、交易紀錄或護照／駕照，紐西蘭及商業客戶不受影響。為何重要：姓名加出生日期已足夠精準詐騙。來源：[來源：woolworthsgroup.com.au](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html)（類型：官方；查證：已抽原文）
+- **Chrome、Edge 明年 3 月停信 P-256 CA**：Google 12 月 3 日宣布，2027 年 3 月 15 日起 Chrome 不再信任憑證鏈中任何使用 ECDSA P-256 的 CA 憑證，受影響網站顯示整頁警告，預計 Chrome 164 起執行；截至 12 月 2 日約 330 個下屬 CA 憑證及 3 個根憑證使用 P-256，涉 8 個 CA 營運商，覆蓋約 25% 未過期 TLS 憑證；微軟 Edge 翌日跟隨，並涵蓋 WebView2 應用。為何重要：網站憑證鏈須在 101 日內更換。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)（類型：媒體；查證：已抽原文；多來源）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **都會大學外洩潛在影響約 67 萬人**：校方 12 月 2 日向私隱專員公署補交資料，確認 5,000 多人受影響、潛在受影響約 670,852 人，涉學生編號、身份證或護照號碼、地址、成績與付款紀錄等；已隔離系統、要求重設密碼並聘數碼鑑證。為何重要：通報數字由確認人數擴至潛在人數。來源：[來源：stheadline.com](https://www.stheadline.com/daily-hongkong/3644497/)（類型：媒體；查證：已抽原文）
-- **水務署電子申請系統遭入侵**：12 月 5 日公布，系統載約 1,400 個公司或團體用戶的聯絡人姓名及電話，是否有個人資料外洩仍在調查。為何重要：政府外判系統再成入口。來源：[來源：unwire.hk](https://unwire.hk/2026/11/26/hong-kong-data-breach-timeline-2026/tech-secure/)（類型：媒體；查證：已抽原文）
-- **八達通外洩涉 60 萬項轉數快資料**：公布詳情指黑客經「轉數快」取得約 60 萬項收款人資料，另有約 700 人的身份證明副本外洩。為何重要：支付連接層外洩影響面極廣。來源：[來源：hk01.com](https://www.hk01.com/)政情/60418463/（類型：媒體；查證：已抽原文）
-- **私隱修例 12 月 21 日諮詢立法會**：政府 18 項措施中的修例工作，將於 12 月 21 日提交立法會政制事務委員會，涉強制通報、資料保留時限、直接規管資料處理者及行政罰款；今年上半年黑客入侵導致的外洩事故 58 宗、按年增六成多。為何重要：香港私隱規管由自願走向強制。來源：[來源：hk01.com](https://www.hk01.com/)政情/60418463/（類型：媒體；查證：已抽原文）
+- **會計師公會 11 萬人資料外洩**：公會 12 月 5 日稱部分系統前一日遭惡意攻擊，約 11 萬名現任、過往及學生會員的姓名、身份證明文件號碼、通訊、電郵及電話被盜，公會致歉並稱會全面跟進；私隱專員公署已接獲通報。為何重要：專業團體會員庫成新目標。來源：[來源：scmp.com](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/)（類型：媒體；查證：已抽原文）
+- **宏利醫生交表程式疑遭入侵**：私隱專員公署 12 月 6 日指，宏利一個供醫生提交表格及醫療資料的應用程式疑遭未經授權存取，可能影響 68,667 名客戶及 6,578 名經紀，合共逾 7.5 萬人；宏利 12 月 3 日發現事件，稱不涉密碼資料、非核心系統，已停用程式及封鎖外部存取。為何重要：外判或輔助系統成黑客捷徑。來源：[來源：unwire.hk](https://unwire.hk/2026/12/06/manulife-medical-app-data-breach/tech-secure/)（類型：媒體；查證：已抽原文）
+- **社區 AI 保安掃描今日開機**：數字辦署理數字政策專員 12 月 6 日表示，計劃自 12 月 1 日起接獲近 300 宗申請，12 月 7 日起陸續為中小企掃描網站、API 及流動應用程式的高風險漏洞，3 個月目標約 3,000 間機構，費用全免，中小企及非牟利機構仍可申請。為何重要：申請量僅達目標一成，提速壓力明顯。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 2026-12-18｜香港會議展覽中心（17 日會議廳、18 日 S221）｜實體、免費、已開放登記｜完整議程已公布，設 18 場主題演講及 4 場專題討論，涵蓋代理式 AI 治理、AI 監管、後量子 PKI 與網絡保險。來源：[來源：csss.hk](https://www.csss.hk/zh/cybersecurity-symposium-summit-2026-hk/)（類型：官方；查證：已抽原文）
-- **香港網絡安全與未來應變研討會 2027**｜2027-01-07｜香港會議展覽中心 2 樓 S222–S230｜實體、免費｜報名至 2027-01-05 中午 12 時，額滿即止｜主題「AI 安全與韌性．領先應對進階威脅」。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
-- **香港網安奪旗賽 2026**｜賽期至 2027-01-08｜決賽於香港會議展覽中心｜實體｜報名已截止｜設中學、大專、公開及國際四組，與上述研討會同日開幕。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event)（類型：官方；查證：已抽原文）
+- **Cybersec Asia 2027**｜2027-01-20｜泰國曼谷（場地未在列表公布）｜實體會議｜報名狀態未列明，須往官網登記。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/cybersec-asia-2027-bangkok-2027-01)（類型：社群；查證：已抽原文）
+- **JSAC 2027 日本保安分析員會議**｜2027-01-21｜日本東京（場地未在列表公布）｜實體｜免費，由 JPCERT/CC 主辦。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/jsac-2027-tokyo-2027-01)（類型：社群；查證：已抽原文）
+- **SANS January Singapore 2027**｜2027-01-25｜新加坡（場地未在列表公布）｜實體＋線上直播｜收費培訓。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/sans-january-singapore-2027-singapore-2027-01)（類型：社群；查證：已抽原文）
+- **SCIS2027 密碼學與資訊安全研討會**｜2027-01-26｜日本廣島（場地未在列表公布）｜實體｜收費，由 IEICE ISEC 主辦。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/scis2027-symposium-on-cryptography-and-information-security-hiroshima-2027-01)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **歐盟初步認定 Meta 未有效遏制詐騙廣告**：12 月 3 日消息指歐盟就平台詐騙廣告問題作出初步結論。為何重要：監管開始把詐騙廣告視為系統性風險。來源：[來源：ventureatlas.org](https://www.ventureatlas.org/news/archive/2026-12)（類型：媒體；查證：已抽原文）
-- **HKCERT「社區AI保安掃描計劃」接受申請**：12 月 1 日起接受本地機構申請，由 HKCERT 統籌並安排 AI 保安掃描。為何重要：中小企可藉外部掃描補自身不足。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event)（類型：官方；查證：已抽原文）
+- **HKCERT 首 11 個月逾 15,000 宗事故**：HKCERT 今年 1 至 11 月錄得逾 15,000 宗網絡保安事故，按年升約 8%；私隱專員公署截至 11 月 29 日接獲 339 宗外洩通報，較去年同期增逾五成，其中 165 宗涉黑客入侵、升逾一倍。為何重要：事故量已由偶發轉為常態。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
+- **新加坡網攻個案升至三倍**：私隱專員鍾麗玲指，新加坡 9 月後遭受網絡攻擊的個案為以往三倍，並歸納近期香港個案三大共通點：第三方服務供應商出事、系統未及時更新、API 密鑰被取走。為何重要：區域聯動攻擊已成模式。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
+:::
+
+::: section followup 昨日跟進
+## 昨日跟進
+
+- OpenAI／Anthropic 密碼學風波後續：Google Chrome 12 月 3 日、微軟 Edge 12 月 4 日先後宣布 2027 年 3 月 15 日起停信 P-256 CA 憑證（詳見全球段）。
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-06 05:30（HKT）；部分條目覆蓋 12 月 3 至 5 日消息。</p>
+<p>資料截至 2026-12-07 05:30（HKT）；週末消息較少，部分條目覆蓋 12 月 3 至 6 日。</p>
 </div>
