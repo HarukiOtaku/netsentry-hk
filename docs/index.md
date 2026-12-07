@@ -1,90 +1,85 @@
 ---
 title: "今日摘要"
-date: 2026-12-07
+date: 2026-12-08
 ---
 
-# 每日科技與資安摘要 — 2026-12-07（星期一）
+# 每日科技與資安摘要 — 2026-12-08（星期二）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-07">/digests/2026-12-07</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-08">/digests/2026-12-08</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：本港單日再添兩宗外洩，會計師公會 11 萬人、宏利 7.5 萬人中招，政府 AI 保安掃描今日開機；美國三項已被利用漏洞今日屆聯邦修補期限，WordPress 外掛攻擊亦擴大。</p>
+<p><strong>📌 今日總結</strong>：Exchange OWA 零日已遭利用、CVSS 9.3 且暫無永久修補，聯邦限 12 月 10 日前緩解；工控軟件 CODESYS 再爆 9.8 分未認證遠端執行程式碼；本港百老匯院線 3 萬會員資料外洩，中國電信智算中心開幕。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- 會計師公會 11 萬會員資料外洩
-- CISA 三項已利用漏洞今日到期
-- Antigravity 週活躍用戶達 500 萬
+- Exchange OWA 零日遭利用、無永久修補
+- CODESYS 9.8 分漏洞可無密碼接管 PLC
+- 百老匯院線 3 萬會員資料外洩
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Antigravity 破 500 萬週活躍用戶**：Google 12 月 5 日公布達到 500 萬週活躍用戶，同日為所有用戶重置 Gemini 配額；雲端代理新增 `/swarm` 平行代理編隊與互動終端，可在雲沙箱內直接執行指令、檢查檔案。為何重要：雲端代理功能開始追上本機版。來源：[來源：9to5google.com](https://9to5google.com/2026/12/05/google-antigravity-5-million-users/)（類型：媒體；查證：已抽原文）
-- **DeepMind 開放 Lean 4 論文形式化庫**：12 月 4 日建立的 formal-papers 以 Apache-2.0 發布，共用庫 PaperLib 建於 Mathlib 等之上，另按年代分設獨立倉庫（由 pre1500 至 2026）；官方明言內容由 AI 自動生成、預期有錯，用前須核對定義與公理依賴。為何重要：可機檢的證明成為 AI 數學的信任層。來源：[來源：github.com](https://github.com/google-deepmind/formal-papers)（類型：官方；查證：已抽原文）
-- **AWS 擴充 Continuum 保安服務**：re:Invent 期間把 Continuum 擴至軟件供應鏈（預覽）、威脅（限制預覽）與代理（限制預覽）；AWS Assurance 正式可用，覆蓋 600 多種資源類型及 15 個以上監管框架；WAF 新增 AI 保安規則組，阻擋畸形 MCP／A2A 訊息與提示注入。為何重要：雲商把代理保安變成標準產品。來源：[來源：aws.amazon.com](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/)（類型：官方；查證：已抽原文）
+- **Bedrock 換新主控台**：AWS 12 月 7 日為 bedrock-runtime 推出新主控台，把模型目錄、Workbench 比對、API 接入與用量監控併成一條流程，所有商用區域可用。為何重要：選型到上線收成單一流程。來源：[來源：aws.amazon.com](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/)（類型：官方；查證：已抽原文）
+- **Azure Speech LLM 11-2026 語言翻倍**：語言覆蓋由 09-2026 的 50 種增至 103 種、166 個地區，新增豪薩語、約魯巴語、塔吉克語等；快速轉錄 API 達 156 倍實時因子，10 分鐘錄音約 4 秒完成。為何重要：長尾語言一次接入。來源：[來源：devblogs.microsoft.com](https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/)（類型：官方；查證：已抽原文）
+- **Splunk SecOps on AWS 代理式 SOC**：12 月 7 日推出 beta，直接接上 Security Hub、GuardDuty 與 CloudWatch，分流代理自動調查並建議處置；隔離執行個體等破壞性動作須人手批准，每步記入審計索引。為何重要：細團隊亦可營運 SOC。來源：[來源：aws.amazon.com](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **Qwen/Qwen4-35B-A3B**：35B 總參數、3B 激活，另設 20B n-gram 嵌入與 2B MTP，原生 1,048,576 token 上下文，Apache-2.0；頁面顯示 103k 下載、5,690 likes。為何重要：稀疏架構把百萬上下文帶到本地部署。來源：[來源：huggingface.co](https://huggingface.co/Qwen/Qwen4-35B-A3B)（類型：官方；查證：已抽原文）
-- **unsloth/Qwen4-35B-A3B-GGUF**：56B 量化版，11.2M 下載、2,040 likes，授權沿用 Apache-2.0。為何重要：量化版先行，消費級硬件入場門檻再降。來源：[來源：huggingface.co](https://huggingface.co/models)（類型：官方；查證：已抽原文）
-- **thinkingmachines/Inkling-2-Mini**：26.4B 總參數、3.4B 激活（循環層令每 token 有效激活約 5.4B），100 萬 token 上下文，Apache-2.0，約 20GB 檢查點，可於 32GB 以上 Apple Silicon 運行；350k 下載、4,010 likes。為何重要：小體積多模態模型主打本機代理。來源：[來源：huggingface.co](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（類型：官方；查證：已抽原文）
+- **Amazon-FMR/Ergo**：1.1 萬億參數 MoE、550 億激活、100 萬 token 上下文，MXFP4 檢查點 626GB；DeepSWE 74.2、Terminal-Bench 4.0 為 46.2；Bedrock 每百萬 token 輸入 1 美元、輸出 3 美元，逾 400 輸出 token／秒，Turbo 模式達 2,200；授權 Amazon Ergo Open-Weights License，可商用、改裝及分發；30 日下載 27,306。為何重要：開放權重直逼前沿閉源。來源：[來源：huggingface.co](https://huggingface.co/Amazon-FMR/Ergo)（類型：官方；查證：已抽原文）
+- **Qwen4-35B-A3B 更新 MTP 模組**：官方模型卡指多 token 預測模組更新以提升生成速度，主權重不變、輸出品質應不受影響；架構為線性與稀疏注意力混合，原生 100 萬 token 上下文。為何重要：本地部署生成更快。來源：[來源：huggingface.co](https://huggingface.co/Qwen/Qwen4-35B-A3B)（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **Infisical/infisical**（TypeScript，32,509 星、單日 +702）：開源密鑰、憑證、存取權與 AI 代理保安平台。為何值得留意：代理時代的憑證管理自成一個類別。
-- **ChromeDevTools/chrome-devtools-mcp**（TypeScript，61,301 星、單日 +405）：把 Chrome DevTools 接給編碼代理。為何值得留意：瀏覽器除錯能力可直接被代理調用。
-- **RinDig/icm-architect**（Python，7,151 星、單日 +2,810）：把流程、構想或問題設計成 ICM 工作區的代理技能。為何值得留意：單日增幅最大，「資料夾即架構」做法受注視。
-- **thesysdev/openui**（TypeScript，19,156 星、單日 +1,055）：生成式 UI 的開放標準。為何值得留意：代理輸出介面開始標準化。
+- **Niko1221/Strata**（C++，56,046 星、單日 +2,847）：一鍵於 Windows／Linux／Mac 安裝，支援 Intel、AMD、NVIDIA、Apple 硬件跑大型模型。為何值得留意：單日增幅居首，消費級硬件入場門檻再降。
+- **magnitudedev/magnitude**（Rust，11,628 星、單日 +1,026）：把模型分散到 GPU、RAM、SSD，令普通 Mac／PC 可運行。為何值得留意：舊機亦可分擔大模型。
+- **jesdga95/basalt**（C++，3,970 星、單日 +304）：針對 NVIDIA Blackwell 最佳化的本地推理引擎。為何值得留意：新硬件世代專用推理層浮現。
+- **unslothai/unsloth**（Python，82,067 星、單日 +483）：本地 UI 執行及訓練 LLM 與擴散模型，支援 GGUF、MLX、Qwen4、DeepSeek-V4.1。為何值得留意：本地訓練門檻持續下移。
 來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **PingIDM 與 Azure APIM 三漏洞已遭利用**：CISA 12 月 4 日把 CVE-2026-80325、CVE-2026-80326（PingIDM，CVSS 9.3）及 CVE-2026-139934（Azure API Management，CVSS 9.8）列入 KEV，聯邦機構須於 12 月 7 日前修補；APIM 僅 Classic 層受影響，v2 及 Consumption 不受影響，平台端已緩解，但事發前外洩的 secrets 須輪換。CVE：CVE-2026-80325、CVE-2026-80326、CVE-2026-139934｜CVSS：9.3／9.3／9.8｜受影響版本：PingIDM 8.1.x、8.0.x、7.5.x 等；APIM Classic｜已被利用(KEV)？是｜修補版本：廠商公告版本；APIM 平台端緩解｜HKCERT 級別：未見公告。為何重要：身份系統與 API 網關一破，憑證全線外洩。來源：[來源：cisa.gov](https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文；多來源）
-- **WP Rocket 嚴重漏洞遭大規模掃射**：CVE-2026-125812（CVSS 9.8）容許未認證者寫入並執行 PHP，影響 3.24.2 之前版本，僅在啟用 CSS 背景圖 LazyLoad 或本機字體時中招；首個利用嘗試見於 11 月 25 日，11 月 26 日單日已攔截數萬次，此外掛稱有 550 萬個 WordPress 網站使用。CVE：CVE-2026-125812｜CVSS：9.8｜受影響版本：< 3.24.2｜已被利用(KEV)？未列入，已確認實際攻擊｜修補版本：3.24.2（11 月 19 日）｜HKCERT 級別：未見公告。為何重要：快取外掛一破即可接管網站。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)（類型：媒體；查證：已抽原文）
-- **Veeam 與 OpenEMR 共 10 個漏洞被利用**：加拿大網絡安全中心警告 Veeam Service Provider Console 的 CVE-2026-58072（CVSS 9.0，任意檔案寫入導致遠端執行碼）與 CVE-2026-58073（CVSS 9.5，冒充受管代理取得憑證）已遭利用，8 月版本 9.3.0.35057 已修；VulnCheck 另指 OpenEMR 8 個漏洞被利用，11 月 9 日起錄得逾 1,000 次針對蜜罐的攻擊、來自 12 個 IP。CVE：CVE-2026-58072、CVE-2026-58073｜CVSS：9.0／9.5｜受影響版本：Veeam SPC < 9.3.0.35057；OpenEMR < 8.5.0｜已被利用(KEV)？否，已確認實際攻擊｜修補版本：9.3.0.35057；OpenEMR 8.5.0（10 月 26 日）｜HKCERT 級別：未見公告。為何重要：備份與醫療系統同時成為靶心。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)（類型：媒體；查證：已抽原文）
-- **Woolworths 1,400 萬會員紀錄外洩**：澳洲超市集團 12 月 4 日通報顧客資料庫遭未經授權存取，涉約 1,400 萬名澳洲會員及顧客紀錄；12 月 6 日更新確認外洩姓名、地址、出生日期、電郵、電話及 Everyday Rewards 卡號，不含信用卡、銀行資料、密碼、交易紀錄或護照／駕照，紐西蘭及商業客戶不受影響。為何重要：姓名加出生日期已足夠精準詐騙。來源：[來源：woolworthsgroup.com.au](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html)（類型：官方；查證：已抽原文）
-- **Chrome、Edge 明年 3 月停信 P-256 CA**：Google 12 月 3 日宣布，2027 年 3 月 15 日起 Chrome 不再信任憑證鏈中任何使用 ECDSA P-256 的 CA 憑證，受影響網站顯示整頁警告，預計 Chrome 164 起執行；截至 12 月 2 日約 330 個下屬 CA 憑證及 3 個根憑證使用 P-256，涉 8 個 CA 營運商，覆蓋約 25% 未過期 TLS 憑證；微軟 Edge 翌日跟隨，並涵蓋 WebView2 應用。為何重要：網站憑證鏈須在 101 日內更換。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)（類型：媒體；查證：已抽原文；多來源）
+- **Exchange OWA 零日已遭利用、暫無永久修補**：Microsoft 12 月 6 日披露 CVE-2026-145693，屬 OWA 跨站腳本（CWE-79）；未認證攻擊者發特製電郵，用戶在 OWA 開啟後可在其工作階段執行 JavaScript，讀取或以其名義發信。所有 Exchange Server SE 更新層級受影響，Exchange Online 不受影響，2016／2019 已停止支援、視為永久有漏洞。現無永久修補，只可重用 CVE-2026-42897 的 CSP 緩解（EM Service 自動套用或 EOMT 腳本），對 IE 及 Edge IE 模式無效，套用後日曆列印、內嵌圖片有已知問題。CISA 12 月 7 日列入 KEV，期限 12 月 10 日。CVE：CVE-2026-145693｜CVSS：9.3｜受影響版本：Exchange SE 全部；2016／2019（永久有漏洞）｜已被利用(KEV)？是｜修補版本：暫無，廠商將另行發布｜HKCERT 級別：未見公告。為何重要：一封電郵即可冒用帳戶。來源：[來源：techcommunity.microsoft.com](https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588)（類型：官方；查證：已抽原文；多來源）
+- **CODESYS 9.8 分漏洞可無密碼接管 PLC**：CVE-2026-127148 為 online services 的越界寫入，只要網絡可達即可以無認證、無用戶互動執行碼，影響 26 個產品；13 個已修（3.5.22.50），其餘 13 個含 Linux 執行環境待本月 4.24.0.0。發現源自 PLC2SHELL 研究，示範於 Windows、Linux、VxWorks 及 Schneider Electric Modicon M241。廠方稱逾 1,000 萬台相容控制器在用（生態數字，非受影響數量）；暫無利用紀錄，建議以防火牆、網段隔離及帶強認證的 VPN 限制 online services。CVE：CVE-2026-127148｜CVSS：9.8｜受影響版本：3.0.0.0 至 3.5.22.50、3.5.0.0 至 4.24.0.0 等 26 個產品｜已被利用(KEV)？否｜修補版本：3.5.22.50；4.24.0.0（本月）｜HKCERT 級別：未見公告。為何重要：工控暴露即被接管。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)（類型：媒體；查證：已抽原文）
+- **慕尼黑診所網絡勒索涉 22.5 萬病人**：巴伐利亞檢方 12 月 4 日確認 Sonnen-Gesundheitszentrum 網絡遭勒索軟件攻擊，最多 22.5 萬名病人資料或受影響；營運方稱已確認被存取的病人資料約 15%。涉姓名、地址、出生日期、聯絡方式，以及病歷、診斷、治療計劃。核心系統離線，電子處方與病假紙一度改為紙本。追蹤機構指「The Gentlemen」11 月 25 日曾列於洩密站、其後移除，執法機關未確認。為何重要：病歷外洩無法重設。來源：[來源：cyberbreaches.org](https://www.cyberbreaches.org/en/incidents/sonnen-gesundheitszentrum-2026-12-04)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **會計師公會 11 萬人資料外洩**：公會 12 月 5 日稱部分系統前一日遭惡意攻擊，約 11 萬名現任、過往及學生會員的姓名、身份證明文件號碼、通訊、電郵及電話被盜，公會致歉並稱會全面跟進；私隱專員公署已接獲通報。為何重要：專業團體會員庫成新目標。來源：[來源：scmp.com](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/)（類型：媒體；查證：已抽原文）
-- **宏利醫生交表程式疑遭入侵**：私隱專員公署 12 月 6 日指，宏利一個供醫生提交表格及醫療資料的應用程式疑遭未經授權存取，可能影響 68,667 名客戶及 6,578 名經紀，合共逾 7.5 萬人；宏利 12 月 3 日發現事件，稱不涉密碼資料、非核心系統，已停用程式及封鎖外部存取。為何重要：外判或輔助系統成黑客捷徑。來源：[來源：unwire.hk](https://unwire.hk/2026/12/06/manulife-medical-app-data-breach/tech-secure/)（類型：媒體；查證：已抽原文）
-- **社區 AI 保安掃描今日開機**：數字辦署理數字政策專員 12 月 6 日表示，計劃自 12 月 1 日起接獲近 300 宗申請，12 月 7 日起陸續為中小企掃描網站、API 及流動應用程式的高風險漏洞，3 個月目標約 3,000 間機構，費用全免，中小企及非牟利機構仍可申請。為何重要：申請量僅達目標一成，提速壓力明顯。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
+- **百老匯院線 3 萬會員資料外洩**：院線 12 月 5 日偵測會員系統遭網絡攻擊，約 3 萬名會員的姓名、電話、電郵及生日受影響，部分會員編號、積分結餘及購票紀錄亦可能涉及；不涉信用卡，交易在銀行及支付網關完成、院線不儲存卡資料。已為受影響會員重設密碼、登入前須改密碼，並已知會警方及私隱專員公署。為何重要：會員庫成新目標。來源：[來源：unwire.hk](https://unwire.hk/2026/12/07/broadway-circuit-member-data-breach/tech-secure)（類型：媒體；查證：已抽原文）
+- **浸會醫院兩度通報、或涉 102 人**：私隱專員公署分別於 11 月 13 日及 18 日接獲通報；13 日事故或涉 57 名病人及員工（姓名、地址、電郵、電話及 1 人銀行戶口號碼），18 日事故或涉 45 名病人（姓名、出生日期、電郵、電話）。院方已封鎖攻擊者 IP 子網、隔離受影響伺服器並通知受影響人士。衞生署 12 月 4 日接報，要求四星期內提交詳細調查報告。為何重要：醫療事故通報趨密。來源：[來源：hk01.com](https://www.hk01.com/article/60418831)（類型：媒體；查證：已抽原文）
+- **HKCERT 12 月初公告全屬中度風險**：12 月 3 至 4 日就 Android、Google Chrome、Synology 產品及 ChromeOS 發出公告，四項均列「中度風險」；11 月 26 日的 Drupal Core 繞過保安限制則為「高度風險」。CVE：CVE-2026-141680、CVE-2026-141681、CVE-2026-141682（Chrome）｜CVSS：未列｜受影響版本：Chrome 158.0.8127.107／.108 之前｜已被利用(KEV)？否｜修補版本：158.0.8127.107／.108｜HKCERT 級別：中度風險。為何重要：瀏覽器與 NAS 最常中招。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **Cybersec Asia 2027**｜2027-01-20｜泰國曼谷（場地未在列表公布）｜實體會議｜報名狀態未列明，須往官網登記。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/cybersec-asia-2027-bangkok-2027-01)（類型：社群；查證：已抽原文）
-- **JSAC 2027 日本保安分析員會議**｜2027-01-21｜日本東京（場地未在列表公布）｜實體｜免費，由 JPCERT/CC 主辦。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/jsac-2027-tokyo-2027-01)（類型：社群；查證：已抽原文）
-- **SANS January Singapore 2027**｜2027-01-25｜新加坡（場地未在列表公布）｜實體＋線上直播｜收費培訓。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/sans-january-singapore-2027-singapore-2027-01)（類型：社群；查證：已抽原文）
-- **SCIS2027 密碼學與資訊安全研討會**｜2027-01-26｜日本廣島（場地未在列表公布）｜實體｜收費，由 IEICE ISEC 主辦。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/conference/scis2027-symposium-on-cryptography-and-information-security-hiroshima-2027-01)（類型：社群；查證：已抽原文）
+- **香港網絡安全與未來應變研討會 2027**｜2027-01-07｜香港會議展覽中心 2 樓 S222–S230｜實體｜免費，網上登記現正開放｜主題「AI 安全與韌性．領先應對進階威脅」，同場設方案展位及 HKCERT CTF 決賽。來源：[來源：hkcert.org](https://hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **SANS Tokyo January 2027**｜2027-01-25 至 01-30｜日本東京（頁面未列場地）｜實體＋線上直播｜6 個課程，每課程 ¥1,335,000、認證考試 ¥149,850（未含稅），英語授課。來源：[來源：sans.org](https://www.sans.org/cyber-security-training-events/tokyo-january-2027)（類型：官方；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **HKCERT 首 11 個月逾 15,000 宗事故**：HKCERT 今年 1 至 11 月錄得逾 15,000 宗網絡保安事故，按年升約 8%；私隱專員公署截至 11 月 29 日接獲 339 宗外洩通報，較去年同期增逾五成，其中 165 宗涉黑客入侵、升逾一倍。為何重要：事故量已由偶發轉為常態。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
-- **新加坡網攻個案升至三倍**：私隱專員鍾麗玲指，新加坡 9 月後遭受網絡攻擊的個案為以往三倍，並歸納近期香港個案三大共通點：第三方服務供應商出事、系統未及時更新、API 密鑰被取走。為何重要：區域聯動攻擊已成模式。來源：[來源：hktvnews.com](https://hktvnews.com/)免費ai保安掃描（類型：媒體；查證：已抽原文）
+- **中國電信香港 AI 智算中心揭幕**：12 月 7 日於將軍澳開幕，同場啟動多個國際通訊與算力項目。官員致辭指香港整體算力已達 5,000 PFLOPS，數碼港超算中心佔約六成、使用率逾九成；北部都會區沙嶺數據園區已動工，明年年中起陸續釋放算力，並將公布數據與算力中心 PUE 指引。為何重要：算力與能源效率掛鈎。來源：[來源：info.gov.hk](https://www.info.gov.hk/gia/general/202612/07/P2026120700316.htm)（類型：官方；查證：已抽原文）
+- **PLC2SHELL 仍有約 30 個漏洞待披露**：研究在 CODESYS Control、Visualization 及工程組件找到約 40 個漏洞，11 個已獲 CVE 編號，其餘約 30 個仍在協調披露，完整簡報留待明年會議；修補廣泛部署前不公開利用細節。為何重要：披露期未完、修補未完。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- OpenAI／Anthropic 密碼學風波後續：Google Chrome 12 月 3 日、微軟 Edge 12 月 4 日先後宣布 2027 年 3 月 15 日起停信 P-256 CA 憑證（詳見全球段）。
+- **Cybersec Asia 2027 場地確認**：昨日只列日期與「場地未公布」，官網現標明 2027 年 1 月 20 至 21 日於泰國曼谷 QSNCC 舉行，展商登記已開放。來源：[來源：cybersec-asia.net](https://cybersec-asia.net/)（類型：官方；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-07 05:30（HKT）；週末消息較少，部分條目覆蓋 12 月 3 至 6 日。</p>
+<p>資料截至 2026-12-08 05:30（HKT）；部分條目覆蓋 12 月 4 至 7 日。</p>
 </div>
