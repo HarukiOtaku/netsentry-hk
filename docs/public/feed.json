@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-09",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-09",
+      "title": "每日科技與資安摘要 — 2026-12-09（星期三）",
+      "date_published": "2026-12-09T05:30:00+08:00",
+      "summary": "微軟 12 月更新修補 1,329 CVE，補上 Exchange 零日 / HashiCorp 建置系統被入侵，暫停新版本發布 / 宏利 7.5 萬客戶及經紀資料外洩"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-08",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-08",
       "title": "每日科技與資安摘要 — 2026-12-08（星期二）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-09（星期一）",
       "date_published": "2026-11-09T05:30:00+08:00",
       "summary": "港警首三季揭逾4.4萬高風險漏洞，RDP佔37,950項。 / OpenAI夥Hacktron擴Daybreak Red，專測第三方接駁。 / OpenSSH 10.6p2修musl密碼驗證繞過，PoC已公開。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-08",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-08",
-      "title": "每日科技與資安摘要 — 2026-11-08（星期日）",
-      "date_published": "2026-11-08T05:30:00+08:00",
-      "summary": "OpenAI推出GPT-6 Cyber，驗證948個Linux提權漏洞，Firefox另揭81個高危。 / 前沿模型論壇發布越獄評級框架，公開諮詢至12月21日。 / 微軟：Storm-3358用ARTEX代理框架攻擊東南亞金融業。"
     }
   ]
 }
