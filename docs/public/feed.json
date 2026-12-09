@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-10",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-10",
+      "title": "每日科技與資安摘要 — 2026-12-10（星期四）",
+      "date_published": "2026-12-10T05:30:00+08:00",
+      "summary": "CISA 新增六個被利用漏洞，三個可遠端執行程式碼 / 南韓 NHN Cloud 被入侵，PAYCO 606 萬筆外洩 / 本港機場登機系統故障約兩小時，不涉黑客"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-09",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-09",
       "title": "每日科技與資安摘要 — 2026-12-09（星期三）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-10（星期二）",
       "date_published": "2026-11-10T05:30:00+08:00",
       "summary": "CISA新增四項KEV，包括OpenSSH、GPUStack、FreeSWITCH與Aspera。 / Anthropic推出Fable 5.2，輸入價每百萬token 8美元。 / HKCERT：SonicWall SSLVPN遭廣泛利用；ModSecurity驗證碼已公開。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-09",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-09",
-      "title": "每日科技與資安摘要 — 2026-11-09（星期一）",
-      "date_published": "2026-11-09T05:30:00+08:00",
-      "summary": "港警首三季揭逾4.4萬高風險漏洞，RDP佔37,950項。 / OpenAI夥Hacktron擴Daybreak Red，專測第三方接駁。 / OpenSSH 10.6p2修musl密碼驗證繞過，PoC已公開。"
     }
   ]
 }
