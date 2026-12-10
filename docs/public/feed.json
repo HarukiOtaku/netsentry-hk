@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-11",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-11",
+      "title": "每日科技與資安摘要 — 2026-12-11（星期五）",
+      "date_published": "2026-12-11T05:30:00+08:00",
+      "summary": "微軟破例發 IIS 緊急更新，已被利用 / FortiManager 與 PAN-OS 同日列入 KEV / 樟宜機場 170 萬旅客預訂資料外洩"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-10",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-10",
       "title": "每日科技與資安摘要 — 2026-12-10（星期四）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-11（星期三）",
       "date_published": "2026-11-11T05:30:00+08:00",
       "summary": "微軟11月修補1,094個CVE，僅1個偵測到利用。 / Gemini 4 Carbon全面開放，定價每百萬token 2／10美元。 / 警方：首三季勒索軟件40宗，按年升17.6%。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-10",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-10",
-      "title": "每日科技與資安摘要 — 2026-11-10（星期二）",
-      "date_published": "2026-11-10T05:30:00+08:00",
-      "summary": "CISA新增四項KEV，包括OpenSSH、GPUStack、FreeSWITCH與Aspera。 / Anthropic推出Fable 5.2，輸入價每百萬token 8美元。 / HKCERT：SonicWall SSLVPN遭廣泛利用；ModSecurity驗證碼已公開。"
     }
   ]
 }
