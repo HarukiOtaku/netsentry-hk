@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-12",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-12",
+      "title": "每日科技與資安摘要 — 2026-12-12（星期六）",
+      "date_published": "2026-12-12T05:30:00+08:00",
+      "summary": "NemesIIS 逾 3,000 伺服器中招，補丁後仍有後門 / OpenAI 發布 GPT-6.3 Astra，用量放寬 3 倍 / 位元堂 42.7 萬會員資料外洩，涉中介軟體漏洞"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-11",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-11",
       "title": "每日科技與資安摘要 — 2026-12-11（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-12（星期四）",
       "date_published": "2026-11-12T05:30:00+08:00",
       "summary": "立法會：94%港機構用AI，63%未訂政策。 / DeepMind推AlphaGenome 2，細化至單細胞層。 / Maersk認資料外洩，WhiteArmor索500萬美元。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-11",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-11",
-      "title": "每日科技與資安摘要 — 2026-11-11（星期三）",
-      "date_published": "2026-11-11T05:30:00+08:00",
-      "summary": "微軟11月修補1,094個CVE，僅1個偵測到利用。 / Gemini 4 Carbon全面開放，定價每百萬token 2／10美元。 / 警方：首三季勒索軟件40宗，按年升17.6%。"
     }
   ]
 }

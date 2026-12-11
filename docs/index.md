@@ -1,98 +1,90 @@
 ---
 title: "今日摘要"
-date: 2026-12-11
+date: 2026-12-12
 ---
 
-# 每日科技與資安摘要 — 2026-12-11（星期五）
+# 每日科技與資安摘要 — 2026-12-12（星期六）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-11">/digests/2026-12-11</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-12">/digests/2026-12-12</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：微軟破例發布 IIS 頻外緊急更新，同日 Fortinet 與 PAN-OS 亦被 CISA 列入被利用清單；樟宜機場 170 萬旅客預訂資料外洩，Nestlé 遭索 8,000 萬美元；本港單日再添三宗外洩通報。</p>
+<p><strong>📌 今日總結</strong>：NemesIIS 漏洞爆大規模利用，Huntress 指逾 3,000 部伺服器中招，修補後仍可能被後門留住；OpenAI 發布 GPT-6.3 Astra；位元堂 42.7 萬會員資料外洩；HKCERT 同日兩項「高度風險」公告。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- 微軟破例發 IIS 緊急更新，已被利用
-- FortiManager 與 PAN-OS 同日列入 KEV
-- 樟宜機場 170 萬旅客預訂資料外洩
+- NemesIIS 逾 3,000 伺服器中招，補丁後仍有後門
+- OpenAI 發布 GPT-6.3 Astra，用量放寬 3 倍
+- 位元堂 42.7 萬會員資料外洩，涉中介軟體漏洞
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Gemini agent 全球開放**：12 月 10 日起 Gemini agent for business 向全球企業推出，新增個人與團隊兩種「minis」，接入 Gmail、Docs、Sheets，支援 Gemini 4 Neon 並動態路由 Argon／Hydrogen，配備管理控制台、微 VM 沙箱、Agent Gateway 與 Model Armor。為何重要：代理治理成為賣點。來源：[來源：blog.google](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) 、[來源：12pb.com](https://12pb.com/news/ai-daily-2026-12-10)（類型：官方／媒體；查證：已抽原文；多來源）
-- **Claude 推出 Explore 頁**：12 月 10 日 beta，Team 及 Enterprise 可把同事分享的 artifact 集中一頁，按「Make your own」複製成私有版本再改；另有公開頁，但不開放歐盟與英國。為何重要：代理成果開始可重用。來源：[來源：claude.com](https://claude.com/changelog/explore-is-now-in-beta)（類型：官方；查證：已抽原文）
-- **Cloudflare 開源 security-audit-skill**：把審計流程由提示詞改為程式碼 harness，盲測 10 個自家已修復漏洞找到 7 個，每次全量審計成本約 15 至 100 美元，同一代碼兩次運行一致率約 90%。為何重要：AI 審計結果開始可重現。來源：[來源：12pb.com](https://12pb.com/news/ai-daily-2026-12-10)（類型：媒體；查證：已抽原文）
-- **AWS Continuum 在港推廣**：以代理式 AI 做程式碼掃描及滲透測試，在隔離沙盒驗證漏洞是否可利用；本地由 Ingram Micro HK 支援概念驗證。為何重要：先驗證再排修補次序。來源：[來源：unwire.hk](https://unwire.hk/2026/12/10/aws-continuum-ai-cybersecurity-hong-kong/genai-and-cloud/)（類型：媒體；查證：已抽原文）
+- **OpenAI 發布 GPT‑6.3 Astra**：12 月 11 日推出，ChatGPT Plus、Pro、Business 用量放寬 3 倍，API 標準與快速模式速度提升 25%，官方稱其為歷來最快前沿模型；持久模式在 24 小時上限下，於一批原本未解的數學研究難題取得 78.5%（原最高努力 67.3%），KernelGen 1P 得 76.5%（原 60.8%），並原生理解音訊與影片。為何重要：前沿模型能力再上台階。來源：[來源：openai.com](https://openai.com/index/introducing-gpt-6-3-astra/)（類型：官方；查證：已抽原文）
+- **Claude Duet 走出研究預覽**：12 月 10 日起向 Pro、Max、Ultra 及 Team 開放，會主動查看已連接的電郵與日曆並自行接手任務，不再等待指令。為何重要：代理由被動回應轉為主動接手。來源：[來源：claude.com](https://claude.com/changelog)（類型：官方；查證：已抽原文）
+- **Claude Dispatch 退役**：12 月 11 日起 Claude Cowork 的 Dispatch 停止服務，桌面應用內的 Dispatch 資料只可在限期內保存。為何重要：功能整合期，資料要及早備份。來源：[來源：claude.com](https://claude.com/changelog)（類型：官方；查證：已抽原文）
+- **Claude 狀態頁改計法**：12 月 11 日起改以成功請求比例計算可用率，按各 API 模型級別、claude.ai 與 Claude Code 分開報告，畫面顯示 11 月 11 日至 12 月 11 日 Opus 級 99.97%、Fable 級 99.8%。為何重要：可用率數字更貼近實際體驗。來源：[來源：claude.com](https://claude.com/changelog)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **Amazon Ergo**：開源權重、1.1T 總參數、55B 激活、1,048,568 token 上下文，Bedrock 每百萬 token 1／3 美元，HF 30 日 39.7k 下載、2.93k like，自訂授權。為何重要：萬億級模型價格壓至 1 美元級。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending) 、[來源：iadecider.com](https://iadecider.com/ai-news/2026/12)（類型：官方／媒體；查證：已抽原文；多來源）
-- **Cohere Transcribe 2.0**：2B 開源權重語音辨識，支援 14 種語言，HF 15k 下載、742 like。為何重要：商用級 ASR 可本地自架。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **MiniCPM5-15B-A2.5B**：15B 稀疏 MoE、2.5B 激活，HF 33.7k 下載、1.2k like；官方稱在 CMO 2026 取得 123 分金牌。為何重要：端側推理再上台階。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending) 、[來源：12pb.com](https://12pb.com/news/ai-daily-2026-12-10)（類型：官方／媒體；查證：已抽原文；多來源）
-- **nanolize（NVIDIA）**：HF trending 論文，由代理重寫倉庫成行為等價的緊湊版本，9 個倉庫平均減 45.3% token、14 個跨語言倉庫減 58.8%，全部通過凍結測試。為何重要：代理讀碼成本可直接下降。來源：[來源：huggingface.co](https://huggingface.co/papers/trending)（類型：官方；查證：已抽原文）
+- **Qwen/Qwen4-35B-A3B**：57B 圖文模型，245k 下載、8.42k like，Hugging Face trending 第一。為何重要：開源多模態熱度集中單一世代。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **unsloth/Qwen4-35B-A3B-GGUF**：56B 量化版，24.1M 下載、3.37k like。為何重要：本地推理需求主導下載榜。來源：同上（類型：官方；查證：已抽原文）
+- **Lightricks/LTX-2.5**：圖生視頻模型，15.2k like、3.15M 下載，like 數全榜最高。為何重要：影片生成開源權重仍以口碑取勝。來源：同上（類型：官方；查證：已抽原文）
+- **baidu/Unlimited-SVG**：3B 圖文模型，36.8k 下載、3.14k like。為何重要：內地廠商在向量圖生成冒起。來源：同上（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **langbot-app/LangBot**：生產級即時通訊機械人平台，支援 Discord、Slack、LINE、Telegram、微信、飛書、釘釘，內建 MCP 端點。為何值得留意：代理接入聊天平台的門檻再降。
-- **mksglu/context-mode**：把工具輸出留在代理上下文外，本機 SQLite 全文索引，中位回覆細 99.4%，零遙測，支援 11 個代理。為何值得留意：上下文體積等於成本。
-- **hindsightai/hindsight**：代理記憶系統。為何值得留意：記憶層正獨立成產品。
-- **MiniMax-AI/minimax-code**：2,951 星、單日 +200；技術報告稱與 Claude Code 分數接近（57.59% 對 58.18%）而少用 57.1% token。為何值得留意：harness 效率成新戰場。
-來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
+- **awarexone/AXguard**：掃描並修補「vibe-coded」專案的漏洞，上線前先驗，一週 +931 星、總 989。為何值得留意：先掃後上線成默認流程。來源：[來源：upstar.dev](https://upstar.dev/t/security?p=emerging)（類型：社群；查證：已抽原文）
+- **PrismorSec/prismor**：自架代理執行時控制平面，可觀察、人工批准或封鎖工具呼叫，針對機密外洩、提示注入與供應鏈，一週 +331 星、總 1.2k。為何值得留意：護欄由提示搬到執行層。來源：同上（類型：社群；查證：已抽原文）
+- **BitterSecurity/Decepticon**：紅隊自主攻擊代理，本週 +3,650 星，為該榜單最高。為何值得留意：攻擊自動化速度已超越防守。來源：同上（類型：社群；查證：已抽原文）
+- **obielin/skillshield**：安裝前掃描代理 skill 的提示注入與外洩模式，一週 +80 星、總 373。為何值得留意：skill 供應鏈成新攻擊面。來源：同上（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **微軟破例發 IIS 頻外更新**：12 月 10 日修 CVE-2026-105519，評為 Critical；未認證者可繞過應用存取限制，導致資料外洩、阻斷服務或遠端執行程式碼，前提是應用使用 ASP.NET Forms 認證及設定式存取限制。CISA 同日列入 KEV，聯邦期限 12 月 13 日；微軟提醒曾中招伺服器要輪換 machine key。CVE：CVE-2026-105519｜CVSS：8.1｜受影響版本：Windows 及 Windows Server（KB5143578 至 KB5143588 等）｜已被利用(KEV)？是｜修補版本：12 月 10 日頻外更新｜HKCERT 級別：未見公告。為何重要：補丁後仍可能被盜鑰匙留住。來源：[來源：microsoft.com](https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519) 、[來源：tsnmedia.org](https://tsnmedia.org/microsoft-iis-cve-2026-105519/)（類型：官方／媒體；查證：已抽原文；多來源）
-- **FortiManager／FortiAnalyzer 管理介面繞過**：Fortinet 12 月 9 日公告，管理介面存在未認證繞過，並在 FortiManager 見實際利用及入侵指標。CVE：CVE-2026-147577｜CVSS：9.6｜受影響版本：8.0.1–8.0.2、7.6.8（7.4、7.2 不受影響）｜已被利用(KEV)？是｜修補版本：8.0.3 或 7.6.9 以上｜HKCERT 級別：中度風險。為何重要：管理主機等於全網鑰匙。來源：[來源：fortiguard.fortinet.com](https://fortiguard.fortinet.com/psirt/FG-IR-26-290) 、[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/fortinet-products-multiple-vulnerabilities_20261210)（類型：官方；查證：已抽原文；多來源）
-- **PAN-OS SAML 被試探攻擊**：Palo Alto 12 月 9 日披露 CVE-2026-0342，未認證者可送特製 SAML 回應令 PA／VM 系列及 Panorama 重啟進入維護模式，或代防火牆向內網發請求；13 個修補版本預計 12 月 16 日。CVE：CVE-2026-0342｜CVSS：8.3（v4.0）｜受影響版本：12.2、12.1、11.2、11.1、10.2 舊分支，需啟用 SAML｜已被利用(KEV)？是（12 月 10 日列入）｜修補版本：12.2.4-h5、11.2.16-h4 等｜HKCERT 級別：未見公告。為何重要：防火牆自身可被拖停。來源：[來源：security.paloaltonetworks.com](https://security.paloaltonetworks.com/CVE-2026-0342) 、[來源：pk-sharma.com](https://www.pk-sharma.com/briefing/fortinet-f5-palo-alto-networks-report-attacks-cisa-lists-four-cves-3-or-14-day-deadlines)（類型：官方／媒體；查證：已抽原文；多來源）
-- **樟宜機場約 170 萬旅客資料外洩**：樟宜機場集團證實一個雲端支援系統遭未授權存取，約 170 萬名旅客航班預訂資料被竊，包括護照資料，不含信用卡及銀行資料；核心系統及航班運作正常。為何重要：機場周邊系統同樣握有護照。來源：[來源：unwire.hk](https://unwire.hk/2026/12/10/singapore-changi-airport-cloud-booking-data-breach/tech-secure/)（類型：媒體；查證：已抽原文）
-- **Nestlé 確認外洩並被索 8,000 萬美元**：12 月 10 日確認員工、消費者及夥伴資料遭未授權存取；Emperador 稱竊 51GB／36 萬檔案並索 8,000 萬美元（BTC／XMR），The Cabal 稱取得逾 98.7 萬筆 Entra ID 紀錄，樣本被指同源。為何重要：贖金紀錄或再創新高。來源：[來源：therecord.media](https://therecord.media/nestle-data-breach-two-groups-claim-hack)（類型：媒體；查證：已抽原文）
-- **澳洲醫療勒索潮**：新組織 2027 Dataleaks 稱竊 18,395 名 Monash IVF 客戶及 2,076 名捐贈者資料，限周日早上前付款；另稱入侵至少 10 間澳洲醫療及安老機構，與 Silent Ransom Group 共用基建。為何重要：社工配合勒索更難防。來源：[來源：abc.net.au](https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078)（類型：媒體；查證：已抽原文）
-- **FBI 外洩人數上調至逾 10 萬**：美國眾議員 Raskin 12 月 10 日引述 FBI 向國會通報，指 ShinyHunters 竊取逾 10 萬人資料，包括白宮職員、法官及國會職員的安全審查材料，並指另有 NCIC 資料庫事故未正式披露。為何重要：安全審查材料是最佳勒索料。來源：[來源：investing.com](https://www.investing.com/news/world-news/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says-5078605)（類型：媒體；查證：已抽原文）
+- **NemesIIS 遭數十個團夥大規模利用**：12 月 8 日月度更新修補後數小時即被利用，攻擊者以 AI 代理框架自動化攻擊鏈；Huntress 12 月 10 日指逾 3,000 部伺服器、2,724 個客戶機構受影響，Previdian 錄得來自 1,037 個 IP、53 個國家的 20,193 次嘗試。攻擊者偷 machineKey 植後門、以 EtherHiding 手法經以太坊智能合約取 C2、裝 Cobalt Strike 與挖礦程式，並部署包括 Mallox 在內的勒索家族。CVE：CVE-2026-142748｜CVSS：9.8｜受影響版本：.NET Framework 3.5、4.6.2、4.7、4.7.1、4.7.2、4.8、4.8.1｜已被利用(KEV)？是（12 月 9 日，12 月 12 日到期）｜修補版本：12 月 8 日月度更新，修補後須輪換 machine key｜HKCERT 級別：未見針對本 CVE 公告。為何重要：補丁不等於已清除入侵。來源：[來源：arstechnica.com](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries) 、[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching)（類型：媒體／官方；查證：已抽原文；多來源）
+- **JetBrains TeamCity 授權繞過**：未認證者可冒充並接管已授權 build agent，藉此截取建置、讀取建置 secrets、篡改結果與產物。CVE：CVE-2026-136858｜CVSS：9.1｜受影響版本：2026.3、2026.2.3、2026.1.7 之前｜已被利用(KEV)？是（12 月 10 日，12 月 13 日到期）｜修補版本：上述版本或以上｜HKCERT 級別：未見公告。為何重要：CI 主機是憑證金庫。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **F5 BIG-IP APM 與 AI 產品同告被利用**：BIG-IP APM 的 CVE-2026-145717 可令 TMM 執行攻擊者代碼，前提為已配置 VDI profile；另一項 CVE-2026-144435 影響 AI Guardrails 與 AI Red Team 網頁介面，可向內網服務發請求。CVE：CVE-2026-145717／CVE-2026-144435｜CVSS：9.8（v4 為 9.3）／6.5（v4 為 8.5）｜受影響版本：BIG-IP 21.1.0、17.5.0–17.5.1、17.1.0–17.1.3；AI Guardrails 10.102.0–10.160.5｜已被利用(KEV)？是（12 月 9 日，期限 12 月 12 日／12 月 23 日）｜修補版本：21.1.0.4.0.48.3、17.5.1.11.0.177.12 等 hotfix；AI Guardrails 10.160.5.1｜HKCERT 級別：未見公告。為何重要：VDI 閘道是外部入口。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)（類型：媒體；查證：已抽原文）
+- **思科郵件閘道 root 執行漏洞**：Anti-Spam 引擎解析電郵標頭保護不足，crafted 郵件即可注入代碼並以 root 執行指令，屬未認證遠端攻擊。CVE：CVE-2026-131530｜CVSS：6.5｜受影響版本：Cisco Secure Email Gateway 實體與虛擬裝置（Cisco AsyncOS）｜已被利用(KEV)？是（12 月 9 日，12 月 12 日到期）｜修補版本：Cisco 12 月公告所列 AsyncOS 版本｜HKCERT 級別：高度風險（12 月 11 日更新評級）。為何重要：郵件閘道是最前線入口。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/cisco-secure-email-gateway-remote-code-execution-vulnerability_20261210) 、[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)（類型：官方／媒體；查證：已抽原文；多來源）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **盈立證券外洩約 3.16 萬人**：私隱專員公署 12 月 4 日接報，初步估計 31,598 人受影響，涉姓名、電話、電郵；成因是外部攻擊者利用排程任務管理系統漏洞，以腳本注入建立未授權排程任務。為何重要：自動化任務成新入口。來源：[來源：hk01.com](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420611/%E7%9B%88%E7%AB%8B%E8%AD%89%E5%88%B8%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%88%96%E9%80%BE3-1%E8%90%AC%E4%BA%BA%E5%8F%97%E5%BD%B1%E9%9F%BF)（類型：媒體；查證：已抽原文）
-- **賽馬會眾心行善平台停運**：營運方「社職」12 月 7 日偵測伺服器異常，姓名、出生年份、電話、電郵及居住地區或曾被未授權查閱，平台即時停運並通報公署；該平台涉約 3.8 萬名義工。為何重要：同一營運方八日內兩度出事。來源：[來源：hk01.com](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420551/) 、[來源：news.tvb.com](https://news.tvb.com/tc/1211205-%E7%9B%88%E7%AB%8B%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%B6%89%E5%A7%93%E5%90%8D%E9%9B%BB%E8%A9%B1%E7%AD%89%E7%A7%81%E9%9A%B1%E7%BD%B2%E6%88%96%E6%B6%89%E5%8F%8A%E9%80%BE31%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99)（類型：媒體；查證：已抽原文；多來源）
-- **中大圖書館伺服器被入侵**：11 月 24 日發現網頁伺服器被植入惡意程式碼，涉約 125,000 張用戶照片；公署 12 月 1 日接報，稱可能影響約 107,000 名圖書證申請人，暫無證據顯示個人資料外洩。為何重要：舊系統未修補即成跳板。來源：[來源：hk01.com](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420172/)（類型：媒體；查證：已抽原文）
-- **HKCERT 單日六項公告**：12 月 10 日就 ChromeOS、思科 Secure Email Gateway（CVE-2026-131530）、Fortinet、GitLab、MongoDB、Mozilla 發出公告，全部評「中度風險」；思科漏洞可讓未認證者以 root 執行指令。為何重要：郵件閘道是最前線。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
-- **免費 AI 保安掃描近 500 宗申請**：創新科技及工業局局長孫東 12 月 10 日表示，中小企免費 AI 保安掃描已收近 500 宗申請，並會提前推出「數碼轉型支援先導計劃 2.0」。為何重要：政策由事後補救轉向先掃描。來源：[來源：unwire.hk](https://unwire.hk/2026/12/10/hong-kong-ai-security-scan/tech-secure/)（類型：媒體；查證：已抽原文）
+- **位元堂會員資料外洩涉 42.7 萬人**：私隱專員公署 12 月 11 日接報，初步顯示可能影響 427,019 人，涉姓名、出生日期、地址、電郵、電話及年齡組別；機構 12 月 7 日發現可疑 SQL 異常讀取會員資料，公署指可能涉中介軟體漏洞，已展開調查。集團稱不涉病人醫療紀錄、信用卡或付款資料，已報警並將聘外部專家。為何重要：中介軟體成資料庫側門。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1881224-20261211.htm)（類型：媒體；查證：已抽原文）
+- **HKCERT 就 IIS 發高度風險公告**：CVE-2026-105519 正被廣泛利用，未認證者可繞過應用部分存取限制，視設定可致資料外洩、阻斷服務或遠端執行代碼，影響 Windows 10、11 及 Windows Server。為何重要：網頁伺服器暴露面最大。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/microsoft-internet-information-services-iis-remote-code-execution-vulnerability_20261211)（類型：官方；查證：已讀原文）
+- **HKCERT 就 Palo Alto 發高度風險公告**：指 CVE-2026-0342 正被利用，已啟用 SAML 設定檔的 PAN-OS 防火牆及 Panorama，可被未認證者以 crafted SAML 回應觸發阻斷服務，或代防火牆向內網發請求，同批公告另涉 CVE-2026-0343。為何重要：防火牆自身可被拖停。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/palo-alto-products-multiple-vulnerabilities_20261211)（類型：官方；查證：已抽原文）
+- **五間院校通報 Turnitin 平台外洩**：自 11 月 30 日起 THEi、科大、城大、浸大及教大先後通報，抄襲檢測平台懷疑被非法入侵，初步合共約 1.6 萬名用戶受影響，主要涉姓名及電郵；城大 12,602 人（11,640 名 Turnitin、962 名 iThenticate）、THEi 3,267 人。為何重要：共用 SaaS 令多校同時中招。來源：[來源：orientaldaily.on.cc](https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261211-1211_00176_261/)（類型：媒體；查證：已讀原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **2026 高科技製造智慧安防與營運韌性研討會**｜2026-12-18｜台灣新竹 豐邑喜來登 東館三樓宴會1廳｜實體｜報名中。來源：[來源：digitimes.com.tw](https://www.digitimes.com.tw/eventplus/index.asp)（類型：媒體；查證：已抽原文）
-- **Cybersec Asia x Thailand International Cyber Week 2027**｜2027-01-20 至 01-21｜泰國曼谷 QSNCC｜實體｜官網登記。來源：[來源：cybersec-asia.net](https://cybersec-asia.net/register/)（類型：官方；查證：已抽原文）
-- **Microsoft Frontier Tour（台北站）**｜2027-01-20｜台北 南港展覽館二館｜實體｜報名中。來源：[來源：digitimes.com.tw](https://www.digitimes.com.tw/eventplus/index.asp)（類型：媒體；查證：已抽原文）
-- **AI 驅動系統競爭時代：嵌入式系統 × 無人載具**｜2027-01-14｜台北文創 6F AB廳｜實體｜報名中。來源：[來源：digitimes.com.tw](https://www.digitimes.com.tw/eventplus/index.asp)（類型：媒體；查證：已抽原文）
+- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 2026-12-18｜香港 香港會議展覽中心 會議廳（17 日）、S221（18 日）｜實體｜免費，需網上登記｜數字辦、生產力局與 HKIRC 首度合併兩大旗艦活動，主題為「從新興威脅到智能體治理」。來源：[來源：csss.hk](https://www.csss.hk/zh/cybersecurity-symposium-summit-2026-hk/)（類型：官方；查證：已抽原文）
+- **香港網絡安全與未來應變研討會 2027**｜2027-01-07｜香港 香港會議展覽中心 2 樓 S222-S225｜實體｜免費，報名至 2027-01-05 中午 12 時｜設 CSPCP 展位及 HKCERT CTF 決賽。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **香港網安奪旗賽 2026**｜決賽 2027-01-07（賽期 2026-08-27 至 2027-01-08）｜香港 香港會議展覽中心（與研討會同場）｜實體｜報名已截止，初賽已完成。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hkcert-capture-the-flag-challenge-2026)（類型：官方；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **DeepSeek 傳考慮上海科創板上市**：路透 12 月 10 日引述消息，指其目標估值約 2,500 億美元，2027 年 2 月 6 日前提交文件、2027 年中上市，計劃未定案。為何重要：開源模型商財務走向影響授權。來源：[來源：iadecider.com](https://iadecider.com/ai-news/2026/12)（類型：媒體；查證：已抽原文）
-- **OpenAI 公布單次查詢耗能**：以 2026 年 7 月真實請求估算，典型查詢用電 0.33 瓦時、數據中心用水中位 0.002 毫升；3 至 7 月平均每查詢用電降 27%、用水降 49%。為何重要：代理規模化後能源帳要算清。來源：[來源：12pb.com](https://12pb.com/news/ai-daily-2026-12-10)（類型：媒體；查證：已抽原文）
-- **Exchange OWA 零日仍未修補**：微軟 12 月 8 日更新只修 13 個其他 Exchange SE 漏洞，CVE-2026-145693 公告仍列「無安全更新」，只靠 5 月同一項 CSP 緩解；Exchange 2016／2019 永久不受修補。為何重要：緩解不等於修好。來源：[來源：smtpedia.com](https://smtpedia.com/microsoft-exchange-zero-day-cve-2026-145693-owa-no-patch)（類型：媒體；查證：已抽原文）
+- **量化版下載量遠超原模型**：unsloth 的 Qwen4-35B-A3B-GGUF 錄得 24.1M 下載，原模型為 245k，相差約 98 倍。為何重要：本地可運行版本才是實際需求所在。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **安全類倉庫一週增星放緩**：12 月 5 至 11 日，320 個上榜安全倉庫合共增加 58,489 星，較上週少 15%，按加速度計以 AXguard、Decepticon、quantum-safe 居前。為何重要：熱度回落但代理安全仍最吸睛。來源：[來源：upstar.dev](https://upstar.dev/t/security?p=emerging)（類型：社群；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **HKCERT 微軟月更新評級上調**：昨日僅 Azure 一項「高度風險」，12 月 10 日更新後為「開發者工具」及 Azure 兩項高度風險、9 項中度、1 項低度，整體仍「高度風險」。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin/microsoft-monthly-security-update-december-2026)（類型：官方；查證：已抽原文）
-- **本港外洩統計上調**：昨日報至少 36 宗，12 月 10 日更新為 45 宗、約 478.0 萬人次，12 月暫有 11 宗。來源：[來源：unwire.hk](https://unwire.hk/2026/11/26/hong-kong-data-breach-timeline-2026/tech-secure/)（類型：媒體；查證：已抽原文）
+- **HKCERT 評級上調**：昨日已報的 PAN-OS SAML 漏洞，12 月 11 日獲 HKCERT 正式列為「高度風險」；同一輪更新中，思科 Secure Email Gateway 由「中度風險」上調為「高度風險」。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-11 05:30（HKT）</p>
+<p>資料截至 2026-12-12 05:30（HKT）</p>
 </div>
