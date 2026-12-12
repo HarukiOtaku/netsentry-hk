@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-13",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-13",
+      "title": "每日科技與資安摘要 — 2026-12-13（星期日）",
+      "date_published": "2026-12-13T05:30:00+08:00",
+      "summary": "首 11 月外洩通報 345 宗，黑客入侵佔一半 / Fortinet 管理平台遭在野利用，須升級 / Vite 開發伺服器 RCE 新入 CISA KEV"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-12",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-12",
       "title": "每日科技與資安摘要 — 2026-12-12（星期六）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-13（星期五）",
       "date_published": "2026-11-13T05:30:00+08:00",
       "summary": "Barracuda 兩漏洞今日到期，涉勒索利用。 / 台積電認 4.6 萬筆員工資料外洩。 / DeepMind 四週完成 Signal 機器碼驗證。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-12",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-12",
-      "title": "每日科技與資安摘要 — 2026-11-12（星期四）",
-      "date_published": "2026-11-12T05:30:00+08:00",
-      "summary": "立法會：94%港機構用AI，63%未訂政策。 / DeepMind推AlphaGenome 2，細化至單細胞層。 / Maersk認資料外洩，WhiteArmor索500萬美元。"
     }
   ]
 }
