@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-14",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-14",
+      "title": "每日科技與資安摘要 — 2026-12-14（星期一）",
+      "date_published": "2026-12-14T05:30:00+08:00",
+      "summary": "NemesIIS 轉向勒索攻擊，3,395 部 IIS 伺服器受影響 / 實惠第三方平台事故，133.9 萬會員資料或外洩 / Anthropic 推 Fable 5.2／Mythos 5.2，每百萬 token 8 美元"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-13",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-13",
       "title": "每日科技與資安摘要 — 2026-12-13（星期日）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-14（星期六）",
       "date_published": "2026-11-14T05:30:00+08:00",
       "summary": "N-able 新零日公開即被利用，至少 21 部主機中招。 / Citrix 修 28 個 NetScaler 漏洞，9 個屬嚴重級。 / Google 推 Gemini 4 Hydrogen，輸入費每百萬 token 1.5 美元。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-13",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-13",
-      "title": "每日科技與資安摘要 — 2026-11-13（星期五）",
-      "date_published": "2026-11-13T05:30:00+08:00",
-      "summary": "Barracuda 兩漏洞今日到期，涉勒索利用。 / 台積電認 4.6 萬筆員工資料外洩。 / DeepMind 四週完成 Signal 機器碼驗證。"
     }
   ]
 }
