@@ -1,91 +1,91 @@
 ---
 title: "今日摘要"
-date: 2026-12-14
+date: 2026-12-15
 ---
 
-# 每日科技與資安摘要 — 2026-12-14（星期一）
+# 每日科技與資安摘要 — 2026-12-15（星期二）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-14">/digests/2026-12-14</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-15">/digests/2026-12-15</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：NemesIIS 漏洞 12 月 12 日起被用於部署勒索軟件，Huntress 見至少 3,395 部伺服器受影響；私隱公署披露實惠平台事故可能涉 133.9 萬名會員；OpenAI 與 Anthropic 同期推出新旗艦模型。</p>
+<p><strong>📌 今日總結</strong>：DeepSeek 推出以 NVIDIA 與華為晶片混合訓練的 V4.1-Flash-1214；Etherscan 承認因 IIS 漏洞被入侵；Vite 開發伺服器漏洞已入 KEV；香港資料外洩通報按年升逾五成。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- NemesIIS 轉向勒索攻擊，3,395 部 IIS 伺服器受影響
-- 實惠第三方平台事故，133.9 萬會員資料或外洩
-- Anthropic 推 Fable 5.2／Mythos 5.2，每百萬 token 8 美元
+- DeepSeek V4.1-Flash-1214 上線，NVIDIA 與 Ascend 950DT 共同訓練
+- Etherscan 部分伺服器遭 NemesIIS 等兩漏洞利用，已輪換金鑰
+- Vite 開發伺服器 RCE 已入 CISA KEV，修補期限 12 月 14 日
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **GPT-6.3 Astra 成新旗艦**：Terminal-Bench 4.1 得 67.3%、Vals Index v2.3 得 71.7%；API 每百萬 token 輸入 8 美元、輸出 40 美元，與 GPT-6.2 Astra 同價；ChatGPT Plus／Pro／Business 用量提升 3 倍，首次原生理解音訊與影片，同日在 ChatGPT、Codex 及 API（gpt-6.3-astra）推出。為何重要：旗艦模型價格戰延續。來源：[來源：openai.com](https://openai.com/index/introducing-gpt-6-3-astra/)（類型：官方；查證：已抽原文）
-- **Claude Fable 5.2 與 Mythos 5.2 為同一底層模型**：輸出速度較 5.1 快最多 30%，每百萬 token 輸入 8 美元、輸出 40 美元，快速模式 16／80 美元；Mythos 5.2 在 CyScenarioBench 得 76.3%、CVE 重現 89.6%。Fable 開放所有用戶，Mythos 須經 Cyber 或生命科學驗證計劃申請。為何重要：安全等級變成產品分層。來源：[來源：anthropic.com](https://www.anthropic.com/claude-fable-and-mythos-5-2)（類型：官方；查證：已抽原文）
+- **DeepSeek 推出 V4.1-Flash-1214**：12 月 14 日更新，官方稱與 NVIDIA 及華為 Ascend 950DT GPU 聯合訓練；Web、App 與 API 同步，模型名與價格不變（deepseek-flash）；Terminal-Bench 4.1 由 39.2 升至 61.1、OSWorld V2.1 由 74.9 升至 83.3、THU-ResearchMath 由 42.7 升至 65.7；加入並行工具呼叫與長時間電腦操作，支援 DeepSeek Harness、Codex、Claude Code、OpenCode；Hugging Face 版本 763B 參數、MIT 授權、1M 上下文。為何重要：開源旗艦改用雙供應商訓練。來源：[來源：api-docs.deepseek.com](https://api-docs.deepseek.com/updates/) 、[來源：huggingface.co](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（類型：官方；查證：已抽原文；多來源）
+- **OpenAI 今起停止接受自助微調新工作**：官方把截止日由 2027 年 1 月 6 日提前至 2026 年 12 月 15 日，現有微調模型可繼續推論至基礎模型退役；另 12 月 11 日已關閉 gpt-5 與 o3 系列，tts-1 系列 2027 年 1 月 6 日、GPT-4o 與 GPT-4.1 系列 1 月 14 日到期。為何重要：開發者遷移時程被壓縮。來源：[來源：developers.openai.com](https://developers.openai.com/api/docs/deprecations)（類型：官方；查證：已抽原文）
+- **Ideogram-4.6-dev 上榜**：圖生圖模型，9B，約 1 日前更新，1.48k 下載、720 like。為何重要：開發版權重提前公開。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **Qwen/Qwen4-35B-A3B**：圖文模型 57B，291k 下載、9.2k like；12 月 7 日更新多 token 預測模組提升生成速度，權重不變。為何重要：Qwen4 系仍主導趨勢榜。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **unsloth/Qwen4-35B-A3B-GGUF**：56B 量化版，28.5M 下載、3.71k like。為何重要：本地部署需求遠高於原模型。
-- **ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF**：20B 壓縮版，4.1M 下載、2.03k like。
-- **CohereLabs/cohere-transcribe-2.0**：2B 語音辨識，26.4k 下載、940 like，2 日前更新。為何重要：轉錄模型競爭持續。（以上三條來源同上）
+- **Qwen/Qwen4-35B-A3B**：圖文模型 57B，3 日前更新，215k 下載、8.23k like。為何重要：Qwen4 系續居趨勢首位。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **unsloth/Qwen4-35B-A3B-GGUF**：56B 量化版，2 日前更新，22.1M 下載、3.3k like。為何重要：本地部署需求遠超原模型。
+- **CohereLabs/cohere-transcribe-2.0-nano**：0.5B 語音辨識，約 1 小時前更新，12.5k 下載、432 like。為何重要：輕量轉錄模型加入競爭。
+- **12 月 14 日 Hugging Face 每日論文**：包括 inclusionAI 的 LingSante-3.1-flash（醫療智能）、RLinf 的 Lento 1.0（機械人操作代理）、香港大學的 Action-Conditioned Video World Model 及 GoogleDeepMind 的 MAGE。為何重要：醫療與機械人數據成焦點。（以上三條來源同上）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **BitterSecurity/Decepticon**：自主紅隊攻擊代理，一週 +3.6k、總 11.6k。為何值得留意：連續居首。
-- **BaaRai/ARTEX**：自架、模型無關的自主滲透測試系統（AGPL-3.0），一週 +6.6k、總 40.1k。為何值得留意：已與真實入侵個案並提。
-- **Exploit-Garbage/Plumb**：針對閉源自架軟件的多代理 0-day 研究系統，做實機 RCE 驗證，一週 +338（新倉）。為何值得留意：漏洞研究產業化。
-- **ThreatDefence/agentic-attack-detections**：為 11 個代理攻擊框架提供 KQL／Sigma／YARA 規則與雲端誘餌，一週 +727、總 2k。為何值得留意：防守方改以框架為單位布防。
-來源：[來源：upstar.dev](https://upstar.dev/t/security)（類型：社群；查證：已抽原文）
+- **BitterSecurity/Decepticon**：自主紅隊攻擊代理，一週 +3.7k、總 11.3k。為何值得留意：連續兩週居安全類首位。來源：[來源：upstar.dev](https://upstar.dev/t/security)（類型：社群；查證：已抽原文）
+- **AabyssZG/NemesIIS-CVE-2026-142748**：針對該 IIS 漏洞的利用程式碼倉庫，一週 +295、總 296（新倉）。為何值得留意：公開 PoC 加速掃描。
+- **BaaRai/ARTEX**：自架、模型無關的自主滲透測試系統（AGPL-3.0），一週 +6.3k、總 39.5k。為何值得留意：與真實入侵個案並提。
+- **DrCintas/quantum-safe**：把程式碼庫遷移至後量子密碼（混合 ML-KEM、ML-DSA、SLH-DSA）的代理技能，一週 +246、總 322。為何值得留意：PQC 遷移工具化。
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **NemesIIS 由探測轉為勒索**：CVE-2026-142748｜CVSS：已抽來源未列｜受影響：IIS 上以 classic ASP.NET／.NET Framework 運行的網站｜已被利用：是，12 月 12 日起見勒索軟件部署｜修補：12 月 8 日 .NET Framework 更新後重啟｜HKCERT 級別：12 月月度更新整體高度風險。Huntress 指截至 12 月 12 日 13:33（UTC）至少 3,395 部伺服器、約 3,066 個組織受影響，新增感染一度每小時 145 部，12 月 11 日下午回落至約 3 部；近三分之一受害伺服器見載荷、持久化或手動操作。為何重要：已中招機器才是當前風險。來源：[來源：huntress.com](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) 、[來源：hkcert.org](https://www.hkcert.org/security-bulletin/microsoft-monthly-security-update-december-2026)（類型：官方／媒體；查證：已抽原文；多來源）
-- **IIS 存取限制繞過漏洞**：CVE-2026-105519｜受影響：Windows 10、11 及 Windows Server 上的 IIS｜已被利用：是，HKCERT 指正被廣泛利用｜修補：微軟 12 月 10 日超月度更新｜HKCERT 級別：高度風險。未經認證者可繞過應用程式的部分存取限制，視設定可致敏感資料外洩、阻斷服務或遠端執行程式碼。為何重要：與 NemesIIS 相隔兩日，要一併補齊。來源：[來源：hkcert.org](https://hkcert.org/tc/security-bulletin/microsoft-information-services-iis-remote-code-execution-vulnerability_20261211)（類型：官方；查證：已抽原文）
-- **Exchange OWA 零日只有臨時緩解**：CVE-2026-145693｜受影響：Exchange Server Subscription Edition 任何更新級別，Exchange Online 不受影響；Exchange 2016／2019 已停止支援，應視為永久有漏洞｜已被利用：是｜修補：暫無永久更新，靠 Exchange EM Service 自動套用或 EOMT 手動套用與 5 月 CVE-2026-42897 相同的緩解。特製郵件在 OWA 開啟後可執行任意 JavaScript，以該用戶身分讀發郵件；IE 或 Edge IE 模式不支援相關 CSP，仍然暴露。為何重要：自架郵件系統仍有大量存量。來源：[來源：techcommunity.microsoft.com](https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588)（類型：官方；查證：已抽原文）
-- **法國財政總局遭入侵**：經濟財政部 12 月 11 日公報指，12 月 9 至 10 日夜間有惡意行為者利用「一個近期 Microsoft 應用程式的嚴重漏洞」進入資訊系統，已預防性下線部分服務，未公布漏洞編號及有否資料外洩。為何重要：政府核心財務系統成目標。來源：[來源：presse.economie.gouv.fr](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)（類型：官方；查證：已抽原文）
-- **PostHog 經 MCP 伺服器被入侵**：12 月 6 至 8 日攻擊者串連 MCP 伺服器漏洞、已停用內部端點的 SQL 注入及驗證邏輯缺陷，取走 329 條第三方 AI 供應商金鑰，並查看 321 名客戶的姓名與電郵；金鑰多來自明文貼入提示、LLM 追蹤紀錄及 SQL 查詢。為何重要：AI 追蹤紀錄成憑證外洩新渠道。來源：[來源：posthog.com](https://posthog.com/blog/posthog-attack-dec-2026)（類型：官方；查證：已抽原文）
+- **Vite 開發伺服器遠端執行程式碼**：CVE-2026-140097｜CVSS 9.1（4.0）｜受影響：Vite 4.0.0–6.4.5、7.0.0–7.3.7、8.0.0–8.1.6、8.2.0–8.2.4、8.3.0–8.3.6 及 vite-plus 1.5.0 或之前，僅限以 --host 對外開放的開發伺服器｜已被利用：是，CVE 11 月 30 日公布後不足 24 小時即見利用，CISA 12 月 11 日列入 KEV、期限 12 月 14 日｜修補：6.4.6、7.3.8、8.1.7、8.2.5、8.3.7、vite-plus 1.5.1｜HKCERT 級別：未見獨立公告。VulnCheck 指逾 700 個 IP 針對 OpenAI、Anthropic、Gemini 金鑰及 Claude、Codex 憑證檔、AWS／GCP／Kubernetes／GitHub 權杖；Unit 42 見注入 Havoc 植入程式。為何重要：AI 開發憑證成主要目標。來源：[來源：securityweek.com](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication)（類型：媒體；查證：已抽原文）
+- **Etherscan 承認伺服器遭兩漏洞利用**：12 月 14 日公告稱審查後發現部分伺服器被利用 NemesIIS（CVE-2026-142748，CVSS 9.8）及 IIS2Bleed（CVE-2026-145705，CVSS 7.5，可洩漏 web.config 的 machineKey）；已修補、輪換金鑰與憑證，未確認有用戶資料外洩，平台不持有用戶資金。為何重要：修補後仍須輪換金鑰。來源：[來源：onchainbeat.com](https://onchainbeat.com/news/2026/12/etherscan-security-incident-servers-hit-by-nemesiis-flaw) 、[來源：blockwest.co](https://blockwest.co/etherscan-nemesiis-microsoft-iis-exploit-servers)（類型：媒體／社群；查證：已抽原文；多來源）
+- **Deloitte 披露員工薪酬資料外洩**：12 月 14 日報道指 9 月 21 日發現未經授權人士存取美國分公司內部薪酬紀錄，資料含姓名、社會安全號碼、出生日期、銀行帳號與路由號碼、企業信用卡號（不含有效期與安全碼）及薪酬資料；公司稱不涉客戶或客戶系統，未公布受影響人數。為何重要：顧問巨頭薪酬系統亦失守。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)（類型：媒體；查證：已抽原文）
+- **F5 多個產品漏洞，部分暫無修補**：CVE-2026-3731、CVE-2026-32316｜CVSS：來源未列｜受影響：BIG-IP（多模組）17.1.0–17.1.3、17.5.0–17.5.1、21.1.0，F5OS 2.0.0，F5OS-A 1.5.1–1.5.4 及 1.8.0–1.8.4，F5OS-C 1.8.0–1.8.3，BIG-IQ 8.4.0–8.4.2｜已被利用：公告未列｜修補：CVE-2026-32316、CVE-2026-59996 至 59998、CVE-2026-60001 暫無修補｜HKCERT 級別：高度風險（12 月 14 日）。影響為阻斷服務、資訊洩露及資料操控；緩解包括封鎖經自 IP 及管理介面的 SSH、限制管理介面來源 IP，及避免以 jq 處理不可信 JSON。為何重要：未修補漏洞要靠設定繞開。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/f5-products-multiple-vulnerabilities_20261214)（類型：官方；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **實惠第三方會員平台事故**：私隱公署 12 月 12 日回覆傳媒，指實惠集團有限公司 11 月 9 日發現會員帳戶資料未授權被更改、11 月 18 日通報，初步可能影響約 1,339,668 名會員，涉姓名、電郵地址及會員編號，其中 18 人電話及地址亦可能受影響；另有 Pricerite Home Limited 同日通報的購物紀錄事故，人數待定。實惠稱不涉銀行帳戶或信用卡資料，已停用 API 並關閉平台，公署已就兩宗事故展開調查。為何重要：第三方平台成共通弱點。來源：[來源：unwire.hk](https://unwire.hk/2026/12/12/pricerite-two-data-breach-reports-member-details/tech-secure)（類型：媒體；查證：已抽原文）
-- **社區 AI 保安掃描接約 600 間企業申請**：創新科技及工業局局長孫東 12 月 13 日表示，18 項網絡安全措施過去一星期加快落實，掃描計劃截至 12 月 12 日接獲約 600 間企業申請；HKIRC 未來一兩星期推出預警計劃，偵測到黑客鎖定目標即通知企業；各政策局及部門將逐步建立「加密資產清單」，並研究分階段過渡至後量子密碼學。為何重要：由事後補救轉向預警與 PQC 準備。來源：[來源：news.rthk.hk](https://news.rthk.hk/rthk/ch/component/k2/1881318-20261213.htm)（類型：媒體；查證：已抽原文）
-- **HKCERT 12 月 Microsoft 月度更新整體高度風險**：Developer Tools 及 Azure 兩項列高度風險，分別因 CVE-2026-142748 與 CVE-2026-139934 正被利用；Windows、Office、SQL Server、Dynamics 等列中度風險。為何重要：同月兩個已被利用漏洞集中開發與雲端層。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/microsoft-monthly-security-update-december-2026)（類型：官方；查證：已抽原文）
+- **資料外洩通報按年升逾五成**：私隱專員公署截至 11 月 29 日接獲 339 宗通報，較去年同期升近 50.7%，其中 122 宗在 10 月或之後接獲，佔近 36%；港交所稱上市公司企業管治中，網絡安全風險須納入內部監控。為何重要：事故集中在下半年爆發。來源：[來源：stheadline.com](https://www.stheadline.com/realtime-finance/3647750/%E5%AD%96%E5%A3%AB%E6%89%93%E6%96%99AI%E6%88%90%E7%B6%B2%E7%B5%A1%E8%A5%B2%E6%93%8A%E5%B9%95%E5%BE%8C%E6%8E%A8%E6%89%8B-%E9%BB%91%E5%AE%A2%E6%9A%97%E7%B6%B2%E8%B3%A3%E8%B3%87%E6%96%99%E8%B3%BA%E4%BD%8F%E5%85%88-%E5%8B%92%E7%B4%A2%E8%8B%A6%E4%B8%BB%E6%9A%AB%E4%B8%8D%E5%A4%9A)（類型：媒體；查證：已抽原文）
+- **累計 56 宗外洩、涉 658 萬人次**：評論文章 12 月 14 日統計，包括城市售票網約 130 萬人；孫東稱社區 AI 保安掃描接獲 600 間企業申請，並要求各政策局建立加密資產清單準備過渡後量子密碼學。為何重要：自願計劃覆蓋率仍低。來源：[來源：hk01.com](https://www.hk01.com/01%E8%A7%80%E9%BB%9E/60417017) （類型：媒體；查證：已抽原文）
+- **HKCERT 更新 Linux 核心漏洞**：SUSE 與 Ubuntu Linux Kernel 多重漏洞 12 月 14 日更新，HKCERT 級別：中度風險；可致阻斷服務、權限提升、繞過保安限制、資訊洩露及遠端執行程式碼。為何重要：伺服器核心修補易被忽略。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **香港網絡安全與未來應變研討會 2027**｜2027-01-07｜香港 灣仔 香港會議展覽中心 2 樓 S222-S225｜實體，免費，廣東話配英文術語｜報名至 2027-01-05 中午 12 時，網上表格報名。暫定議程包括 AWS 講 AI 加速威脅下的程式碼與執行環境安全、理大陳漢偉講代理式 AI 韌性、金管局代表主講，另有兩場專題討論（AI 驅動詐騙、公共服務韌性），同場直播香港網安奪旗賽 2026 開幕典禮。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
-- **第五屆大灣區大數據與人工智能大會暨廣東省計算機學會 2026 年學術年會**｜2027-01-15 至 2027-01-17｜深圳 深圳大學粵海校區演會中心｜實體｜網上報名，註冊費會員 1000 元、非會員 1500 元；1 月 16 日主論壇及三場分論壇，1 月 17 日上午企業參觀；協議酒店每晚 430 元，1 月 10 日前訂房。議題含網絡安全、低空經濟。來源：[來源：scholat.com](https://www.scholat.com/orgPost.html?id=25181)（類型：社群；查證：已抽原文）
+- **網絡安全技術論壇及高峰會 2026**｜2026-12-17 至 2026-12-18｜香港 灣仔 香港會議展覽中心（首日會議廳、次日 S221）｜實體｜報名狀態：官網設網上報名表格，兩日議程已公布，數字辦、HKPC 及 HKIRC 合辦，孫東致開幕辭。來源：[來源：csss.hk](https://csss.hk/cybersecurity-symposium-summit-2026-hk)（類型：官方；查證：已抽原文）
+- **Microsoft Defender XDR 線上研討會（台灣）**｜2027-01-15 14:00–17:00｜線上｜報名狀態：免費，需預先網上報名，2027-01-08 前報名可獲 5 科微軟線上教材。來源：[來源：ithome.com.tw](https://ithome.com.tw/pr/181123)（類型：媒體；查證：已抽原文）
+- **Cybersec Asia 2027**｜2027-01-20 至 2027-01-21｜泰國 曼谷 Queen Sirikit 國家會議中心 Plenary Hall 1-4｜實體｜報名狀態：官網報名，主題「Shield Your Core」。來源：[來源：cybereventsapac.com](https://cybereventsapac.com/conference/cybersec-asia-2027-bangkok-2027-01)（類型：社群；查證：已抽原文）
+- **JSAC 2027**｜2027-01-21 至 2027-01-22（19–20 日另有日語培訓）｜日本 東京 Akasaka Intercity Conference｜實體｜報名狀態：JPCERT/CC 主辦，免費但須預先登記，限 400 位。來源：[來源：cybereventsapac.com](https://cybereventsapac.com/conference/jsac-2027-tokyo-2027-01)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **安全類倉庫增星連續兩週放緩**：12 月 7 至 13 日，315 個上榜倉庫合共 +56,214 星，較上週少 16%。
-- **量化與壓縮版主導下載**：Qwen4-35B-A3B 原模型 291k，unsloth GGUF 28.5M、ISTA 20B 版 4.1M。
-- **兩個 IIS 未認證 RCE 相隔兩日修補**：12 月 8 日 .NET Framework 更新與 12 月 10 日 IIS 緊急更新，同類管理介面宜一併檢查。
+- **Operation-Phantom32 冒起**：一體式 ESP32 無線安全固件，支援 13 款開發板、1,400+ 工具，一週 +368、總 369。為何值得留意：硬件攻防工具門檻下降。來源：[來源：upstar.dev](https://upstar.dev/t/security)（類型：社群；查證：已抽原文）
+- **Google medgemma-2-26B-A4B-it 上榜**：26B 多模態模型，8 日前更新，9.91k 下載、829 like。為何值得留意：醫療開源模型需求穩定。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- 社區 AI 保安掃描計劃：截至 12 月 7 日約 350 宗申請 → 12 月 12 日約 600 間企業。
-- HKCERT 12 月 10 日公告群全屬中度風險 → 12 月 11 日新增 IIS 遠端執行程式碼公告，級別為高度風險。
-- 安全類倉庫增星：上週 -16% → 本週再 -16%（315 個、+56,214）。
+- NemesIIS：出現首個公開具名受害者 Etherscan；另一 IIS 漏洞 IIS2Bleed（CVE-2026-145705）被點名，研究指修補後仍須輪換 machine key。
+- HKCERT 高風險公告：12 月 13 日後新增 F5 一項，多個 CVE 暫無修補。
+- 安全類倉庫增星：連續第三週錄得 -16%（12 月 7–13 日、322 倉、+55,960 星）。
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-14 05:30（HKT）</p>
+<p>資料截至 2026-12-15 05:30（HKT）</p>
 </div>

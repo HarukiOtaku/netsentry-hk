@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-15",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-15",
+      "title": "每日科技與資安摘要 — 2026-12-15（星期二）",
+      "date_published": "2026-12-15T05:30:00+08:00",
+      "summary": "DeepSeek V4.1-Flash-1214 上線，NVIDIA 與 Ascend 950DT 共同訓練 / Etherscan 部分伺服器遭 NemesIIS 等兩漏洞利用，已輪換金鑰 / Vite 開發伺服器 RCE 已入 CISA KEV，修補期限 12 月 14 日"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-14",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-14",
       "title": "每日科技與資安摘要 — 2026-12-14（星期一）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-15（星期日）",
       "date_published": "2026-11-15T05:30:00+08:00",
       "summary": "迪士尼 1.7 萬個門票二維碼被盜，官網停售票。 / UnrealIRCd 漏洞遭利用，11 月 16 日修補期限。 / Mythos 5.2 漏洞重現率 89.6%，勝 5.1。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-14",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-14",
-      "title": "每日科技與資安摘要 — 2026-11-14（星期六）",
-      "date_published": "2026-11-14T05:30:00+08:00",
-      "summary": "N-able 新零日公開即被利用，至少 21 部主機中招。 / Citrix 修 28 個 NetScaler 漏洞，9 個屬嚴重級。 / Google 推 Gemini 4 Hydrogen，輸入費每百萬 token 1.5 美元。"
     }
   ]
 }
