@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-16",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-16",
+      "title": "每日科技與資安摘要 — 2026-12-16（星期三）",
+      "date_published": "2026-12-16T05:30:00+08:00",
+      "summary": "CISA 新增 vCenter 9.8 分與 ONLYOFFICE 兩個已利用漏洞 / NemesIIS 蠕蟲自動掃 74 國，涉 3,066 間機構 / 香港 eClass 遭惡意攻擊，逾千間學校雲端服務暫停"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-15",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-15",
       "title": "每日科技與資安摘要 — 2026-12-15（星期二）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-16（星期一）",
       "date_published": "2026-11-16T05:30:00+08:00",
       "summary": "都大 5,000 人資料外洩，暗網疑售 GPA。 / 銳眼今日啟用人面識別，涉逾萬支鏡頭。 / Check Point 漏洞列入 KEV，今日屆滿。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-15",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-15",
-      "title": "每日科技與資安摘要 — 2026-11-15（星期日）",
-      "date_published": "2026-11-15T05:30:00+08:00",
-      "summary": "迪士尼 1.7 萬個門票二維碼被盜，官網停售票。 / UnrealIRCd 漏洞遭利用，11 月 16 日修補期限。 / Mythos 5.2 漏洞重現率 89.6%，勝 5.1。"
     }
   ]
 }

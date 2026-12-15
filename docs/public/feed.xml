@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-16（星期三）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-16</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-16</guid>
+      <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+      <description>CISA 新增 vCenter 9.8 分與 ONLYOFFICE 兩個已利用漏洞 / NemesIIS 蠕蟲自動掃 74 國，涉 3,066 間機構 / 香港 eClass 遭惡意攻擊，逾千間學校雲端服務暫停</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-15（星期二）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-15</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-16</guid>
       <pubDate>Sun, 15 Nov 2026 21:30:00 GMT</pubDate>
       <description>都大 5,000 人資料外洩，暗網疑售 GPA。 / 銳眼今日啟用人面識別，涉逾萬支鏡頭。 / Check Point 漏洞列入 KEV，今日屆滿。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-15（星期日）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-15</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-15</guid>
-      <pubDate>Sat, 14 Nov 2026 21:30:00 GMT</pubDate>
-      <description>迪士尼 1.7 萬個門票二維碼被盜，官網停售票。 / UnrealIRCd 漏洞遭利用，11 月 16 日修補期限。 / Mythos 5.2 漏洞重現率 89.6%，勝 5.1。</description>
     </item>
   </channel>
 </rss>
