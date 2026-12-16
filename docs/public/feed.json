@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-17",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-17",
+      "title": "每日科技與資安摘要 — 2026-12-17（星期四）",
+      "date_published": "2026-12-17T05:30:00+08:00",
+      "summary": "Cisco ASA／FTD VPN 漏洞 CVSS 10.0 已遭利用，限期 12 月 19 日 / FortiWeb 9.8 分驗證繞過遭利用建立後門管理員 / Google 推 Gemini Titanium 網絡防禦模型，限審核夥伴"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-16",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-16",
       "title": "每日科技與資安摘要 — 2026-12-16（星期三）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-17（星期二）",
       "date_published": "2026-11-17T05:30:00+08:00",
       "summary": "Uber 14.9 萬司機車牌資料經 Fireworks 外洩。 / 台積電 4.6 萬員工紀錄疑經雲端商流出。 / OpenAI 開放 CSAM 分類器，四機構入駐評估。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-16",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-16",
-      "title": "每日科技與資安摘要 — 2026-11-16（星期一）",
-      "date_published": "2026-11-16T05:30:00+08:00",
-      "summary": "都大 5,000 人資料外洩，暗網疑售 GPA。 / 銳眼今日啟用人面識別，涉逾萬支鏡頭。 / Check Point 漏洞列入 KEV，今日屆滿。"
     }
   ]
 }

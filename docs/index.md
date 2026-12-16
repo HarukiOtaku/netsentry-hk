@@ -1,93 +1,90 @@
 ---
 title: "今日摘要"
-date: 2026-12-16
+date: 2026-12-17
 ---
 
-# 每日科技與資安摘要 — 2026-12-16（星期三）
+# 每日科技與資安摘要 — 2026-12-17（星期四）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-16">/digests/2026-12-16</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-17">/digests/2026-12-17</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：CISA 把 VMware vCenter 與 ONLYOFFICE 漏洞列入 KEV；NemesIIS 出現蠕蟲；香港 eClass 遭攻擊，逾千校停用雲端；立會交代網安措施與修例時間表。</p>
+<p><strong>📌 今日總結</strong>：Cisco ASA／FTD 的 10.0 分 VPN 遠端執行程式碼漏洞確認遭利用並入 KEV；FortiWeb 9.8 分驗證繞過同入榜；Google 推網絡防禦專用模型 Gemini Titanium；eClass 確認約 50 間學校資料遭未授權存取。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- CISA 新增 vCenter 9.8 分與 ONLYOFFICE 兩個已利用漏洞
-- NemesIIS 蠕蟲自動掃 74 國，涉 3,066 間機構
-- 香港 eClass 遭惡意攻擊，逾千間學校雲端服務暫停
+- Cisco ASA／FTD VPN 漏洞 CVSS 10.0 已遭利用，限期 12 月 19 日
+- FortiWeb 9.8 分驗證繞過遭利用建立後門管理員
+- Google 推 Gemini Titanium 網絡防禦模型，限審核夥伴
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **OpenAI 推出 Skydive 電腦操作代理**：12 月 14 日推出，官方稱速度較現有 ChatGPT computer use 快逾 10 倍；改以整個桌面即時視像與語音 token 串流，影像及音訊不作保存；macOS ChatGPT 桌面版，Pro 用戶（歐洲經濟區、瑞士、英國除外）及全球 Business Premium 可用。為何重要：電腦操作由截圖輪詢轉為持續串流。來源：[來源：theregister.com](https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574)（類型：媒體；查證：已抽原文）
-- **Anthropic 把 Claude Duet 開放至 150 多國付費用戶**：結束研究預覽並移除等候名單，Pro／Max／Ultra／Team 可用，涵蓋 iOS、Android、Mac 及網頁；逾 15,000 個 connector 與插件；付款與刪除等高風險動作仍須批准；歐洲經濟區、英國、瑞士未開放，企業客可申請私測。為何重要：常駐式辦公代理由試用轉正式。來源：[來源：securitybrief.asia](https://securitybrief.asia/story/anthropic-opens-claude-duet-to-paid-users-in-150-countries)（類型：媒體；查證：已抽原文）
-- **Anthropic 在韓國與日本推轉售夥伴計劃**：兩地共 9 個初始夥伴，韓國為 Samsung SDS、LG CNS、SK AX、MegazoneCloud，日本為 Classmethod、KDDI iret、NEC、NRI、Serverworks；韓國夥伴經 Amazon Bedrock 提供 Claude；Claude Partner Network 於 2026 年 3 月推出、逾 46,000 間公司，Anthropic 承諾 1 億美元培訓支援。為何重要：企業銷售改由本地整合商帶動。來源：[來源：koreaherald.com](https://www.koreaherald.com/article/10969846)（類型：媒體；查證：已抽原文）
+- **Google 推 Gemini Titanium**：12 月 16 日發表，只經 Fairwind Beacon 審核層向關鍵基建、盟國政府及授權紅隊開放，API 每百萬 token 輸入 US$6、輸出 US$30；Chrome 團隊以 CodeMender 測出 140 個先前未知漏洞，驗證漏洞數為同類模型 5 倍；Wiz Red Agent 15 分鐘完成先前 370 多代理小時無發現的雲端繞過。為何重要：最強攻防模型只發給受審核防守方。來源：[來源：blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)（類型：官方；查證：已抽原文）
+- **Gemini Live 1 與 Gemini Live Duplex 1 推出**：12 月 16 日發布，前者支援 70 多種語言、2,000 多種聲音，後者首創全雙工可同時看、聽、講；Artificial Analysis 語音對語音榜 Duplex 1 居首、Live 1 第三；快取輸入 token 有 95% 折扣，兩者已在 Google AI Studio 及 Live Interactions API 提供。為何重要：語音代理由輪流對話轉為重疊對話。來源：[來源：blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)（類型：官方；查證：已抽原文）
+- **OpenAI Foundation 撥 US$2 億**：12 月 16 日公布，最大兩筆為南非開普敦大學 US$7,720 萬（肺結核疫苗，含 AI 設計候選）及美國西北大學 US$3,740 萬（新生兒高危預警）；另撥 US$1,860 萬予 Simprints 建 25,000 名五歲以下兒童面部影像數據集，涉四國。為何重要：前沿 AI 直接投入全球衛生，亦引私隱關注。來源：[來源：investing.com](https://www.investing.com/news/stock-market-news/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths-5090249)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **Hugging Face 榜首 DeepSeek-V4.1-Flash-1214**：圖文 763B、MIT 授權，1 日內 22k 下載、2.79k like；同日上榜有 unsloth 量化 GGUF（748B、32.5k 下載）與約 5 小時前更新的 Uncensored 版（1.97k 下載、360 like）。為何重要：新模型即日帶動量化與改版生態。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **Qwen4-35B-A3B 續居第二**：57B 圖文模型 332k 下載、9.89k like；Uncensored GGUF 12.1M 下載、3.81k like，另新增 sergiogmn 的 Cyber-GGUF（56B、1.24M 下載、560 like）。為何重要：單一模型衍生版本主導排行榜。來源：同上（類型：官方；查證：已抽原文）
-- **輕量與語音模型上榜**：CohereLabs/cohere-transcribe-2.0（2B、33.3k 下載、1.08k like）、Nanbeige4.3-3B（4B、14.8k、1.57k）、baidu/Unlimited-SVG（3B、44.1k、3.35k）。為何重要：小模型與語音轉錄需求穩定。來源：同上（類型：官方；查證：已抽原文）
-- **12 月 15 日每日論文**：OpenPhysics-Bench（OpenRSI-Physics，以公開物理問題評測自主 AI 研究）、OpenOCRv2（復旦大學）、NexTron（Physion Labs）、CoGrow（PKU-VaLuE-Lab）、香港大學「Cheap to Adapt, Easy to Attack」及香港理工大學 ScaleMore。為何重要：評測重點轉向自主研究與代理安全。來源：[來源：huggingface.co](https://huggingface.co/papers)（類型：官方；查證：已抽原文）
+- **DeepSeek-V4.1-Flash-1214 續居榜首**：763B 圖文模型，更新 2 日前，44.5k 下載、3.2k like（12 月 16 日榜）。為何重要：榜首位連續多日不變。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **Qwen4-35B-A3B 衍生版主導榜單**：57B 原版 356k 下載、10.1k like；AtomicChat 無審查 GGUF 13M 下載、4k like；ISTA-DASLab 的 GSQ-RCO-GGUF 5.04M 下載、2.35k like（約 11 小時前更新）；unsloth GGUF 33.4M 下載、4.12k like。為何重要：量化與改版生態已佔榜單多席。來源：同上（類型：官方；查證：已抽原文）
+- **新面孔集中多模態**：Ideogram-4.6-dev（9B，8.62k 下載、1.29k like）、ACE-Music-V1-Flash（7.85k、952）、Inkling-2-Mini（26B，517k、4.54k）、Dexter-1-0.8B 機器人模型（2.96k、550）。為何重要：圖像、音樂與實體操作模型同步受關注。來源：同上（類型：官方；查證：已抽原文）
+- **12 月 16 日每日論文**：TileStream（編解碼器引導的串流影片理解）、From States to Transitions（世界—動作模型表徵對齊）、I-WAM（以人類影片做上下文學習）、EgoShift（視覺語言模型第一身空間更新）。為何重要：影片理解與機械人動作學習最集中。來源：[來源：huggingface.co](https://huggingface.co/papers)（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **KeygraphHQ/shannon**：自主 AI 滲透測試代理，讀源碼找攻擊路徑並實際執行利用，只報告有可重現 PoC 的漏洞；AGPL-3.0，53,085 星、6,279 fork，需 Docker 及 Node 22 以上，自帶模型金鑰，今日 GitHub trending。為何值得留意：把「無利用即不報告」帶入 CI/CD。來源：[來源：github.com](https://github.com/KeygraphHQ/shannon)（類型：官方；查證：已抽原文）
-- **BitterSecurity/Decepticon**：紅隊自主攻擊代理，一週 +5,397 星、總 13.9k（12 月 15 日快照，前日為 11.3k）。為何值得留意：連續多週居 AI 安全倉增星前列。來源：[來源：whatstrending.ai](https://whatstrending.ai/repos)（類型：社群；查證：已抽原文）
-- **Infisical/infisical**：開源密鑰、證書、存取與 AI agent 憑證管理平台，一週 +1,049 星、總 34.1k。為何值得留意：代理程式憑證管理需求上升。來源：同上（類型：社群；查證：已抽原文）
-- **ThreatDefence/agentic-attack-detections**：針對 ARTEX、Cairn 等 AI 代理攻擊框架的偵測規則、IOC 與雲端誘餌，一週 +669 星、總 2.1k。為何值得留意：防守方開始為 AI 攻擊框架建偵測庫。來源：同上（類型：社群；查證：已抽原文）
+- **hindsightai/hindsight**：代理記憶框架，七日 +6,748 星、總 73.7k，增幅榜第五。為何值得留意：Agent 長期記憶需求急升。來源：[來源：whatstrending.ai](https://whatstrending.ai/repos)（類型：社群；查證：已抽原文）
+- **blader/humanizer**：移除 AI 寫作痕跡的代理技能，七日 +2,722 星、總 81.1k，三十日 +11,653。為何值得留意：AI 生成痕跡已成可量度市場。來源：同上（類型：社群；查證：已抽原文）
+- **QwinkleTee/fastsh**：以 Rust 寫的 Windows 10／11 原生命令執行器，兼網頁蒸餾與 MCP 伺服器，七日 +1,518 星、總 2.3k。為何值得留意：Windows 端代理工具鏈仍被忽略。來源：同上（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **CISA 將 vCenter 與 ONLYOFFICE 漏洞列入 KEV**：CVE-2026-123903｜CVSS 9.8｜受影響：vCenter 及 VMware Cloud Foundation 9.1.x、9.0.x、8.0、5.x 分支｜已被利用：是，12 月 15 日列入 KEV，聯邦期限 12 月 18 日｜修補：9.1.2、9.0.2.0300、8.0 U3m、VCF 5.2.5（VMSA-2026-0011，11 月 24 日，無 workaround，已有公開 PoC）｜HKCERT 級別：未見獨立公告。漏洞在 vmdir 目錄服務，經 LDAP 可繞過驗證並建立管理員帳戶。同批 CVE-2026-142119 為 ONLYOFFICE Workspace 在 Linux／Mono 的 ViewState 完整性驗證不足，未授權可執行命令，12.9 版修補，Windows 不在範圍。為何重要：控制 vCenter 即控制其下全部虛擬機。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文；多來源）
-- **NemesIIS 出現自我複製蠕蟲**：CVE-2026-142748｜CVSS 9.8｜受影響：.NET Framework 上執行 ASP.NET 的 IIS 伺服器｜已被利用：是（12 月 9 日入 KEV）｜修補：12 月 8 日 .NET Framework 更新及 12 月 10 日緊急 IIS 更新，並輪換 ASP.NET machine key｜HKCERT 級別：未見點名。ESET 命名為 NemesIIS Autohunt：借 Ipdeny 取各國 IP 段，抽 /16 網段以 512 條執行緒掃 80／443 埠，覆蓋 74 國、優先 34 國，訊息用簡體中文故疑為中國來源；Huntress 統計至少 3,395 部伺服器、3,066 間機構受影響；Infrawatch 指攻擊者疑用 ARTEX 框架 13 小時內攻陷 81 部美國政府伺服器。為何重要：由人手利用升級為自動擴散。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)（類型：媒體；查證：已抽原文）
-- **Redsys 電商支付網關被入侵**：西班牙支付處理商確認 11 月 30 日偵測到入侵並已控制；當地媒體報道約 500,000 張卡受影響，佔其支付工具 0.34%，外洩資料包括卡號、有效期與 CVV；只涉手動輸入卡資料的買家，實體店、Bizum 及已儲存卡不受影響；公司稱未見相關詐騙，按 GDPR 第 34(3)(b) 條延後公布。為何重要：支付處理商單點失守即危及大量卡資料。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)（類型：媒體；查證：已抽原文）
-- **Woolworths 兩宗事故損失約 1.8 億澳元**：12 月 15 日 ASX 公告指第二宗事故自 12 月 8 日起，至 13 日集團銷售損失約 A$180M（約 US$115M），其中澳洲食品約 A$140M；兩週前另一事故涉最多 1,400 萬名澳洲客戶資料；化名 KrimCo 者在 Exploit 論壇聲稱持 90GB、逾 1,000 萬人資料，索價 US$100,000 至 200,000。為何重要：零售中斷的財務代價開始具體化。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)（類型：媒體；查證：已抽原文）
-- **Barnes & Noble 經服務商 Yotpo 外洩客戶資料**：12 月 14 日通知客戶，評分評論平台 Yotpo 被入侵，涉及姓名、電郵、部分電話與訂單資料，不含支付資料；公司警告可能出現提及訂單的釣魚訊息，並把 Barnes & Noble Press 下架。為何重要：第三方行銷平台成零售資料外洩入口。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)（類型：媒體；查證：已抽原文）
+- **Cisco ASA／FTD VPN 漏洞 CVSS 10.0 已遭利用**：CVE-2026-131524｜CVSS 10.0｜受影響：開啟 SSL VPN 或 IKEv2 遠端存取（含 client services）的 ASA 9.16.1 起及 FTD 7.0.0 起，共 133 個 ASA、60 個 FTD 版本｜已被利用：是（Cisco 11 月知悉，CISA 12 月 16 日入 KEV，限期 12 月 19 日）｜修補：9 月 16 日硬化版已修，ASA 9.20.4.54、9.22.3.50、9.24.10.3，FTD 熱修 7.4.12-HZ-3、7.6.10-ES-1，無 workaround｜HKCERT 級別：未見獨立公告。同批另有四個 SSL VPN 漏洞（CVE-2026-131525 等，7.4 至 5.3 分）。為何重要：未登入即可 root 取得防火牆控制。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)（類型：媒體；查證：已抽原文）
+- **FortiWeb 驗證繞過遭利用建立後門帳戶**：CVE-2026-142383｜CVSS 9.8｜受影響：FortiWeb 8.0.2–8.0.5、7.6.5–7.6.9、7.4.10–7.4.13、7.2.12｜已被利用：是（Lava Security 蜜罐 12 月 15 日起見八個來源，CISA 12 月 16 日入 KEV）｜修補：8.0.6、7.6.10、7.4.14、7.2.13，無 workaround｜HKCERT 級別：未見。攻擊者建管理員帳戶、下載含密碼雜湊與 TLS 私鑰的設定備份；漏洞由 Fortinet 研究員以 Claude Mythos 模型發現。為何重要：更新後仍須清除被植入的管理帳戶。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)（類型：媒體；查證：已抽原文）
+- **CISA 單日新增逾 20 項 KEV**：CVSS：目錄未列｜受影響：Windows HTTP.sys（CVE-2026-145705，未授權可讀敏感記憶體）、SAP NetWeaver（CVE-2026-120017，可冒充特權用戶）、Veeam Service Provider Console（CVE-2026-58072、58073）、F5 BIG-IP、Claris FileMaker 等，並含多個 2022 至 2025 年舊漏洞如 Next.js CVE-2025-29927、Apache Tomcat CVE-2023-45648｜已被利用：是（12 月 16 日入列，多項限期 12 月 19 日並須取證排查）｜修補：依各廠公告｜HKCERT 級別：未見點名。為何重要：舊漏洞被追溯列入，暴露長期未修資產。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **RandReaper UEFI 抹除器技術分析公開**：ESET 12 月 16 日公開分析，Rust 撰寫，針對以色列一間公司（2026 年 3 月攻擊），以 Outlook_Installer.exe 加 uefi_eraser.efi 部署，用處理器 RDRAND 產生隨機資料覆寫固定及可移除磁碟，並以假 CHKDSK 畫面掩飾；安裝程式有編碼錯誤找不到 EFI 系統分割區，且檔案未簽署被 Secure Boot 阻擋。為何重要：韌體層抹除開始模仿系統工具。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)（類型：媒體；查證：已抽原文）
+- **Resy 訂座平台安全事件離線逾七小時**：12 月 16 日偵測系統有可疑活動後，Resy 主動停用 App、網站及餐廳端 ResyOS，列出 27 個元件重大中斷，Tock 服務正常；平台覆蓋逾 25,000 個場地。為何重要：餐飲預訂基礎設施已成高價值目標。來源：[來源：bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **eClass 遭惡意攻擊，逾千間學校暫停雲端服務**：12 月 15 日 eClass 向學校發通告，稱 12 月 14 日遭惡意攻擊，雲端服務全日暫停，恢復時間視乎保安檢查；使用校本伺服器的學校被強烈建議下線。全港逾 1,000 間幼稚園、小學、中學及特殊學校使用，平台載有學生姓名及相片，有校長稱改用人手點名、家長通告須暫緩。為何重要：單一校園平台事故可同時拖垮千校日常運作。來源：[來源：news.tvb.com](https://news.tvb.com/tc/1211926-eClass%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%9B%B2%E7%AB%AF%E6%9C%8D%E5%8B%99%E4%BB%8A%E6%97%A5%E5%85%A8%E6%97%A5%E6%9A%AB%E5%81%9C%E6%96%99%E5%BD%B1%E9%9F%BF%E9%81%8E%E5%8D%83%E9%96%93%E5%AD%B8%E6%A0%A1)（類型：媒體；查證：已抽原文）
-- **立法會聯席會議交代網安措施進度**：警方 1 至 11 月處理約 3,628 萬項全球威脅情報，約 167 萬項針對香港（按年升 17%）；私隱專員公署至 11 月底接獲 345 宗外洩通報（按年升 53%），171 宗涉黑客入侵（升逾一倍）；HKCERT 截至 12 月 14 日收到逾 650 宗免費 AI 保安掃描申請，預計三個月內為約 3,000 間中小企及非政府機構掃描；政府明年上半年推「網絡安全防禦計劃」及機構為本網絡安全認證，並於 12 月 21 日就修訂《私隱條例》（強制通報、行政罰款、資料保留時限政策）諮詢政制事務委員會。為何重要：由自願措施轉向認證與立法。來源：[來源：info.gov.hk](https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm)（類型：官方；查證：已抽原文）
-- **HKCERT：Xen 多個漏洞（中度風險）**：CVE-2026-142568｜CVSS：未列｜受影響：Xen 4.13 起（142568）及 4.9 起（CVE-2026-142566、CVE-2026-142567），僅 x86 系統的 HVM 及 PVH guest｜已被利用：公告未列｜修補：依廠方 XSA-549、550、551｜HKCERT 級別：中度風險（12 月 15 日）。可致阻斷服務，Arm 系統及 Xen 4.12／4.8 或之前不受影響。為何重要：虛擬化層阻斷服務可波及同一主機全部 guest。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215)（類型：官方；查證：已抽原文）
-- **HKCERT 更新 RedHat 與 SUSE Linux Kernel 公告**：12 月 15 日更新，兩者均為中度風險，可致阻斷服務、權限提升、繞過保安限制、資訊洩露、遠端執行程式碼及資料操控。為何重要：伺服器核心修補易被忽略。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
+- **HKCERT：Google Chrome 多個漏洞（中度風險）**：12 月 16 日發布，可致偽冒、遠端執行程式碼、資訊洩露及繞過保安限制；修補版本 Chrome 159.0.8154.107（Linux）及 159.0.8154.107／.108（Mac、Windows）。為何重要：瀏覽器漏洞一週內多次更新，需盡快套用。來源：[來源：hkcert.org](https://hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261216)（類型：官方；查證：已抽原文）
+- **HKCERT：Apple 與 Oracle 產品多個漏洞（均中度風險）**：12 月 16 日各發一則公告，兩者均可致阻斷服務、權限提升、繞過保安限制、資訊洩露、遠端執行程式碼及資料操控，未列具體版本。為何重要：企業伺服器與終端同時受影響。來源：[來源：hkcert.org](https://hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
+- **HKCERT 更新 VMware 產品公告（高風險）**：12 月 16 日更新 11 月 25 日首發的公告，影響保持高風險級別，並註明涉及被利用的 CVE。為何重要：與本週 vCenter 遭利用事件同源，屬高風險。來源：[來源：hkcert.org](https://hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **香港網絡安全與未來應變研討會 2027**｜日期：2027-01-07 09:30–17:00｜地點：香港 灣仔 香港會議展覽中心 2 樓 S222–S225｜形式：實體，免費，須預先網上報名（截止 2027-01-05 12:00）｜主題「AI 安全與韌性．領先應對進階威脅」，同場直播香港網安奪旗賽 2026 開幕典禮，設服務商展位。為何重要：年初旗艦研討會聚焦 AI 安全。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
-- **香港網安奪旗賽 2026**｜日期：2026-08-27 至 2027-01-08｜地點：香港（頁面未列場地）｜形式：比賽，設中學、大專、公開及國際四組｜報名狀態：頁面未列，賽事已進行，1 月 8 日結束。由數字政策辦公室、HKPC 及 HKCERT 主辦，第七屆，去年逾 1,000 人參賽。來源：[來源：hkcert.org](https://www.hkcert.org/tc/event/hkcert-capture-the-flag-challenge-2026)（類型：官方；查證：已抽原文）
-- **SANS January Singapore 2027**｜日期：2027-01-25｜地點：新加坡（場地待公布）｜形式：實體＋線上直播｜報名狀態：收費，需向 SANS Institute 報名。為何重要：區內少數一月舉行的實戰培訓。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/whats-on/2027-01)（類型：社群；查證：已抽原文）
+- **JSAC 2027（Japan Security Analyst Conference）**｜日期：2027-01-21 至 22（培訓日 01-19 至 20）｜地點：日本東京｜形式：實體｜報名狀態：免費，須預先登記。JPCERT/CC 主辦，專攻惡意程式分析、鑑證與事故應變。來源：[來源：cybereventsapac.com](https://www.cybereventsapac.com/whats-on/2027-01)（類型：社群；查證：已抽原文）
+- **Cybersec Asia 2027**｜日期：2027-01-20｜地點：泰國曼谷｜形式：實體｜報名狀態：頁面未列。來源：同上（類型：社群；查證：已抽原文）
+- **CISO Malaysia 2027**｜日期：2027-01-28｜地點：馬來西亞吉隆坡｜形式：實體｜報名狀態：頁面未列（Corinium Intelligence 主辦）。來源：同上（類型：社群；查證：已抽原文）
+- **AI in Cyber ASEAN Online 2027**｜日期：2027-01-27｜地點：線上｜形式：虛擬｜報名狀態：頁面未列（Corinium 主辦）。來源：同上（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **AI 倉庫增星榜**：12 月 8 至 15 日，stablyai/orca 一週 +19,692 星、wrong-nebula/sculta +13,441、magnitudedev/magnitude +7,922；677 個可量度 AI 倉庫合共 +199,075 星，中位數 +17。為何值得留意：榜單幾乎全為代理工具與本地推論引擎。來源：[來源：whatstrending.ai](https://whatstrending.ai/repos)（類型：社群；查證：已抽原文）
-- **Meta 兩個開源模型上榜**：facebook/grog3d（圖轉 3D，4 日前更新、372 like）與 facebook/universal-brain-base（0.1B、44.5k 下載、475 like）。為何值得留意：3D 與小型世界模型進入開源主流。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **Lightricks/LTX-2.5 全榜最多 like**：圖轉影片模型 330 萬下載、15.8k like，19 日前更新。為何值得留意：影片生成仍屬關注度最高模態。來源：同上（類型：官方；查證：已抽原文）
+- **AI 倉庫一週星數總量**：12 月 9 至 16 日，681 個可量度 AI 倉庫合共 +199,779 星，中位數 +16；榜首 stablyai/orca +19,572、總 186.0k。為何值得留意：增幅高度集中於少數代理工具。來源：[來源：whatstrending.ai](https://whatstrending.ai/repos)（類型：社群；查證：已抽原文）
+- **DeepSeek 量化版本擴散**：unsloth 的 DeepSeek-V4.1-Flash-1214-GGUF（748B）551k 下載、315 like；無審查版本 4.03k 下載、468 like。為何值得留意：旗艦模型本地化需求仍強。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- NemesIIS 由單一受害個案轉為自動化蠕蟲；Huntress 統計 3,395 部伺服器、3,066 間機構，Etherscan 調查仍在進行。
-- 香港外洩通報數字更新：私隱專員公署由 339 宗（至 11 月 29 日）更新為 345 宗（至 11 月底）；AI 保安掃描申請由逾 600 宗增至逾 650 宗。
-- HKCERT 高風險公告未有新增（F5 多個漏洞仍在列）；新增一項中度風險 Xen 公告。
+- **eClass 確認未經授權資料存取**：eClass 12 月 15 日公布事件涉約 50 間學校，已直接聯絡各校，並暫定本星期五恢復服務；私隱專員公署回覆查詢指已收到外洩通報並展開調查，可能涉及姓名、出生日期、地址、電郵及電話號碼，受影響人數待確認。來源：[來源：am730.com.hk](https://www.am730.com.hk/article/1069202)（類型：媒體；查證：已抽原文）
+- **BitterSecurity/Decepticon 增星加快**：12 月 16 日快照總 16.0k 星，七日 +6,784，增幅榜第四。來源：[來源：whatstrending.ai](https://whatstrending.ai/repos)（類型：社群；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-16 05:30（HKT）</p>
+<p>資料截至 2026-12-17 05:30（HKT）</p>
 </div>

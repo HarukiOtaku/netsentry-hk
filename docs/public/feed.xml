@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:45:07 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-17（星期四）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-17</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-17</guid>
+      <pubDate>Wed, 16 Dec 2026 21:30:00 GMT</pubDate>
+      <description>Cisco ASA／FTD VPN 漏洞 CVSS 10.0 已遭利用，限期 12 月 19 日 / FortiWeb 9.8 分驗證繞過遭利用建立後門管理員 / Google 推 Gemini Titanium 網絡防禦模型，限審核夥伴</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-16（星期三）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-16</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-17</guid>
       <pubDate>Mon, 16 Nov 2026 21:30:00 GMT</pubDate>
       <description>Uber 14.9 萬司機車牌資料經 Fireworks 外洩。 / 台積電 4.6 萬員工紀錄疑經雲端商流出。 / OpenAI 開放 CSAM 分類器，四機構入駐評估。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-16（星期一）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-16</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-16</guid>
-      <pubDate>Sun, 15 Nov 2026 21:30:00 GMT</pubDate>
-      <description>都大 5,000 人資料外洩，暗網疑售 GPA。 / 銳眼今日啟用人面識別，涉逾萬支鏡頭。 / Check Point 漏洞列入 KEV，今日屆滿。</description>
     </item>
   </channel>
 </rss>
