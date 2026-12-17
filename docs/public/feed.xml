@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:45:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-18（星期五）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-18</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-18</guid>
+      <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
+      <description>Barracuda ESG 未登入即可 root，已入 KEV，限期 12 月 20 日 / NemesIIS 蠕蟲自動掃 IIS，Trend Micro 夥伴入口密碼外洩 / Mistral 推 Nano 與 Flash 5 開放權重模型，稱與 DeepSeek 新模同級</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-17（星期四）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-17</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-18</guid>
       <pubDate>Tue, 17 Nov 2026 21:30:00 GMT</pubDate>
       <description>GPT-6.2 Astra／Sol 上線，Astra 每百萬輸入 token 8 美元。 / Optimizely 被入侵，178 個機構網站曾供應惡意 JavaScript。 / 東瀛遊、屈臣氏、都會大學同涉第三方系統事故。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-17（星期二）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-17</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-17</guid>
-      <pubDate>Mon, 16 Nov 2026 21:30:00 GMT</pubDate>
-      <description>Uber 14.9 萬司機車牌資料經 Fireworks 外洩。 / 台積電 4.6 萬員工紀錄疑經雲端商流出。 / OpenAI 開放 CSAM 分類器，四機構入駐評估。</description>
     </item>
   </channel>
 </rss>
