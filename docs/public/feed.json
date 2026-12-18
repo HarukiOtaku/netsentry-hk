@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-19",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-19",
+      "title": "每日科技與資安摘要 — 2026-12-19（星期六）",
+      "date_published": "2026-12-19T05:30:00+08:00",
+      "summary": "LiteLLM 代理五個漏洞，任何有效金鑰可接管管理員並偷取模型供應商金鑰 / Gemini Helium 與 GPT-Live-1.2 同日登場，主打速度與全雙工實時視頻 / 醫衞局研究基金系統遭入侵，約 5,000 帳戶受影響，千項紀錄含銀行帳號"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-18",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-18",
       "title": "每日科技與資安摘要 — 2026-12-18（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-19（星期四）",
       "date_published": "2026-11-19T05:30:00+08:00",
       "summary": "CISA 新增四個 KEV，Axis 與 Synology DSM 同列。 / Agent Framework 1.26.1／1.26.2 被植入竊憑證程式。 / Oracle 修補約 640 個漏洞，逾 300 個可未認證遠端利用。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-18",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-18",
-      "title": "每日科技與資安摘要 — 2026-11-18（星期三）",
-      "date_published": "2026-11-18T05:30:00+08:00",
-      "summary": "GPT-6.2 Astra／Sol 上線，Astra 每百萬輸入 token 8 美元。 / Optimizely 被入侵，178 個機構網站曾供應惡意 JavaScript。 / 東瀛遊、屈臣氏、都會大學同涉第三方系統事故。"
     }
   ]
 }

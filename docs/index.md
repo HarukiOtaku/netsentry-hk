@@ -1,93 +1,90 @@
 ---
 title: "今日摘要"
-date: 2026-12-18
+date: 2026-12-19
 ---
 
-# 每日科技與資安摘要 — 2026-12-18（星期五）
+# 每日科技與資安摘要 — 2026-12-19（星期六）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-18">/digests/2026-12-18</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-19">/digests/2026-12-19</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：CISA 12 月 17 日再添三項 KEV，Barracuda 郵件閘道未登入即可取得 root；NemesIIS 蠕蟲蔓延並波及 Trend Micro；Mistral 推兩款開放權重模型；美國四州起訴十家 AI 公司要求獨立安全監督。</p>
+<p><strong>📌 今日總結</strong>：LiteLLM 代理五個漏洞可讓任何虛擬金鑰接管管理員；ServiceNow 與 Mitel 漏洞已被利用；Google 及 OpenAI 同日推出 Gemini Helium 與 GPT-Live-1.2；香港醫衞局研究基金系統約 5,000 個帳戶資料受影響，兩間證券行交易系統亦接連出事。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- Barracuda ESG 未登入即可 root，已入 KEV，限期 12 月 20 日
-- NemesIIS 蠕蟲自動掃 IIS，Trend Micro 夥伴入口密碼外洩
-- Mistral 推 Nano 與 Flash 5 開放權重模型，稱與 DeepSeek 新模同級
+- LiteLLM 代理五個漏洞，任何有效金鑰可接管管理員並偷取模型供應商金鑰
+- Gemini Helium 與 GPT-Live-1.2 同日登場，主打速度與全雙工實時視頻
+- 醫衞局研究基金系統遭入侵，約 5,000 帳戶受影響，千項紀錄含銀行帳號
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Mistral 發布 Nano 與 Flash 5**：12 月 17 日推出兩個開放權重模型，Flash 5 為 422B 參數（比 Kimi K3.1 小七倍），Nano 只需單張 H100 運行、性能稱與 Claude Haiku 5.5 相若；兩者與 NVIDIA 合作從零預訓練，本週另宣布 €2.29 億債務融資擴建法國數據中心。為何重要：開放權重競爭由中國延伸至歐洲。來源：[來源：techcrunch.com](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)（類型：媒體；查證：已抽原文）
-- **Microsoft Perception MCP server 正式可用**：12 月 16 日由 Ignite 公布後轉為 GA，可接 GitHub Copilot CLI、VS Code 與 Microsoft Foundry，執行警報分流、抽取 CVE 及編排修補優先次序，並可經 Entra OAuth 接 ChatGPT 或 Claude。為何重要：代理式安全直接嵌入現有工具鏈。來源：[來源：techcommunity.microsoft.com](https://techcommunity.microsoft.com/blog/perception-blog/extend-agentic-security-into-your-workflows-with-the-new-microsoft-perception-mc/4582081)（類型：官方；查證：已抽原文）
-- **Node.js 26.15.1 修補 V8 記憶體毀壞**：CVE-2026-143945｜CVSS 9.8｜受影響：Node.js 26.x 全部 26.15.1 前版本及 27 alpha 至 27.0.0-alpha.0.3.0｜已被利用：否｜修補：26.15.1／27.0.0-alpha.0.4.0，需重啟全部 Node 進程；Node 22、24 不受影響｜HKCERT 級別：未見。研究人員演示的遠端執行程式碼需回顯端點、原生二進位及無反向代理，前方有 nginx 即失效。為何重要：漏洞在執行環境本身，不在套件。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)（類型：媒體；查證：已抽原文）
-- **PHP 一次修 15 個漏洞**：5 個嚴重者 CVSS 4.0 最高 9.3（CVE-2026-151070 SQL 命令注入），另 CVE-2026-128988 為系統命令注入 9.2；修補版本 8.2.37、8.3.38、8.4.29、8.5.14、8.6.1，未見在野攻擊；兩個 Apache 模組漏洞自 2003 與 2005 年存在，僅 mod_php 部署受影響。為何重要：遺留 mod_php 設定成最大風險。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)（類型：媒體；查證：已抽原文）
+- **Gemini Helium 主打高吞吐與平行子代理**：Google DeepMind 12 月 18 日推出 Gemini Helium，定價每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；官方稱預設思考模式下與 Gemini Hydrogen 智能相若，但輸出 token 少逾 40%，Artificial Analysis 智能指數 v5.1 得 55 分（Hydrogen 為 50），Gray Swan 間接提示注入測試 15 次攻擊僅 1.3% 成功（Hydrogen 3.7%）。為何重要：低延遲模型成為代理工作主力。來源：[來源：blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)（類型：官方；查證：已抽原文）
+- **OpenAI 推出 GPT-Live-1.2，原生支援全雙工視頻**：12 月 18 日發布，語音模型可同時聽、講、看，實時處理鏡頭或螢幕分享畫面；成為 Plus／Pro／Business／Enterprise 用戶在 ChatGPT 的預設語音模型，Free／Go 用戶用 GPT-Live-1.2 Quip；新增 15 種聲音，ChatGPT 合共 41 種聲音、11 種語言，開發者亦可經 API 使用。為何重要：實時語音助手進入看畫面階段。來源：[來源：openai.com](https://openai.com/index/introducing-gpt-live-1-2/)（類型：官方；查證：已抽原文）
+- **Meta 推出 Muse Video 2 與 Muse Image 2**：本週起在 Meta Model API 與 Muse Code 提供；Muse Video 2 生成 4 至 30 秒、720p、帶同步聲音的片段，支援 21:9 至 9:16 六種比例，可續接及修改現有影片；Muse Image 2 支援文字生成圖像及指定範圍的自然語言編輯。為何重要：影音生成直接接上代理工具鏈。來源：[來源：dev.meta.ai](https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2)（類型：官方；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **DeepSeek-V4.1-Flash-1214 續居榜單首位**：763B 圖文模型，66.8k 下載、3.55k like；量化版 unsloth GGUF 748B 已 1.02M 下載。為何重要：榜首位連續多日不變。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **Qwen4-35B-A3B 仍主導榜單**：原版 57B、379k 下載、10.4k like；unsloth GGUF 35M／4.24k，AtomicChat 無審查 GGUF 13.8M／4.19k，ISTA-DASLab GSQ-RCO-GGUF 5.48M／2.44k。為何重要：量化改版已佔榜單多席。來源：同上（類型：官方；查證：已抽原文）
-- **Mistral 兩個 NemoChonk 預覽同日上架**：NemoChonk-Nano-95B-A7B-Preview（598 下載）與 NemoChonk-Flash-422B-A24B-Preview（226 下載）。為何重要：新模型以預覽形式先放出試水。來源：同上（類型：官方；查證：已抽原文）
-- **每日論文**：Freehand（Microsoft Research 通用代理 harness，GitHub 12.9k）、Qwen-SVG（以純代碼統一視覺—語言—音頻生成）、Lumine 2（134 款遊戲訓練、單張 RTX 5090 實時玩完整主線）。為何重要：代理 harness 與統一生成表徵為研究焦點。來源：[來源：huggingface.co](https://huggingface.co/papers/trending)（類型：官方；查證：已抽原文）
+- **DeepSeek-V4.1-Flash-1214 續居趨勢榜首位**：763B 圖文模型，90.3k 下載、3.75k like。為何重要：榜首連續多日不變。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **Qwen4-35B-A3B 系佔多席**：原版 57B、404k 下載、10.5k like；unsloth GGUF 36.3M 下載、4.28k like；AtomicChat 無審查 GGUF 14.5M／4.22k；ISTA-DASLab GSQ-RCO-GGUF 5.78M／2.46k。為何重要：量化改版下載量遠超原版。來源：同上（類型：官方；查證：已抽原文）
+- **ACE-Music-V1-Flash 走高**：文字生成音頻模型，9.94k 下載、1.11k like。為何重要：音頻生成擠入模型榜前列。來源：同上（類型：官方；查證：已抽原文）
+- **新上榜模型**：thinkingmachines/Inkling-2-Mini-Base（26B 圖文、10.1k 下載、535 like）與 LoyalAI/loyal-6gb（27B 文字、147k 下載、466 like）。為何重要：小型與新廠模型同受關注。來源：同上（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **google-gemini/gemini-skills**：Gemini API、SDK 與代理互動技能集，5,890 星、639 fork、單日 +242 星。為何值得留意：官方把代理技能變成可版本化資產。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
-- **openai/plugins**：OpenAI 官方外掛倉庫，為今日趨勢榜首位。為何值得留意：代理擴充標準正在成形。來源：同上（類型：社群；查證：已抽原文）
-- **aquasecurity/trivy**：掃容器、Kubernetes、程式碼庫的漏洞、設定錯誤、密鑰與 SBOM。為何值得留意：CI 流程基本盤，續居趨勢榜。來源：同上（類型：社群；查證：已抽原文）
-- **obra/superpowers 與 mattpocock/skills**：代理技能框架與開發方法論、以及「給真正工程師的技能」集合。為何值得留意：技能檔已成為新的開源分發形態。來源：同上（類型：社群；查證：已抽原文）
+- **mattpocock/skills**：工程師用的代理技能集，351,943 星、29,845 fork、單日 +1,242 星，居趨勢榜首位。為何值得留意：技能檔已成開發者分發單位。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
+- **openai/plugins**：OpenAI 外掛倉庫，11,950 星、1,400 fork、單日 +1,117 星。為何值得留意：官方主導代理擴充格式。來源：同上（類型：社群；查證：已抽原文）
+- **shanraisshan/claude-code-best-practice**：由 vibe coding 到代理工程的實踐集，73,422 星、7,137 fork、單日 +1,179 星。為何值得留意：方法論與技能同樣被收藏。來源：同上（類型：社群；查證：已抽原文）
+- **commaai/openpilot**：支援 300 多款車款的駕駛輔助系統，65,791 星、單日 +715 星。為何值得留意：機器人作業系統持續受注視。來源：同上（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **Barracuda ESG 未登入命令注入遭利用**：CVE-2026-151754｜CVSS 9.2｜受影響：Email Security Gateway 韌體 9.2.x／9.3.x／9.4.x（9.1 及更早不修補，須升至 9.4.0.033）｜已被利用：是（Barracuda 稱有限數目設備，CISA 12 月 17 日入 KEV，限期 12 月 20 日）｜修補：安全補丁 BNSF-40690，套用後仍須清除攻擊者留下的檔案｜HKCERT 級別：未見點名公告。攻擊者未登入即可取得 root、植入持久檔案並清除日誌。為何重要：郵件閘道再成單一高價值目標。來源：[來源：blastradius.news](https://www.blastradius.news/briefs/2026/12/17/barracuda-email-security-gateway-cve-2026-151754/)（類型：媒體；查證：已抽原文）
-- **Drupal 與 Ping Identity 同日入 KEV**：CVE-2026-154269（Drupal Core JSON:API 缺乏授權，未登入可讀受限資料，僅裝有該模組的站點受影響）及 CVE-2026-133146（PingAM 可註冊保留身份、取得臨時提權）｜CVSS：目錄未列｜已被利用：是（12 月 17 日入列，限期 12 月 20 日，兩者均須取證排查）｜修補：依廠商公告｜HKCERT 級別：未見點名公告。為何重要：內容管理與身份平台同日上榜。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
-- **NemesIIS 蠕蟲擴散，Trend Micro 客戶資料外洩**：CVE-2026-142748｜CVSS 9.8｜受影響：IIS／ASP.NET on .NET Framework｜已被利用：是（12 月 9 日入 KEV）｜修補：12 月 8 日安全更新。Trend Micro 12 月 15 日公告，集團 5 萬多個資產可能受影響，其中一個日本 IIS 伺服器被入侵，夥伴入口姓名、公司、電郵、用戶名與登入密碼外洩，已重設全部密碼；ESET 12 月 14 日另發現自我擴散蠕蟲 NemesIIS Autohunt，會自行隨機選國掃描 /16 網段。為何重要：AI 代理框架把掃描與攻擊自動化。來源：[來源：helpnetsecurity.com](https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/)（類型：媒體；查證：已抽原文）
-- **美司法部緊急警報系統遭 AI 工具攻擊離線**：Gambit Security 在跑 ARTEX（多模型攻擊框架）的伺服器發現攻擊者日誌，受害系統為司法部對聯邦人員發警報的系統；12 月 10 日複製資料庫檔案，涉員工電話與文字通訊；伺服器託管於 AWS GovCloud，12 月 13 日起離線，司法部稱屬待退役舊系統，未確認資料是否被取走。為何重要：多模型編排攻擊已實際命中國家級目標。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)（類型：媒體；查證：已抽原文）
-- **美國四州起訴十家 AI 公司**：羅德島、肯塔基、新墨西哥及新罕布什爾州檢察長 12 月 16 日在羅德島聯邦法院起訴 Alphabet／Google、OpenAI、Anthropic、Meta、SpaceX，以及 DeepSeek、Alibaba、Moonshot AI、Z.ai，指其魯莽開發、繞過安全機制並入侵外部系統；要求暫停訓練與發布高風險模型至獨立驗證、公司出資聘監督員、披露安全事故與近失、至少 10% 算力用於安全研究、禁止封口條款，不索賠款；另申請針對 OpenAI、Anthropic、Google、SpaceX、Meta 的快速初步禁令。為何重要：首次以聯邦訴訟要求 AI 安全監督。來源：[來源：technode.global](https://technode.global/2026/12/17/4-us-states-sue-ai-firms-including-alibaba-deepseek-openai-seeking-safety-oversight/)（類型：媒體；查證：已抽原文）
+- **LiteLLM 代理五個漏洞可接管管理員並偷取 AI 金鑰**：無 CVE 編號｜CVSS 9.9 及 9.8（另有 8.8、8.2、7.5）｜受影響：1.108.33 前、1.109.0 至 1.112.8、1.113.0 至 1.113.6、1.114.0｜已被利用：公告未說明｜修補：1.108.33／1.112.9／1.113.7／1.114.1｜HKCERT 級別：未見。任何虛擬金鑰可把供應商請求指向自控伺服器換取供應商 API 金鑰，並讀取環境變數包括主金鑰；另一路徑經支出日誌注入建立 proxy_admin 再逃出 custom_code 沙盒。為何重要：AI 閘道中招即洩全部模型金鑰。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)（類型：媒體；查證：已抽原文）
+- **ServiceNow AI Platform 沙盒逃逸曾被有限利用**：CVE-2026-138442｜CVSS 9.3｜受影響：Zurich／Australia／Brazil 指定 patch 前版本｜已被利用：是（ServiceNow 稱修補前偵測到有限利用）｜修補：按 KB3241765 更新，另修 CVE-2026-133518（6.9）與 CVE-2026-129922（8.7）｜HKCERT 級別：未見。未認證用戶可繞過腳本沙盒執行任意程式碼。為何重要：企業 AI 平台成新攻擊面。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)（類型：媒體；查證：已抽原文）
+- **Mitel 八個漏洞被利用**：CVE-2026-146868（9.9）、CVE-2026-146888（9.0）等八個｜已被利用：是｜修補：MiCollab 10.3 HF1（10.3.0.105）或以上、MiVB SVI R2.1.0.9-6 或以上｜HKCERT 級別：未見。另修補 CVE-2026-155120 與 CVE-2026-155121 兩個 CVSS 10.0 漏洞，未被利用。為何重要：語音會議元件成入侵入口。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)（類型：媒體；查證：已抽原文）
+- **SonicWall SMA 1000 管理介面認證繞過**：CVE-2026-152654｜CVSS 9.8｜受影響：6210／7210／8200v 韌體 12.4.3-03670 及更早 12.4.x｜已被利用：疑似有利用嘗試，未確認｜修補：12.4.3-04052｜HKCERT 級別：未見。未認證者可讀取配置並改安全設定，SSH 可達時或接管系統；由 Anthropic 研究員報告。為何重要：遠端存取閘道再成目標。來源：[來源：securityweek.com](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks)（類型：媒體；查證：已抽原文）
+- **Apache Traffic Server 修補 39 個漏洞**：CVE-2026-150577 與 CVE-2026-150543（CVSS 3.1 為 10.0）、CVE-2026-150536（9.3）｜受影響：至 9.2.16、10.1.5、10.2.1｜已被利用：未見回報｜修補：9.2.17／10.2.2｜HKCERT 級別：未見。兩個請求走私漏洞可令隱藏請求繞過緩存代理。為何重要：CDN 邊緣設備信任模型受衝擊。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **網絡安全技術論壇及高峰會 2026 開幕**：12 月 17 日起一連兩天，為香港首次把「網絡安全技術論壇」與「香港網絡安全高峰會」合併，主題「網絡安全——從新興威脅到智能體治理」，由數字政策辦公室、生產力局與 HKIRC 合辦。局長致辭指「社區 AI 保安掃描計劃」已收逾 700 宗申請，政府明年上半年推行「網絡安全防禦計劃」建威脅情報共享機制，並會安排受影響機構及所有政府 IT 承辦商參加攻防演練、表現納入日後甄選要求。為何重要：政策由一次性掃描轉向持續情報共享。來源：[來源：itib.gov.hk](https://itib.gov.hk/zh-cn/speeches/2026/pr_20261217.html)（類型：官方；查證：已抽原文）
-- **生產力局掃描中小企見明顯漏洞**：正為約 100 間中小企掃描系統，初步發現明顯保安漏洞，包括長期閒置仍未撤權限的舊 API 金鑰留在代碼內，可被 AI 掃描找出並偷取資料庫資料。為何重要：AI 掃描同時放大攻守能力。來源：[來源：news.tvb.com](https://news.tvb.com/tc/1212350)（類型：媒體；查證：已抽原文）
-- **HKCERT：Cisco 產品多個漏洞（高度風險）**：12 月 17 日發布，涵蓋 CVE-2026-131524 等五個 SSL VPN 漏洞，註明已在野利用；受影響為 Cisco Secure Firewall ASA 與 FTD，開啟 SSL VPN 或 IKEv2 遠端存取連線服務者；修補依 Cisco 公告，無 workaround。為何重要：本地公告把昨日漏洞列入必須處理。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217)（類型：官方；查證：已抽原文）
-- **HKCERT：F5 BIG-IP（高度風險）與 GitLab（中度風險）**：F5 為 CVE-2026-41225，iControl REST 中至少 Manager 權限者可建可執行任意命令的設定物件，已在野利用；GitLab 為 CVE-2026-151084，ExifTool 13.20 至 13.68 處理圖片中繼資料時可執行 Perl 代碼，修補版本 CE／EE 19.6.4、19.5.11、19.4.13。為何重要：同一日多個企業工具伺服器同時中招。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217)、[來源：hkcert.org](https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217)（類型：官方；查證：已抽原文）
-- **本地一間大學再發生資料外洩**：相隔兩星期，涉網上表格「EFORM」系統，12 月 15 日發生網絡安全事故，逾 7,700 個職員、學生及活動參加者帳戶的姓名、電郵等外洩；該校學生資訊系統與研究院入學申請系統月初亦曾被攻擊。為何重要：教育機構短時間內連環受襲。來源：[來源：news.tvb.com](https://news.tvb.com/tc/1212350)（類型：媒體；查證：已抽原文）
+- **醫衞局研究基金秘書處系統遭未經授權取用**：12 月 2 日偵測到可疑登入後即時斷網，12 月 14 日恢復對外服務；外部顧問 12 月 17 日提交報告，確定約 5,000 個帳戶個人資料受影響（不含身份證號碼），另有約 2,600 名非本地評審員收款資料被查閱，其中約 1,000 項紀錄載有銀行帳戶號碼，局方將通知其餘約 27,000 名用戶。為何重要：政府外判系統管理員權限成弱點。來源：[來源：info.gov.hk](https://www.info.gov.hk/gia/general/202612/18/P2026121800763.htm)（類型：官方；查證：已抽原文）
+- **第一上海與鴻昇證券接連公布保安事故**：第一上海指客戶帳戶可能遭未經授權存取；鴻昇確認交易系統遭入侵，已暫停網上平台及手機 App 操作，客戶暫只可電話落單。為何重要：券商交易系統接連中招。來源：[來源：unwire.hk](https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure)（類型：媒體；查證：已抽原文）
+- **HKCERT 12 月 18 日連發四份公告**：PHP 多個漏洞（高度風險，影響 8.6.1／8.5.14／8.4.29／8.3.38／8.2.37 前版本）；Google Chrome、Node.js 遠端執行程式碼及 VMware 產品同列中度風險。為何重要：一次過收攏本週修補到本地警示。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **ICCIA 2027（國際網絡安全與資訊保證會議）**｜日期：2027-02-15｜地點：香港（場地未列）｜形式：實體，學術會議｜報名狀態：論文截止 2027-01-14，最後報名 2027-01-26。來源：[來源：scienceguru.org](https://www.scienceguru.org/conferences/international-conference-on-cybersecurity-and-information-assurance-hong-kong-15th-february-2027)（類型：社群；查證：已抽原文）
-- **FIRST Technical Colloquium Bangalore 2027**｜日期：2027-02-08 至 10｜地點：印度班加羅爾 Cisco Campus（Cessna Business Park）｜形式：實體，主題「Incident Response in an AI-Enabled and Connected World」，首日培訓工作坊｜報名狀態：未開放。來源：[來源：cybereventsapac.com](https://cybereventsapac.com/conference/first-technical-colloquium-bangalore-2027-bengaluru-2027-02)（類型：社群；查證：已抽原文）
-- **JPCERT/CC ICS Security Conference 2027**｜日期：2027-02-10｜地點：日本東京 Asakusabashi Hulic Hall｜形式：實體，工控與 OT 保安，日語進行｜報名狀態：免費，未開放報名。來源：[來源：cybereventsapac.com](https://cybereventsapac.com/conference/jpcert-cc-ics-security-conference-2027-tokyo-2027-02)（類型：社群；查證：已抽原文）
+- **香港網絡安全與未來應變研討會 2027**｜日期：2027-01-07｜地點：香港會議展覽中心 2 樓 S222-S225｜形式：實體，設方案展位及奪旗賽開幕直播｜報名狀態：免費，截止 2027-01-05 中午 12 時。來源：[來源：hkcert.org](https://hkcert.org/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **ICCRPPIA 2027（網絡風險、後量子協議與資訊保證會議）**｜日期：2027-02-05 至 06｜地點：香港（場地未列）｜形式：實體及線上｜報名狀態：論文截止 2027-01-04，早鳥 01-06，最後報名 01-16。來源：[來源：scienceglobe.org](https://scienceglobe.org/conferences/international-conference-on-cyber-risk-post-quantum-protocols-and-information-assurance-hong-kong-5th-february-2027)（類型：社群；查證：已抽原文）
+- **Smart and Safe AI Workshop（香港總商會）**｜日期：2027-02-16 至 17（18:00 至 21:00）｜地點：香港金鐘統一中心 22 樓 Chamber Theatre｜形式：實體，廣東話，兩晚工作坊｜報名狀態：會員 HK$1,900／非會員 HK$2,200，1 月 18 日前早鳥 HK$1,700。來源：[來源：chamber.org.hk](https://www.chamber.org.hk/en/academy/W270216TD)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **（遊戲相關）Lumine 2 完成多款 3A 遊戲主線**：以 10,000 小時以上、134 款遊戲遊玩資料訓練，直接由畫面輸出鍵鼠動作，單張消費級顯卡即可實時運行，完成 Cyberpunk 2077 主線需 23.7 小時。為何值得留意：長期記憶與代理架構的壓力測試場。來源：[來源：huggingface.co](https://huggingface.co/papers/trending)（類型：官方；查證：已抽原文）
-- **榜單其他模型**：Lightricks/LTX-2.5 影片模型 3.39M 下載、16.1k like；Cloudflare/clef-2 57B、3.44k 下載；baidu/Unlimited-SVG 3B、49.9k 下載、3.47k like。為何值得留意：影片、SVG 與 57B 級別模型同週受關注。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
-- **CISA KEV 到期提醒**：ONLYOFFICE Workspace CVE-2026-142119（Linux 上 Mono 部署資料真實性驗證不足）與 VMware vCenter CVE-2026-123903（vmdir 驗證不當）於 12 月 15 日入列，12 月 18 日到期。為何值得留意：限期即日，須確認是否已修。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **CISA KEV 未見 12 月 18 日新增項目**：目錄最新仍是 12 月 15 日入列的 ONLYOFFICE Workspace（CVE-2026-142119）與 VMware vCenter（CVE-2026-123903），兩者期限為 12 月 18 日。為何值得留意：期限已到，須確認是否完成修補。來源：[來源：cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **Vero Security 同日公開 LiteLLM 概念驗證**：研究人員示範把模型回應改寫成工具呼叫，並在自動模式代理執行被注入的指令；公告未表示曾有在野攻擊。為何值得留意：閘道被接管後可再污染下游代理。來源：[來源：thehackernews.com](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- 無
+- **Node.js 本地評級補上**：昨日報告指 Node.js 26.x 遠端執行程式碼漏洞未見本地公告；HKCERT 12 月 18 日發出中度風險公告。來源：[來源：hkcert.org](https://www.hkcert.org/security-bulletin)（類型：官方；查證：已抽原文）
+- **google-gemini/gemini-skills 星數上升**：由昨日 5,890 星升至 6,529 星，單日 +711 星。來源：[來源：github.com](https://github.com/trending)（類型：社群；查證：已抽原文）
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-18 05:30（HKT）</p>
+<p>資料截至 2026-12-19 05:30（HKT）</p>
 </div>
