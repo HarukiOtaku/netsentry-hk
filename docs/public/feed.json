@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-20",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-20",
+      "title": "每日科技與資安摘要 — 2026-12-20（星期日）",
+      "date_published": "2026-12-20T05:30:00+08:00",
+      "summary": "Orlen 遭勒索軟件攻擊，波蘭多國加油站與燃氣交易一度中斷 / Meta 開源 Muse Glimmer 1.5，30B 可於 32GB 記憶體跑 100 萬上下文 / 香港銀行公會、銀行同業結算 12 月 18 日同日暫停公眾網站"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-19",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-19",
       "title": "每日科技與資安摘要 — 2026-12-19（星期六）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-20（星期五）",
       "date_published": "2026-11-20T05:30:00+08:00",
       "summary": "Synology DSM 漏洞野外利用，HKCERT 評極高風險。 / 歐盟委員會系統被攻陷逾十日，疑涉 ARTEX 框架。 / Gemini 4 Neon 上線，輸入每百萬 token 3 美元。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-19",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-19",
-      "title": "每日科技與資安摘要 — 2026-11-19（星期四）",
-      "date_published": "2026-11-19T05:30:00+08:00",
-      "summary": "CISA 新增四個 KEV，Axis 與 Synology DSM 同列。 / Agent Framework 1.26.1／1.26.2 被植入竊憑證程式。 / Oracle 修補約 640 個漏洞，逾 300 個可未認證遠端利用。"
     }
   ]
 }
