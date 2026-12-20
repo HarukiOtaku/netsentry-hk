@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:45:05 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-21（星期一）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-21</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-21</guid>
+      <pubDate>Sun, 20 Dec 2026 21:30:00 GMT</pubDate>
+      <description>OpenAI 推 GPT-6.1 Terra，API 價錢較前代低一半 / NemesIIS 蠕蟲波及 1,400 間機構，升級勒索軟件 / 香港 12 月網安事故超越 11 月，累計 750 萬人次受影響</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-20（星期日）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-20</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-21</guid>
       <pubDate>Fri, 20 Nov 2026 21:30:00 GMT</pubDate>
       <description>vCenter 零日 CVE-2026-123890 列入 KEV，23 日到期。 / KVM 客機可讀 127GB 主機記憶體，修補已出。 / Windows 鎖機畫面繞過 FastUnlock 仍無修補。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-20（星期五）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-20</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-20</guid>
-      <pubDate>Thu, 19 Nov 2026 21:30:00 GMT</pubDate>
-      <description>Synology DSM 漏洞野外利用，HKCERT 評極高風險。 / 歐盟委員會系統被攻陷逾十日，疑涉 ARTEX 框架。 / Gemini 4 Neon 上線，輸入每百萬 token 3 美元。</description>
     </item>
   </channel>
 </rss>

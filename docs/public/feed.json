@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-21",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-21",
+      "title": "每日科技與資安摘要 — 2026-12-21（星期一）",
+      "date_published": "2026-12-21T05:30:00+08:00",
+      "summary": "OpenAI 推 GPT-6.1 Terra，API 價錢較前代低一半 / NemesIIS 蠕蟲波及 1,400 間機構，升級勒索軟件 / 香港 12 月網安事故超越 11 月，累計 750 萬人次受影響"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-20",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-20",
       "title": "每日科技與資安摘要 — 2026-12-20（星期日）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-21（星期六）",
       "date_published": "2026-11-21T05:30:00+08:00",
       "summary": "vCenter 零日 CVE-2026-123890 列入 KEV，23 日到期。 / KVM 客機可讀 127GB 主機記憶體，修補已出。 / Windows 鎖機畫面繞過 FastUnlock 仍無修補。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-20",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-20",
-      "title": "每日科技與資安摘要 — 2026-11-20（星期五）",
-      "date_published": "2026-11-20T05:30:00+08:00",
-      "summary": "Synology DSM 漏洞野外利用，HKCERT 評極高風險。 / 歐盟委員會系統被攻陷逾十日，疑涉 ARTEX 框架。 / Gemini 4 Neon 上線，輸入每百萬 token 3 美元。"
     }
   ]
 }
