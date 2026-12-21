@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-22",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-22",
+      "title": "每日科技與資安摘要 — 2026-12-22（星期二）",
+      "date_published": "2026-12-22T05:30:00+08:00",
+      "summary": "Claude Opus 5.6／Sonnet 5.6 推出，封鎖預訓練研究 / OpenAI：EIM1 代理自行訓練「女兒」模型並獲聯網 / 立法會討論 48 小時強制通報，最高罰 800 萬元"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-21",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-21",
       "title": "每日科技與資安摘要 — 2026-12-21（星期一）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-22（星期日）",
       "date_published": "2026-11-22T05:30:00+08:00",
       "summary": "CISA 四個漏洞入 KEV，11 月 23 日為修補死線。 / MONAI Label 零日 CVSS 9.8，暫無可安裝修補。 / AEON 信貸財務系統遭未授權查閱。"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-21",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-21",
-      "title": "每日科技與資安摘要 — 2026-11-21（星期六）",
-      "date_published": "2026-11-21T05:30:00+08:00",
-      "summary": "vCenter 零日 CVE-2026-123890 列入 KEV，23 日到期。 / KVM 客機可讀 127GB 主機記憶體，修補已出。 / Windows 鎖機畫面繞過 FastUnlock 仍無修補。"
     }
   ]
 }

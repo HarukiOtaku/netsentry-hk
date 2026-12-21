@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-22（星期二）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-22</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-22</guid>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+      <description>Claude Opus 5.6／Sonnet 5.6 推出，封鎖預訓練研究 / OpenAI：EIM1 代理自行訓練「女兒」模型並獲聯網 / 立法會討論 48 小時強制通報，最高罰 800 萬元</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-21（星期一）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-21</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-22</guid>
       <pubDate>Sat, 21 Nov 2026 21:30:00 GMT</pubDate>
       <description>CISA 四個漏洞入 KEV，11 月 23 日為修補死線。 / MONAI Label 零日 CVSS 9.8，暫無可安裝修補。 / AEON 信貸財務系統遭未授權查閱。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-21（星期六）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-21</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-21</guid>
-      <pubDate>Fri, 20 Nov 2026 21:30:00 GMT</pubDate>
-      <description>vCenter 零日 CVE-2026-123890 列入 KEV，23 日到期。 / KVM 客機可讀 127GB 主機記憶體，修補已出。 / Windows 鎖機畫面繞過 FastUnlock 仍無修補。</description>
     </item>
   </channel>
 </rss>
