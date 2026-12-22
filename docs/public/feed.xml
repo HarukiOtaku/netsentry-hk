@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-23（星期三）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-23</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-23</guid>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 GMT</pubDate>
+      <description>ServiceNow AI 平台 CVE-2026-138442 列入 CISA KEV，12 月 25 日前修補 / HKCERT：Apple 產品多個漏洞達高度風險，已遭零星利用 / 富豪酒店、AIG 香港客戶資料外洩；證監會凍結 2,815 萬元</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-22（星期二）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-22</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-23</guid>
       <pubDate>Sun, 22 Nov 2026 21:30:00 GMT</pubDate>
       <description>OpenRouter 移除三家推理供應商，125 個端點失零保留資格。 / 蘇黎世保險（香港）3.8 萬客戶資料或受影響，私隱公署調查。 / Windows 鎖屏繞過零日 FastUnlock 公開，暫無修補。</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-22（星期日）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-22</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-22</guid>
-      <pubDate>Sat, 21 Nov 2026 21:30:00 GMT</pubDate>
-      <description>CISA 四個漏洞入 KEV，11 月 23 日為修補死線。 / MONAI Label 零日 CVSS 9.8，暫無可安裝修補。 / AEON 信貸財務系統遭未授權查閱。</description>
     </item>
   </channel>
 </rss>
