@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:45:06 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-24（星期四）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-24</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-24</guid>
+      <pubDate>Wed, 23 Dec 2026 21:30:00 GMT</pubDate>
+      <description>CISA 新增 4 個已被利用漏洞：Movable Type、Quantum CatDV，限期 12 月 26 日 / 勞力士香港 Azure 雲端遭入侵，或涉 15.7 萬人身份證、財務資料 / Anthropic 更新 Claude 憲章，加入自主與多代理協作規範</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-23（星期三）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-23</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-25</guid>
       <pubDate>Tue, 24 Nov 2026 21:30:00 GMT</pubDate>
       <description>港怡醫院 App 病人資料外洩，醫健通接達暫停 / CISA 新增兩個 KEV：MONAI Label、MailAssure / Anthropic 推 Claude Ship，代理可批例行 PR</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-23（星期一）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-23</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-23</guid>
-      <pubDate>Sun, 22 Nov 2026 21:30:00 GMT</pubDate>
-      <description>OpenRouter 移除三家推理供應商，125 個端點失零保留資格。 / 蘇黎世保險（香港）3.8 萬客戶資料或受影響，私隱公署調查。 / Windows 鎖屏繞過零日 FastUnlock 公開，暫無修補。</description>
     </item>
   </channel>
 </rss>

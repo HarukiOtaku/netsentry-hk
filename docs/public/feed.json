@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-24",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-24",
+      "title": "每日科技與資安摘要 — 2026-12-24（星期四）",
+      "date_published": "2026-12-24T05:30:00+08:00",
+      "summary": "CISA 新增 4 個已被利用漏洞：Movable Type、Quantum CatDV，限期 12 月 26 日 / 勞力士香港 Azure 雲端遭入侵，或涉 15.7 萬人身份證、財務資料 / Anthropic 更新 Claude 憲章，加入自主與多代理協作規範"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-23",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-23",
       "title": "每日科技與資安摘要 — 2026-12-23（星期三）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-25（星期三）",
       "date_published": "2026-11-25T05:30:00+08:00",
       "summary": "港怡醫院 App 病人資料外洩，醫健通接達暫停 / CISA 新增兩個 KEV：MONAI Label、MailAssure / Anthropic 推 Claude Ship，代理可批例行 PR"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-23",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-23",
-      "title": "每日科技與資安摘要 — 2026-11-23（星期一）",
-      "date_published": "2026-11-23T05:30:00+08:00",
-      "summary": "OpenRouter 移除三家推理供應商，125 個端點失零保留資格。 / 蘇黎世保險（香港）3.8 萬客戶資料或受影響，私隱公署調查。 / Windows 鎖屏繞過零日 FastUnlock 公開，暫無修補。"
     }
   ]
 }
