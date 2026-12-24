@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-25",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-25",
+      "title": "每日科技與資安摘要 — 2026-12-25（星期五）",
+      "date_published": "2026-12-25T05:30:00+08:00",
+      "summary": "新加坡 NHG Health 110 萬人資料遭存取，涉身份證號碼 / 日本 KFC 第三方分析平台外洩，最多涉 1,745 萬人 / Anthropic：OSS Scanner 兩個月促成 21,337 項開源修補"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-24",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-24",
       "title": "每日科技與資安摘要 — 2026-12-24（星期四）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-26（星期四）",
       "date_published": "2026-11-26T05:30:00+08:00",
       "summary": "CISA 一次新增 10 個 KEV，Mitel MiCollab 佔 5 個 / OneDegree 約 11 萬客戶資料外洩，私隱公署調查 / Anthropic MCP 加入技能、背景任務與檔案上傳"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-25",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-25",
-      "title": "每日科技與資安摘要 — 2026-11-25（星期三）",
-      "date_published": "2026-11-25T05:30:00+08:00",
-      "summary": "港怡醫院 App 病人資料外洩，醫健通接達暫停 / CISA 新增兩個 KEV：MONAI Label、MailAssure / Anthropic 推 Claude Ship，代理可批例行 PR"
     }
   ]
 }
