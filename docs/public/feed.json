@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-26",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-26",
+      "title": "每日科技與資安摘要 — 2026-12-26（星期六）",
+      "date_published": "2026-12-26T05:30:00+08:00",
+      "summary": "Anacron 後門 CVSS 7.0，影響 Debian 開發分支、Ubuntu 26.10、Kali / Ivanti 雲端 ITSM 全面停機，涉 AI 代理框架自動化攻擊 / PyMilvus 3.0.6 遭劫持，專偷 Claude Code 等 AI 工具憑證"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-25",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-25",
       "title": "每日科技與資安摘要 — 2026-12-25（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-27（星期五）",
       "date_published": "2026-11-27T05:30:00+08:00",
       "summary": "城市售票網遭入侵，涉約 130 萬用戶資料 / Drupal 新漏洞 CVE-2026-136716 已在野利用 / Anthropic Messages API 轉 Rust，CPU 減七成"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-26",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-26",
-      "title": "每日科技與資安摘要 — 2026-11-26（星期四）",
-      "date_published": "2026-11-26T05:30:00+08:00",
-      "summary": "CISA 一次新增 10 個 KEV，Mitel MiCollab 佔 5 個 / OneDegree 約 11 萬客戶資料外洩，私隱公署調查 / Anthropic MCP 加入技能、背景任務與檔案上傳"
     }
   ]
 }
