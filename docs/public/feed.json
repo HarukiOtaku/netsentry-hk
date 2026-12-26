@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-27",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-27",
+      "title": "每日科技與資安摘要 — 2026-12-27（星期日）",
+      "date_published": "2026-12-27T05:30:00+08:00",
+      "summary": "Orlando Health 遭 AI 工具 ARTEX 攻擊，12 月 26 日宣布受控 / Coinbase 確認聖誕日漏洞，鏈上流出逾 8,600 萬美元 / Kali Linux 2026.4 推出 5 個新工具與 GNOME 51"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-26",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-26",
       "title": "每日科技與資安摘要 — 2026-12-26（星期六）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-28（星期六）",
       "date_published": "2026-11-28T05:30:00+08:00",
       "summary": "康文署 SmartPLAY 洩約 9 萬舊帳戶資料 / 八達通 7,500 客戶姓名相片受影響 / CISA 將 GeoServer 兩漏洞列入 KEV"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-27",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-27",
-      "title": "每日科技與資安摘要 — 2026-11-27（星期五）",
-      "date_published": "2026-11-27T05:30:00+08:00",
-      "summary": "城市售票網遭入侵，涉約 130 萬用戶資料 / Drupal 新漏洞 CVE-2026-136716 已在野利用 / Anthropic Messages API 轉 Rust，CPU 減七成"
     }
   ]
 }
