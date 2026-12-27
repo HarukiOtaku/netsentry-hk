@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-28",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-28",
+      "title": "每日科技與資安摘要 — 2026-12-28（星期一）",
+      "date_published": "2026-12-28T05:30:00+08:00",
+      "summary": "PaperCut 今晚 23:00 UTC 推 26.0.8／25.0.15 修補 / Google DeepMind 為 Gemini 加密碼分析防護 / 中國逾 50 家第三方支付機構結算帳戶遭 AI 攻擊"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-27",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-27",
       "title": "每日科技與資安摘要 — 2026-12-27（星期日）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-29（星期日）",
       "date_published": "2026-11-29T05:30:00+08:00",
       "summary": "建造業議會 App 或洩 50 萬工人資料 / 數字辦向各決策局發緊急保安警示 / College Board 確認遭 AI 工具入侵"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-28",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-28",
-      "title": "每日科技與資安摘要 — 2026-11-28（星期六）",
-      "date_published": "2026-11-28T05:30:00+08:00",
-      "summary": "康文署 SmartPLAY 洩約 9 萬舊帳戶資料 / 八達通 7,500 客戶姓名相片受影響 / CISA 將 GeoServer 兩漏洞列入 KEV"
     }
   ]
 }

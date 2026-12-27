@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:45:29 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-28（星期一）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-28</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-28</guid>
+      <pubDate>Sun, 27 Dec 2026 21:30:00 GMT</pubDate>
+      <description>PaperCut 今晚 23:00 UTC 推 26.0.8／25.0.15 修補 / Google DeepMind 為 Gemini 加密碼分析防護 / 中國逾 50 家第三方支付機構結算帳戶遭 AI 攻擊</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-27（星期日）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-27</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-29</guid>
       <pubDate>Sat, 28 Nov 2026 21:30:00 GMT</pubDate>
       <description>建造業議會 App 或洩 50 萬工人資料 / 數字辦向各決策局發緊急保安警示 / College Board 確認遭 AI 工具入侵</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-28（星期六）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-28</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-28</guid>
-      <pubDate>Fri, 27 Nov 2026 21:30:00 GMT</pubDate>
-      <description>康文署 SmartPLAY 洩約 9 萬舊帳戶資料 / 八達通 7,500 客戶姓名相片受影響 / CISA 將 GeoServer 兩漏洞列入 KEV</description>
     </item>
   </channel>
 </rss>
