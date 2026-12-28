@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-29",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-29",
+      "title": "每日科技與資安摘要 — 2026-12-29（星期二）",
+      "date_published": "2026-12-29T05:30:00+08:00",
+      "summary": "PaperCut 26.0.8／25.0.15 今早 07:00（HKT）推出 / Anthropic 急關 Claude Desktop「umber-finch」檢查模組 / 印尼人口登記系統遭勒索，多地服務暫停"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-28",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-28",
       "title": "每日科技與資安摘要 — 2026-12-28（星期一）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-11-30（星期一）",
       "date_published": "2026-11-30T05:30:00+08:00",
       "summary": "富衛香港 4,300 人外洩，涉代理身份證號碼 / 保誠客戶平台遭未授權查閱，已通報 / KARTE 事故擴至 New Balance 日本"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-11-29",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-11-29",
-      "title": "每日科技與資安摘要 — 2026-11-29（星期日）",
-      "date_published": "2026-11-29T05:30:00+08:00",
-      "summary": "建造業議會 App 或洩 50 萬工人資料 / 數字辦向各決策局發緊急保安警示 / College Board 確認遭 AI 工具入侵"
     }
   ]
 }
