@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:45:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:45:29 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2026-12-30（星期三）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2026-12-30</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 21:30:00 GMT</pubDate>
+      <description>PaperCut 26.0.8／25.0.15 推出，修 7 個 CVE（兩個 9.2 分） / Citrix 雲端管理服務遭入侵，客戶憑證與金鑰外洩 / 明德醫院病人身份證號碼遭存取，衞生署限 4 週交報告</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2026-12-29（星期二）</title>
       <link>https://netsentry-hk.vercel.app/digests/2026-12-29</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-01</guid>
       <pubDate>Mon, 30 Nov 2026 21:30:00 GMT</pubDate>
       <description>卓健醫療 30 萬人資料疑外洩，醫健通連接暫停 / 港府 18 項措施，12 月起 AI 保安掃描 / CISA 新增 Rejetto HFS、TYPO3 已利用漏洞</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-11-30（星期一）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-11-30</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-11-30</guid>
-      <pubDate>Sun, 29 Nov 2026 21:30:00 GMT</pubDate>
-      <description>富衛香港 4,300 人外洩，涉代理身份證號碼 / 保誠客戶平台遭未授權查閱，已通報 / KARTE 事故擴至 New Balance 日本</description>
     </item>
   </channel>
 </rss>
