@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2026-12-31",
+      "url": "https://netsentry-hk.vercel.app/digests/2026-12-31",
+      "title": "每日科技與資安摘要 — 2026-12-31（星期四）",
+      "date_published": "2026-12-31T05:30:00+08:00",
+      "summary": "CISA 新增 8 個 KEV：Trellix HX、PaperCut、vCenter 均已被利用 / UI-TARS 滿分漏洞修補只在原始碼，npm 套件仍無修正 / Ansible Galaxy 遭零日入侵離線，供應鏈投毒風險未除"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-30",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-30",
       "title": "每日科技與資安摘要 — 2026-12-30（星期三）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-12-02（星期三）",
       "date_published": "2026-12-02T05:30:00+08:00",
       "summary": "樹仁大學兩系統遭入侵，717 人資料外洩 / 港安醫院司徒拔道 1,244 人資料存披露風險 / DeepMind 開源 CellGemma，單 GPU 可跑篩選"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-12-01",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-12-01",
-      "title": "每日科技與資安摘要 — 2026-12-01（星期二）",
-      "date_published": "2026-12-01T05:30:00+08:00",
-      "summary": "卓健醫療 30 萬人資料疑外洩，醫健通連接暫停 / 港府 18 項措施，12 月起 AI 保安掃描 / CISA 新增 Rejetto HFS、TYPO3 已利用漏洞"
     }
   ]
 }
