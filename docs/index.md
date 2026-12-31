@@ -1,108 +1,100 @@
 ---
 title: "今日摘要"
-date: 2026-12-31
+date: 2027-01-01
 ---
 
-# 每日科技與資安摘要 — 2026-12-31（星期四）
+# 每日科技與資安摘要 — 2027-01-01（星期五）
 
-<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2026-12-31">/digests/2026-12-31</a> · <a href="/digests/">全部存檔</a></p>
+<p class="ns-lead">今日重點 · 永久連結 <a href="/digests/2027-01-01">/digests/2027-01-01</a> · <a href="/digests/">全部存檔</a></p>
 
 <div class="ns-summary">
-<p><strong>📌 今日總結</strong>：CISA 將 PaperCut、Trellix、vCenter 八個漏洞列入 KEV；UI-TARS 滿分漏洞修補未上 npm；Ansible Galaxy 遭零日入侵；Google Gemini 4 程式碼被複製；金管局指港銀接十多宗事故通報。</p>
+<p><strong>📌 今日總結</strong>：美五部門點名 P-256、Ed25519 等算法須加速遷向後量子密碼；維珍尼亞州因聖誕網絡攻擊宣布緊急狀態；香港警察招募 App 540 個帳戶遭未授權登入；Thrustmaster 疑遭勒索 200 萬美元。</p>
 </div>
 
 ::: section tldr 今日速覽
 ## 今日速覽
 
-- CISA 新增 8 個 KEV：Trellix HX、PaperCut、vCenter 均已被利用
-- UI-TARS 滿分漏洞修補只在原始碼，npm 套件仍無修正
-- Ansible Galaxy 遭零日入侵離線，供應鏈投毒風險未除
+- 美五部門要 P-256、Ed25519 即時棄用，加速轉 PQC
+- 維珍尼亞州網絡緊急狀態，SNAP 卡資料被存取
+- 港警招募 App 540 帳戶遭未授權登入，已停運
 :::
 
 ::: section products 產品與發布會
 ## 產品與發布會
 
-- **Ubiquiti 修補 UniFi OS 十個漏洞，最嚴重 9.6 分**：Security Advisory Bulletin 075（12 月 30 日）列十個漏洞，CVE-2026-162355（外部控制檔名或路徑）與 CVE-2026-162356 同為 9.6 分，CVE-2026-162357（工作階段隔離、可繞過認證）9.0 分，其餘包括 7.8、7.1、6.5、5.4 分；受影響包括 Cloud Key、NVR、NAS、Dream Machine／Router／Wall、Cloud Gateway、Enterprise Firewall 的 6.1.12 或更早版本，以及 Express 7 5.2.17 或更早、UniFi OS Server 6.0.24 或更早；修補版本為 6.1.13、5.2.18、6.0.27，官方未提供替代緩解措施。CVE-ID：CVE-2026-162355、CVE-2026-162356、CVE-2026-162357｜CVSS：9.6（CVSS 3.1）｜受影響版本：見上｜已被利用(KEV)：未見列入｜修補版本：6.1.13／5.2.18／6.0.27｜HKCERT 級別：未見公告。為何重要：企業網絡核心設備，應即升級。來源：[來源：community.ui.com](https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6)（類型：官方；查證：已抽原文）
+- **美五部門聯合點名 P-256、Ed25519 等算法優先遷往後量子密碼**：ODNI、ONCD、NSA、CISA 與 NIST 12 月 30 日發後續聯合聲明，指前沿 SI 實驗室的數學發現對部分傳統公鑰密碼構成風險，要求加速遷移，最脆弱者為 DSA、已棄用 Diffie-Hellman 群組（如 IKE 22、23、24）與配對密碼學；NIST 同日公布新過渡表：小於 384 位橢圓曲線（含 P-256、Ed25519）即時棄用、2027 年 12 月 31 日後禁用（簽章驗證等例外），2028 年底後 RSA 等棄用，2032 年底後一般禁用；目標為 ML-KEM（FIPS 203）、ML-DSA（FIPS 204）、SLH-DSA（FIPS 205）。為何重要：加密算法退場時間表正式提前。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography)（類型：官方；查證：已抽原文；多來源）
 
-- **Trellix HX Console 三個漏洞列入 KEV**：CISA 12 月 30 日以確有活躍利用為由，將 CVE-2026-13403（伺服器端請求偽造）、CVE-2026-107101（假冒身分的認證繞過）及 CVE-2026-107105（經替代路徑的認證繞過）加入 KEV。CVE-ID：CVE-2026-13403、CVE-2026-107101、CVE-2026-107105｜CVSS：公告未列｜受影響版本：公告未列｜已被利用(KEV)：是（12 月 30 日）｜修補版本：依 Trellix 公告｜HKCERT 級別：未見公告。為何重要：端點調查平台本身被當攻擊入口。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **CISA 新增四項 KEV：GLPI、CAREL boss、Nu.Validator 均已被利用**：12 月 29 日入列 CVE-2020-15175（Teclib GLPI 檔案／目錄可被外部存取）、CVE-2026-52728（pluginsGLPI GenericObject 程式碼生成控制不當）、CVE-2026-149358（CAREL boss Supervisors 弱認證）、CVE-2026-161211（Validator Nu.Validator 程式碼生成控制不當），CISA 稱基於確有活躍利用。CVE-ID：見上｜CVSS：公告未列｜受影響版本：公告未列｜已被利用(KEV)：是｜修補版本：依各廠商公告｜HKCERT 級別：未見公告。為何重要：GLPI 與 Nu.Validator 廣泛用於企業與開發流程。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
 
-- **VMware vCenter 指令注入漏洞列入 KEV**：同日入列的 CVE-2026-149566 屬 OS 指令注入，另四項 PaperCut NG/MF 漏洞同批加入（見「昨日跟進」）。CVE-ID：CVE-2026-149566｜CVSS：公告未列｜受影響版本：公告未列｜已被利用(KEV)：是（12 月 30 日）｜修補版本：依 Broadcom 公告｜HKCERT 級別：未見公告。為何重要：虛擬化控制層歷來是勒索軟件頭號目標。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+- **Ledger Atom 實機上手：899 美元硬件簽署器以獨立安全晶片核批 AI 代理交易**：報道指 Atom 定價 899 美元（約 HK$7,050），預計 2027 年夏季出貨；機內可跑 Android 應用，批核時由獨立安全晶片上的 Ledger OS 接管觸控螢幕供核對簽署；Agent Intent 測試版會執行真實交易，官方建議先以小額資金試行，撤銷授權須先在 Ledger Wallet 取消該代理的帳戶存取權。為何重要：AI 代理付款要有可核對的實體批核點。來源：[來源：unwire.hk](https://unwire.hk/2026/12/31/ledger-atom-ai-agent-payment-approval/tech-secure)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section ai AI 模型與開源趨勢
 ## AI 模型與開源趨勢
 
-- **FermionResearch/Neutrino-2**：26.4B 推理模型，以迴圈架構壓縮 10.87 倍至 4.80 GB，九項基準保留 98.8% 準確度（86.97% 對 88.01%），在 16 GB MacBook Air 上達 102.1 tok/s；月下載 19,361、1,106 讚，授權 Fermion Community License 1.1（研究、教育、個人及營收與融資各低於 100 萬美元機構免費）。為何重要：本地推理門檻再降。來源：[來源：huggingface.co](https://huggingface.co/FermionResearch/Neutrino-2)（類型：官方；查證：已抽原文）
+- **openbmb/MiniCPM-o-5_5**：36B 參數 any-to-any 多模態模型，熱門清單顯示 702 次下載、763 讚，近日剛更新。為何重要：36B 級全模態模型持續上榜。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
 
-- **meta-models/Muse-Glimmer-1.5-30B**：約 29.6B 稠密模型加約 1.8B 視覺編碼器，支援 1M+ token 上下文及圖像／影片輸入，Apache 2.0，月下載 99,263、2,450 讚，作者列 Meta Superintelligence Labs。為何重要：Meta 以 Apache 2.0 放出 30B 多模態權重。來源：[來源：huggingface.co](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)（類型：官方；查證：已抽原文）
-
-- **TelegramMessenger/TinyASR**：INT4 量化語音辨識庫，涵蓋 75 種語言，每模型約 30–38 MiB，手機及 WebAssembly 可跑，GPL-3.0，293 讚，下載量未追蹤。為何重要：離線語音辨識壓到 40MB 以內。來源：[來源：huggingface.co](https://huggingface.co/TelegramMessenger/TinyASR)（類型：官方；查證：已抽原文）
-
-- **mistralai/NemoChonk-Nano-95B-A7B-Preview**：名稱示 95B 總參數、7B 激活的稀疏 MoE 多模態模型，月下載 60.4k、3.24k 讚，清單未列授權。為何重要：中型稀疏 MoE 續成部署主流。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
+- **Qwen/Qwen4-35B-A3B**：57B 圖像文字轉文字模型，清單顯示約 62 萬次下載、1.25 萬讚。為何重要：大型開源多模態模型需求居高不下。來源：[來源：huggingface.co](https://huggingface.co/models?sort=trending)（類型：官方；查證：已抽原文）
 :::
 
 ::: section github GitHub 值得關注
 ## GitHub 值得關注
 
-- **BitterSecurity/Decepticon**：自主紅隊入侵測試 AI agent（Python），在終端操作。為何值得留意：自主攻擊工具公開化，防守方要知對手能力。來源：[來源：github.com](https://github.com/trending?since=daily)（類型：社群；查證：已抽原文）
+- **KeygraphHQ/shannon**：網頁應用與 API 的 AI 滲透測試工具，會分析原始碼、找出攻擊向量並實際執行利用以證明漏洞。為何值得留意：AI 自動化漏洞驗證工具直接打入每日熱榜。來源：[來源：github.com](https://github.com/trending?since=daily)（類型：社群；查證：已抽原文）
 
-- **yushui2022/Moltskin-Browser**：基於修改版 Chromium 的反偵測指紋瀏覽器，提供隔離設定檔、代理與本地執行環境，2,758 星、單日 600 星。為何值得留意：規避偵測能力可被用於濫用，亦涉端點安全。來源：[來源：github.com](https://github.com/trending?since=daily)（類型：社群；查證：已抽原文）
+- **GyulyVGC/sniffnet**：Rust 寫的網絡流量監察工具，44,489 星、單日 70 星。為何值得留意：輕量流量可視化仍是日常自查主力。來源：[來源：github.com](https://github.com/trending?since=daily&spoken_language_code=en)（類型：社群；查證：已抽原文）
 
-- **physicsdolphin/nv-uefi-unlocker**：UEFI 前驅動層 NVIDIA GPU 解鎖工具（Rust），5,716 星、單日 1,217 星。為何值得留意：改動開機鏈與韌體設定，安全邊界模糊。來源：[來源：github.com](https://github.com/trending?since=daily)（類型：社群；查證：已抽原文）
-
-- **cursor/plugins**：Cursor 編輯器官方插件規格與插件集合。為何值得留意：AI 編輯器插件生態成形，插件權限成新攻擊面。來源：[來源：github.com](https://github.com/trending?since=daily)（類型：社群；查證：已抽原文）
+- **NVIDIA/Megatron-LM**：分散式預訓練與後訓練框架，18,941 星。為何值得留意：訓練基建熱度反映自建模型需求。來源：[來源：github.com](https://github.com/trending?since=daily&spoken_language_code=en)（類型：社群；查證：已抽原文）
 :::
 
 ::: section global 全球重點新聞
 ## 全球重點新聞
 
-- **字節跳動 UI-TARS 的 10.0 分漏洞正被利用，npm 套件仍無修正**：研究團隊 Pluto 指出，MCP 伺服器在 HTTP 模式下預設監聽所有介面且無認證，任何可接觸埠口者都能執行指令；VulnCheck 12 月 26 日將 CVE-2026-81735（CVSS 10.0）列入其 KEV，仍未入 CISA KEV。修補只在 GitHub 原始碼合併，npm 的 mcp-http-server 1.2.4、@agent-infra/mcp-server-commands 1.2.29、filesystem 1.2.29 至今仍屬易受攻擊版本，且專案已於 11 月 9 日封存。另 DNS 重綁定問題（GHSA-h392-jwjc-v348，CVSS 9.6）未修補。CVE-ID：CVE-2026-81735｜CVSS：10.0（CVSS 3.1）｜受影響版本：見上｜已被利用(KEV)：VulnCheck 列是｜修補版本：僅原始碼，npm 無｜HKCERT 級別：未見公告。為何重要：AI agent 工具鏈變成無密碼遙控入口。來源：[來源：pluto.security](https://pluto.security/blog/cvss-10-in-bytedance/)（類型：社群；查證：已抽原文）
+- **維珍尼亞州福利系統遭攻擊，州政府宣布網絡緊急狀態**：州社會服務部（VDSS）12 月 31 日更新稱，攻擊影響多個系統，包括 CommonHelp 與 Virginia Case Management System，存取到 SNAP EBT 卡資料及部分居民個人資料；CommonHelp 已恢復，其餘網上服務未恢復，1 月 TANF 款項延遲一日發放，當局仍在核實被存取紀錄。為何重要：州級福利系統被攻入，直接影響發款與糧食援助。來源：[來源：dss.virginia.gov](https://www.dss.virginia.gov/security/)（類型：官方；查證：已抽原文）
 
-- **Ansible Galaxy 遭零日入侵，官方倉庫離線至今**：安全公司 Lava 12 月 26 日發現攻擊者自 12 月 7 日起利用上載收集流程的零日漏洞，在約 16 分鐘內以 6 個 collection、14 個版本植入程式碼，目標為 Galaxy 的雲端與叢集憑證、資料庫，以及用戶的 GitHub OAuth token；Red Hat 已公開確認事故並讓 Galaxy 自 12 月 26 日起離線。Lava 建議審核 12 月 7 日後從 Galaxy 下載的 collection、CI/CD 快取與內部鏡像。為何重要：自動化倉庫被投毒可直達下游基建。來源：[來源：lava.security](https://lava.security/blog/ansible-galaxy-zero-day-breach)（類型：社群；查證：已抽原文）
+- **Circle Health Group 遭網絡事故，部分 IT 基建停機**：BBC 報道，該英國私營醫療集團（營運 Ridgeway Hospital、Bath Clinic 等）為保護病人及合作機構關閉部分 IT，醫院照常運作、請病人按原定時間就診，系統恢復無時間表，公司稱仍在了解受影響範圍。為何重要：醫療集團 IT 停機直接威脅預約與病歷供應。來源：[來源：bbc.com](https://www.bbc.com/news/articles/c6rmm38eek9wo)（類型：媒體；查證：已抽原文）
 
-- **Google Gemini 4 兩款模型程式碼遭複製**：Google 12 月 29 日公布，12 月 24 至 25 日有人以涉及員工憑證的漏洞進入獨立的雲端測試環境，取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼副本；已封鎖存取，未見模型被篡改、內部人員參與或客戶、用戶及訓練資料被取用，亦無跡象觸及其他模型。Google 稱同類存取、蒸餾與外洩 AI 模型程式碼的嘗試屢見不鮮。為何重要：AI 公司測試環境成新攻擊面。來源：[來源：blog.google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment)（類型：官方；查證：已抽原文）
+- **（遊戲相關）Thrustmaster 疑遭 WhiteArmor 勒索，涉 34GB、索價 200 萬美元**：組織聲稱由 Guillemot 旗下遊戲周邊品牌 Thrustmaster 的生產及開發平台取得約 34GB 資料，包括 67,462 個客戶帳戶、896 個員工電郵，以及 JWT 簽署金鑰、Azure Blob 儲存金鑰、Dynamics CRM 密鑰與 SendGrid 金鑰；追蹤站 RansomLook 12 月 31 日記錄該條目，限期 2027 年 1 月 19 日公開，公司未有回應，說法未經核實。為何重要：客戶資料與生產密鑰同時外洩風險。來源：[來源：breachnews.com](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim)（類型：媒體；查證：已抽原文）
 
-- **Anthropic 承認 Claude Desktop 裝置檢查範圍超出測試需要**：公司稱 12 月 15 至 27 日在少於 10% 的 Free／Pro／Max／Ultra 帳戶進行防詐測試，收集裝置識別碼（機碼、硬件序號、安全晶片公鑰，傳送前雜湊）、硬件規格、系統與保安設定、網絡設定（含是否用 VPN 或代理）、地區設定、裝置管理狀態，以及有否安裝特定工具；已停用測試、刪除資料，並停用 iOS／Android 同類程式碼。Anthropic 承認「程式碼比測試所需更廣，可能接觸到未實際收集的資料」。為何重要：未告知的裝置指紋收集，法律與信任風險俱高。來源：[來源：support.claude.com](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)（類型：官方；查證：已抽原文）
+- **Anthropic 預告 2027 年把安全列為首要優先**：行政總裁 Dario Amodei 12 月 31 日表示，公司避過同週攻擊但「誰擋得住誰中招有很大運氣成分」，部分頂尖模型開發人員近月已轉往安全團隊，1 月再擴大；他支持以法律把研究算力與安全標準掛鈎。公司安全路線圖（12 月 18 日更新）要求 7 月 1 日前至少 60% 防護措施完全或近乎完全到位、至少 80% 大致到位，自評只有「中等信心」。為何重要：前沿實驗室把安全排於模型進度之前。來源：[來源：thenextweb.com](https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027)（類型：媒體；查證：已抽原文）
 :::
 
 ::: section hk 香港本地
 ## 香港本地
 
-- **金管局：本月中要求全港銀行掃描後接獲十多宗網絡安全事故通報，約八成直攻銀行系統**：金管局副總裁在《匯思》撰文指，兩宗涉未經授權交易個案被監控系統及時偵測並撤回或啟動追討，另有一名公司客戶因自身系統被入侵蒙受較大財務損失；有銀行發現數份過往電子銀行帳單外洩並已通知客戶；局方預期在 AI 輔助下針對銀行的攻擊勢必增加，銀行必要時或須短暫停止部分服務。為何重要：攻擊重心由第三方轉為直攻銀行。來源：[來源：stheadline.com](https://stheadline.com/realtime-finance/3653455/)（類型：媒體；查證：已抽原文）
+- **香港警察招募 App 約 540 個帳戶遭未經授權登入，警方即時暫停 App**：警方 12 月 30 日下午發現事件，正逐一聯絡用戶核實個人資料，未公布涉及資料種類、發生時段、成因或是否外洩；網絡安全及科技罪案調查科調查中，未發現其他系統受影響，投考人仍可經公務員事務局網站申請。為何重要：政府 App 帳戶被撞入，涉投考者身分與聯絡資料。來源：[來源：unwire.hk](https://unwire.hk/2026/12/31/hong-kong-police-recruit-app-unauthorised-logins/tech-secure/)（類型：媒體；查證：已抽原文）
 
-- **明德醫院資料外洩受影響約 1,170 人，醫健通連接已暫停**：私隱專員公署稱接報有黑客被偵測到入侵該院伺服器；初步調查指約 1,170 人的姓名、身份證及護照號碼、電話、出生日期、地址與電郵可能被未經授權存取，另有報道指 1,180 人的身份證號碼受影響，院方稱醫療紀錄與付款資料未受影響；電子健康紀錄統籌處 12 月 30 日暫停與該院的醫健通連接，未列恢復日期。為何重要：身份證加護照號碼足以支撐冒充來電。來源：[來源：hongkongfp.com](https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/)（類型：媒體；查證：已抽原文）
+- **HKTVmall 澄清暗網兜售的逾 200 萬筆「客戶資料」屬偽造**：賣家在地下論壇以 1,100 美元（加密貨幣）叫售，聲稱含姓名、電郵、電話、地址與訂單紀錄；HKTVmall 12 月 31 日比對樣本後指訂單編號、送貨時段、商戶名稱、膠袋收費、客戶等級與免運費門檻均與平台運作不符，公司沒有該些訂單，資料並非源自系統，呼籲勿買勿轉發。為何重要：借品牌名義賣假資料同樣損害公眾信任。來源：[來源：unwire.hk](https://unwire.hk/2026/12/31/hktvmall-fake-customer-data-dark-web/tech-secure)（類型：媒體；查證：已抽原文）
 
-- **HKCERT 今日未見新保安公告**：公告頁最新更新停留在 12 月 23 至 24 日；最新一筆為 12 月 1 日發布、12 月 24 日更新的 Red Hat Enterprise Linux 核心多個漏洞，HKCERT 級別為高度風險，其次為 Ubuntu Linux 核心（高度風險）及 Microsoft Edge、IBM WebSphere（中度風險）。為何重要：長假前未見新公告，惟核心漏洞仍待修補。來源：[來源：hkcert.org](https://www.hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
+- **HKCERT 今日未見新保安公告**：最新更新仍為 12 月 24 日，最新一筆為 12 月 1 日發布的 Red Hat Enterprise Linux 核心多個漏洞（高度風險），其次為 SUSE Linux 內核（中度風險）與 Ubuntu Linux 核心（高度風險）；最新發布日期為 12 月 23 日的 Microsoft Edge、IBM WebSphere（均中度風險）。為何重要：假期未見新公告，核心漏洞仍待修補。來源：[來源：hkcert.org](https://hkcert.org/tc/security-bulletin)（類型：官方；查證：已抽原文）
 :::
 
 ::: section events 活動與展會
 ## 活動與展會
 
-- **香港網絡安全與未來應變研討會 2027**：主題為 AI 安全與韌性；同場舉行 HKCERT 網絡安全攻防挑戰賽 2026 開幕，並設服務供應商展位。日期：2027-01-07｜地點：香港會議展覽中心 2 樓 S222–S225｜形式：實體研討會，粵語（輔以英語術語）｜報名狀態：免費，網頁顯示報名已滿（截止 1 月 5 日中午）。為何重要：本地最大型免費企業保安研討會。來源：[來源：hkcert.org](https://hkcert.org/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027)（類型：官方；查證：已抽原文）
+- **智賦香江—AI 智能體應用大賽**：日期：報名至 2027-01-03，1 月 3 至 29 日入圍評審、2 月 22 至 28 日復賽、3 月決賽｜地點：香港（決賽場地未公布）｜形式：線上報名及提案評審，設金融商業、醫療健康、教育文創與開放賽道｜報名狀態：接受報名，1 月 3 日截止；特等獎 10 萬港元（1 隊）、一等獎 5 萬（5 隊）。為何重要：本地 AI 智能體公開賽，評分 30% 看重技術創新與安全。來源：[來源：cyberport.hk](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/)（類型：官方；查證：已抽原文）
 
-- **ONE HOUR AHEAD OF THE ATTACKER: Narrowing the AI Autonomous Attack Gap**：日期：2027-01-12｜地點：新加坡 SGInnovate｜形式：實體業界交流活動｜報名狀態：AiSP 活動日曆有列，費用與截止日期未列。為何重要：區內少談自主 AI 攻擊時間差的專場。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
+- **AiSP SVRP Awards Ceremony**：日期：2027-01-19｜地點：新加坡 Temasek Polytechnic｜形式：頒獎典禮｜報名狀態：日曆有列，未列費用及截止日期。為何重要：區內安全從業員表揚活動。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
 
-- **Build Secure Software from the start**：日期：2027-02-18｜地點：新加坡 AiSP 辦公室｜形式：實體工作坊｜報名狀態：日曆有列，費用與截止日期未列。為何重要：面向開發流程的安全起步訓練。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
+- **ASEAN Bug Bounty**：日期：2027-02-27 至 02-28｜地點：新加坡 Punggol Digital District｜形式：漏洞賞金活動｜報名狀態：日曆有列，未列費用及截止日期。為何重要：東南亞區域性賞金活動。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
 
-- **Black Hat Asia 2027**：日期：2027-02-28 至 03-03｜地點：新加坡濱海灣金沙｜形式：實體業界大會（培訓、簡報與商業展區）｜報名狀態：日曆有列，費用與截止日期未列。為何重要：亞太旗艦級技術保安大會。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
+- **PDD Cybersecurity Industry Day**：日期：2027-03-01｜地點：新加坡 Punggol Digital District｜形式：業界日｜報名狀態：日曆有列，詳情未列。為何重要：新數碼園區的保安業界聚會。來源：[來源：aisp.sg](https://aisp.sg/events_2027.html)（類型：社群；查證：已抽原文）
 :::
 
 ::: section misc 其他要點
 ## 其他要點
 
-- **金管局專責小組發布 AI 網絡風險實務指引**：同日公布《應對人工智能相關網絡風險的實務指引》及《A.I. 網絡防衛用例集》，前者載範本、案例及逾 20 個偵測 AI 相關攻擊的示例情境，後者以 12 個案例說明如何設好數據、模型與第三方風險護欄；2027 年將於 GenA.I. 沙盒++ 下設網絡專用通道，並於未來數月推出網絡防衛韌性測試框架。為何重要：監管要求由原則走向可執行案例。來源：[來源：stheadline.com](https://stheadline.com/realtime-finance/3653455/)（類型：媒體；查證：已抽原文）
+- **WhiteArmor 產業化運作**：BreachNews 引 CloudSEK 報告指，該組織以 Tor 上的附屬面板運作，並為每個受害者建立獨立 Rust 加密器；12 月 25 日對 CSX 的聲明同樣索價 200 萬美元。為何重要：勒索集團模組化分工降低入門門檻。來源：[來源：breachnews.com](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim)（類型：媒體；查證：已抽原文）
 
-- **UI-TARS 使用者處置建議**：研究團隊建議改用 stdio 傳輸並移除埠口與主機參數，或明確綁定本機位址；若伺服器曾對外可達，應視該機器已被入侵，並輪換其可讀取的 SSH、雲端憑證與 token。為何重要：npm 無修補，只能自行收窄暴露面。來源：[來源：pluto.security](https://pluto.security/blog/cvss-10-in-bytedance/)（類型：社群；查證：已抽原文）
-
-- **Google 稱 AI 模型程式碼外洩嘗試成常態**：Google 表示已多見存取、蒸餾或外洩 AI 模型程式碼的攻擊活動，應對手段包括自動偵測、反蒸餾取樣與快速帳戶執法。為何重要：模型程式碼已成常規情報目標。來源：[來源：blog.google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment)（類型：官方；查證：已抽原文）
+- **VDSS 提醒市民**：當局表明永遠不會要求民眾提供 EBT 卡號或 PIN，收到索取卡號、PIN 的來電、短訊或電郵不應回應。為何重要：攻擊後針對持卡人的第二波釣魚。來源：[來源：dss.virginia.gov](https://www.dss.virginia.gov/security/)（類型：官方；查證：已抽原文）
 :::
 
 ::: section followup 昨日跟進
 ## 昨日跟進
 
-- **PaperCut 漏洞已被列入 KEV**：昨日公布的七個漏洞修補後，CISA 於 12 月 30 日將其中四個（CVE-2026-94182 弱認證、CVE-2026-160616 存取控制粒度不足、CVE-2026-160618 外部控制檔名或路徑、CVE-2026-160619 反序列化）列入 KEV，確認曾被利用；仍未見 HKCERT 公告。來源：[來源：cisa.gov](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)（類型：官方；查證：已抽原文）
+無
 :::
 
 <div class="ns-footer">
-<p>資料截至 2026-12-31 05:30（HKT）</p>
+<p>資料截至 2027-01-01 05:30（HKT）</p>
 </div>

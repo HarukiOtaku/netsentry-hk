@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2027-01-01",
+      "url": "https://netsentry-hk.vercel.app/digests/2027-01-01",
+      "title": "每日科技與資安摘要 — 2027-01-01（星期五）",
+      "date_published": "2027-01-01T05:30:00+08:00",
+      "summary": "美五部門要 P-256、Ed25519 即時棄用，加速轉 PQC / 維珍尼亞州網絡緊急狀態，SNAP 卡資料被存取 / 港警招募 App 540 帳戶遭未授權登入，已停運"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2026-12-31",
       "url": "https://netsentry-hk.vercel.app/digests/2026-12-31",
       "title": "每日科技與資安摘要 — 2026-12-31（星期四）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-12-03（星期四）",
       "date_published": "2026-12-03T05:30:00+08:00",
       "summary": "富士康認伺服器被入侵，WhiteArmor 索 1,500 萬美元 / 自主 AI 代理實戰：Perplexity 擋住，兩公司中招 / Anthropic 理論演算法動搖後量子加密信心"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-12-02",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-12-02",
-      "title": "每日科技與資安摘要 — 2026-12-02（星期三）",
-      "date_published": "2026-12-02T05:30:00+08:00",
-      "summary": "樹仁大學兩系統遭入侵，717 人資料外洩 / 港安醫院司徒拔道 1,244 人資料存披露風險 / DeepMind 開源 CellGemma，單 GPU 可跑篩選"
     }
   ]
 }
