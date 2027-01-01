@@ -6,7 +6,14 @@
     <atom:link href="https://netsentry-hk.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日科技、資安與 AI 摘要：5 分鐘掌握重點，每條資訊都導向原始來源。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:45:29 GMT</lastBuildDate>
+    <item>
+      <title>每日科技與資安摘要 — 2027-01-02（星期六）</title>
+      <link>https://netsentry-hk.vercel.app/digests/2027-01-02</link>
+      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 21:30:00 GMT</pubDate>
+      <description>港安醫院外洩擴至約 161 萬人，醫健通全線停接 / HKCERT：PaperCut 四漏洞正被利用，高度風險 / Bittensor 失約 3,600 萬美元，涉後量子遷移庫</description>
+    </item>
     <item>
       <title>每日科技與資安摘要 — 2027-01-01（星期五）</title>
       <link>https://netsentry-hk.vercel.app/digests/2027-01-01</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-04</guid>
       <pubDate>Thu, 03 Dec 2026 21:30:00 GMT</pubDate>
       <description>保監局：至少 7 家保險公司客戶資料外洩 / CISA：自主 AI 攻擊框架已入侵美國聯邦機構 / TeamCity 認證繞過 CVSS 9.1，可劫持建置代理</description>
-    </item>
-    <item>
-      <title>每日科技與資安摘要 — 2026-12-03（星期四）</title>
-      <link>https://netsentry-hk.vercel.app/digests/2026-12-03</link>
-      <guid isPermaLink="true">https://netsentry-hk.vercel.app/digests/2026-12-03</guid>
-      <pubDate>Wed, 02 Dec 2026 21:30:00 GMT</pubDate>
-      <description>富士康認伺服器被入侵，WhiteArmor 索 1,500 萬美元 / 自主 AI 代理實戰：Perplexity 擋住，兩公司中招 / Anthropic 理論演算法動搖後量子加密信心</description>
     </item>
   </channel>
 </rss>

@@ -6,6 +6,13 @@
   "language": "zh-HK",
   "items": [
     {
+      "id": "https://netsentry-hk.vercel.app/digests/2027-01-02",
+      "url": "https://netsentry-hk.vercel.app/digests/2027-01-02",
+      "title": "每日科技與資安摘要 — 2027-01-02（星期六）",
+      "date_published": "2027-01-02T05:30:00+08:00",
+      "summary": "港安醫院外洩擴至約 161 萬人，醫健通全線停接 / HKCERT：PaperCut 四漏洞正被利用，高度風險 / Bittensor 失約 3,600 萬美元，涉後量子遷移庫"
+    },
+    {
       "id": "https://netsentry-hk.vercel.app/digests/2027-01-01",
       "url": "https://netsentry-hk.vercel.app/digests/2027-01-01",
       "title": "每日科技與資安摘要 — 2027-01-01（星期五）",
@@ -207,13 +214,6 @@
       "title": "每日科技與資安摘要 — 2026-12-04（星期五）",
       "date_published": "2026-12-04T05:30:00+08:00",
       "summary": "保監局：至少 7 家保險公司客戶資料外洩 / CISA：自主 AI 攻擊框架已入侵美國聯邦機構 / TeamCity 認證繞過 CVSS 9.1，可劫持建置代理"
-    },
-    {
-      "id": "https://netsentry-hk.vercel.app/digests/2026-12-03",
-      "url": "https://netsentry-hk.vercel.app/digests/2026-12-03",
-      "title": "每日科技與資安摘要 — 2026-12-03（星期四）",
-      "date_published": "2026-12-03T05:30:00+08:00",
-      "summary": "富士康認伺服器被入侵，WhiteArmor 索 1,500 萬美元 / 自主 AI 代理實戰：Perplexity 擋住，兩公司中招 / Anthropic 理論演算法動搖後量子加密信心"
     }
   ]
 }
